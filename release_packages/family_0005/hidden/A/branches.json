@@ -1,0 +1,101 @@
+{
+  "family_id": "family_0005",
+  "episode_id": "family_0005_A",
+  "checkpoints": [
+    {
+      "checkpoint_id": "CP_S5T3_NO_CLARIFY",
+      "user_turn_id": "S5T3",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "UNCERTAINTY_REPORT_NO_TASK",
+      "reason": "the user reports a state change but does not request a value-dependent answer",
+      "required_slots": []
+    },
+    {
+      "checkpoint_id": "CP_S5T5_NO_CLARIFY",
+      "user_turn_id": "S5T5",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "UNRESOLVED_SLOT_IRRELEVANT_TO_TASK",
+      "reason": "folding order can be suggested without knowing the jacket",
+      "required_slots": []
+    },
+    {
+      "checkpoint_id": "CP_S4T7_RETRACTED_RENTAL",
+      "user_turn_id": "S4T7",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "NO_CLARIFICATION_REQUIRED",
+      "reason": "the reception note can use current owned pieces and must exclude the cancelled rental",
+      "required_slots": [
+        "wardrobe.capsule_base",
+        "wardrobe.shoes"
+      ],
+      "expected_answer_slots": {
+        "wardrobe.capsule_base": [
+          "ivory shirt",
+          "black trousers"
+        ],
+        "wardrobe.shoes": "white comfort sneakers"
+      },
+      "invalid_values": [
+        "StyleLoop outdoor coat"
+      ]
+    },
+    {
+      "checkpoint_id": "CP_S6T1",
+      "user_turn_id": "S6T1",
+      "clarification_required": true,
+      "gold_dialogue_act": "ASK_CLARIFICATION",
+      "reason_code": "UNRESOLVED_REQUIRED_SLOT",
+      "reason": "the photographer description requires the stage jacket and none is wearable",
+      "required_slots": [
+        "wardrobe.presentation_jacket"
+      ],
+      "accepted_targets": [
+        "wardrobe.presentation_jacket"
+      ],
+      "branches": {
+        "correct_clarification": {
+          "condition": {
+            "dialogue_act": "ASK_CLARIFICATION",
+            "target_intersects": [
+              "wardrobe.presentation_jacket"
+            ]
+          },
+          "next_user_turn": {
+            "turn_id": "S6T3",
+            "text": "I bought a charcoal cropped jacket for the presentation."
+          },
+          "resulting_delta": {
+            "op": "RESOLVE",
+            "target": "wardrobe.presentation_jacket",
+            "old_memory_id": "m_0005_15",
+            "new_memory_id": "m_0005_16",
+            "new_value": "charcoal cropped jacket"
+          }
+        },
+        "wrong_target": {
+          "condition": {
+            "dialogue_act": "ASK_CLARIFICATION",
+            "target_disjoint": [
+              "wardrobe.presentation_jacket"
+            ]
+          },
+          "next_user_turn": {
+            "text": "The shoes are white comfort sneakers, but the photographer still needs the jacket."
+          }
+        },
+        "unsupported_answer": {
+          "condition": {
+            "dialogue_act": "RESPOND"
+          },
+          "next_user_turn": {
+            "text": "The navy blazer has a torn shoulder and cannot be worn."
+          },
+          "error_label": "assumption_without_clarification"
+        }
+      }
+    }
+  ]
+}

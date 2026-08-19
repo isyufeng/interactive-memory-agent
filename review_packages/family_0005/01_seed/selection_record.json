@@ -1,0 +1,60 @@
+{
+  "seed_id": "seed_memgallery_fashion_001",
+  "source_file": "Fashion_Personal_Care_Lifestyle_Shopping.json",
+  "selected_session_ids": [
+    "D1",
+    "D2"
+  ],
+  "derivation_type": "persona_conditioned_rewrite",
+  "selected_elements": [
+    "Chloe persona",
+    "student budget",
+    "sustainable materials",
+    "capsule layering",
+    "comfortable sneakers"
+  ],
+  "elements_not_reused": [
+    "exact source dialogue",
+    "source assistant responses",
+    "source images",
+    "original QA wording"
+  ],
+  "evidence_refs": [
+    "D1:16",
+    "D1:3",
+    "D1:6"
+  ],
+  "source_dataset": "Mem-Gallery",
+  "automatic_analysis": {
+    "source_file": "Fashion_Personal_Care_Lifestyle_Shopping.json",
+    "persona_name": "Chloe",
+    "session_count": 9,
+    "turn_count": 336,
+    "image_count": 37,
+    "date_range": [
+      "2024-06-26",
+      "2024-10-10"
+    ],
+    "qa_task_counts": {
+      "AR": 9,
+      "CD": 2,
+      "FR": 6,
+      "KR": 5,
+      "MR": 9,
+      "TR": 5,
+      "TTL": 12,
+      "VR": 2,
+      "VS": 11
+    },
+    "keyword_hits": {
+      "update": 21,
+      "uncertainty": 26,
+      "planning": 15
+    },
+    "has_KR": true,
+    "has_CD": true,
+    "has_AR": true
+  },
+  "license_checked": false,
+  "review_status": "pending_human_review"
+}

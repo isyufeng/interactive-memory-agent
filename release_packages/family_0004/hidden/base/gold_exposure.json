@@ -1,0 +1,72 @@
+{
+  "family_id": "family_0004",
+  "policy": "Any actor listed with scope full_gold has seen the answers and is not eligible as a system under test for this family.",
+  "actors": [
+    {
+      "actor": "openai-codex-batch-author",
+      "actor_type": "model",
+      "role": "generator",
+      "steps": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "scope": "full_gold",
+      "date": "2026-08-08",
+      "eligible_as_system_under_test": false,
+      "note": "Designed and authored this family, so this actor is ineligible as a system under test."
+    },
+    {
+      "actor": "claude-opus-5",
+      "actor_type": "model",
+      "role": "llm_critic",
+      "steps": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "12",
+        "13",
+        "14"
+      ],
+      "scope": "full_gold",
+      "date": "2026-08-08",
+      "eligible_as_system_under_test": false,
+      "note": "Reviewed the complete family gold in LLM_REVIEW_0003_0010.md and is ineligible as a system under test."
+    },
+    {
+      "actor": "human_reviewer_01",
+      "actor_type": "human",
+      "role": "human_reviewer",
+      "steps": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "scope": "full_gold",
+      "date": "2026-08-08",
+      "eligible_as_system_under_test": false,
+      "note": "Directed and accepted the first single-reviewer revision; identity remains to be filled."
+    }
+  ]
+}

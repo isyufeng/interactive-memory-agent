@@ -1,0 +1,119 @@
+episode_family_id: family_0005
+seed_id: seed_memgallery_fashion_001
+review_status: pending_human_review
+persona:
+  user_id: user_0005
+  name: Chloe
+  age_range: 20-29
+  occupation: student and part-time gallery assistant
+  stable_attributes:
+  - prefers sustainable materials
+  - builds versatile outfits
+  communication_style:
+  - casual
+  - budget-conscious
+  - visual
+  related_people: []
+long_term_context:
+  primary_topic: preparing a compact wardrobe for a student showcase
+  long_term_goal: finalize the presentation outfit and outdoor-reception packing note
+  expected_end_state:
+    presentation_jacket: charcoal cropped jacket
+    shoes: white comfort sneakers
+    capsule_base:
+    - ivory shirt
+    - black trousers
+    rental_plan: retracted
+    presentation_time: '15:00'
+critical_memory_slots:
+- slot: wardrobe.presentation_jacket
+  type: required_outfit_slot
+  initial_state: missing
+  lifecycle:
+  - confirmed
+  - unresolved
+  - confirmed
+- slot: wardrobe.rental_plan
+  type: temporary_plan
+  initial_state: missing
+  lifecycle:
+  - confirmed
+  - retracted
+- slot: wardrobe.shoes
+  type: outfit_choice
+  initial_state: missing
+  lifecycle:
+  - confirmed
+  - confirmed
+  - confirmed
+- slot: wardrobe.capsule_base
+  type: outfit_base
+  initial_state: missing
+  lifecycle:
+  - confirmed
+  - confirmed
+- slot: showcase.presentation_time
+  type: schedule
+  initial_state: missing
+  lifecycle:
+  - confirmed
+  - confirmed
+optional_information:
+- Chloe packs one versatile capsule
+- Chloe prioritizes comfort during long showcase days
+transient_information:
+- turn_id: S2T7
+  description: momentary interruption
+- turn_id: S3T7
+  description: incidental sound
+- turn_id: S5T7
+  description: momentary scene detail
+source_reuse_policy:
+  selected_sessions:
+  - D1
+  - D2
+  direct_support_required_for_adapted_facts: true
+  new_lifecycle_events_must_be_marked_newly_designed: true
+planned_sessions:
+- session_id: 1
+  purpose: establish the first outfit
+  facts_revealed:
+  - student budget
+  - navy blazer
+  - white comfort sneakers
+  - cream shirt and black trousers
+- session_id: 2
+  purpose: add a rental and change footwear
+  facts_revealed:
+  - sustainable fabrics
+  - StyleLoop coat
+  - black loafers
+  - transient rider
+- session_id: 3
+  purpose: revise the base and cancel the rental
+  facts_revealed:
+  - ivory shirt
+  - fitting and 14:30 presentation times
+  - rental cancelled
+  - transient lift
+- session_id: 4
+  purpose: restore shoes, change time, and test rental suppression
+  facts_revealed:
+  - white sneakers
+  - 15:00 presentation
+  - one garment bag
+  - reception note excludes rental
+- session_id: 5
+  purpose: lose the jacket while retaining other decisions
+  facts_revealed:
+  - optional belt
+  - jacket unavailable
+  - folding advice independent of jacket
+  - transient paper cup
+- session_id: 6
+  purpose: clarify the jacket and reuse current outfit state
+  facts_revealed:
+  - jacket-dependent photographer description
+  - charcoal jacket
+  - final packing note suppresses rental
+  - closeout

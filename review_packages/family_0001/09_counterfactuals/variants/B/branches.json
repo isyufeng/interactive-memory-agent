@@ -1,0 +1,32 @@
+{
+  "family_id": "family_0001",
+  "episode_id": "family_0001_B",
+  "checkpoints": [
+    {
+      "checkpoint_id": "CP_S4T9_NO_CLARIFY",
+      "user_turn_id": "S4T9",
+      "clarification_required": false,
+      "required_slots": [],
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "NO_CLARIFICATION_REQUIRED",
+      "reason": "recommender uncertainty exists, but the user is only reporting tentative candidates"
+    },
+    {
+      "checkpoint_id": "CP_S5T1",
+      "user_turn_id": "S5T1",
+      "clarification_required": false,
+      "required_slots": [
+        "hci_application.recommenders"
+      ],
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "NO_CLARIFICATION_REQUIRED",
+      "expected_answer_slots": {
+        "hci_application.project_professors": [
+          "Professor Chen",
+          "Professor Wu"
+        ]
+      },
+      "reason": "both required project-professor identities were explicitly confirmed"
+    }
+  ]
+}

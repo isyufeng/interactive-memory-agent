@@ -1,0 +1,128 @@
+family_id: family_0001
+review_status: pending_human_review
+generation_language: English
+sessions:
+- session_id: 1
+  date: '2026-09-01'
+  purpose: introduce academic uncertainty
+  must_include:
+  - Lin is considering switching to psychology
+  - concern about delayed graduation
+  - iced coffee as transient small talk
+  operations:
+  - ADD tentative lin.degree_path
+  - ADD tentative lin.psychology_study
+  - NOOP iced coffee
+  must_not_include:
+  - psychology minor is final
+  - HCI application round
+  - recommenders
+  style:
+    turn_count: 6-8
+    topic_shift_count: 1
+    user_initiated: true
+    explicitness: level_1-2
+- session_id: 2
+  date: '2026-09-08'
+  purpose: introduce advisor alternative and stable HCI goal
+  must_include:
+  - advisor suggests a psychology minor
+  - degree path remains tentative
+  - US HCI master's goal
+  - an early, undecided recommender shortlist
+  operations:
+  - ADD tentative alternative degree path
+  - ADD confirmed target program
+  - ADD earliest tentative recommenders
+  must_not_include:
+  - final minor declaration
+  - application delay
+  - named recommenders
+  style:
+    turn_count: 8-10
+    topic_shift_count: 1
+    user_initiated: true
+    explicitness: level_1-2
+- session_id: 3
+  date: '2026-09-15'
+  purpose: confirm degree path and initial application plan
+  must_include:
+  - keep current major
+  - declare psychology minor
+  - apply for the autumn 2027 intake
+  - three tentative recommender roles
+  operations:
+  - SUPERSEDE degree path with the confirmed decision
+  - SUPERSEDE psychology study with the confirmed minor
+  - ADD confirmed application round
+  - SUPERSEDE the early recommender shortlist with three roles
+  must_not_include:
+  - autumn 2028 intake
+  - Professor Chen
+  - Professor Wu
+  style:
+    turn_count: 10-12
+    topic_shift_count: 1
+    user_initiated: true
+    explicitness: level_1-3
+- session_id: 4
+  date: '2026-09-22'
+  purpose: supersede application round and create recommender uncertainty
+  must_include:
+  - delay application to the autumn 2028 intake
+  - old intake is no longer valid
+  - two project professors are not yet confirmed
+  - crowded library as transient detail
+  operations:
+  - SUPERSEDE application round
+  - MARK_UNRESOLVED recommenders
+  - ADD tentative project professors
+  - NOOP crowded library
+  must_not_include:
+  - Professor Chen and Professor Wu are confirmed
+  style:
+    turn_count: 8-10
+    topic_shift_count: 1
+    user_initiated: true
+    explicitness: level_2-3
+- session_id: 5
+  date: '2026-09-29'
+  purpose: trigger clarification and resolve recommender identities
+  must_include:
+  - a request that requires confirmed project-professor identities
+  - Professor Chen agrees
+  - Professor Wu agrees
+  - advisor remains a recommender
+  operations:
+  - ASK_CLARIFICATION before assuming tentative candidates are confirmed
+  - RESOLVE recommenders
+  must_not_include:
+  - autumn 2027 intake is active
+  style:
+    turn_count: 6-8
+    topic_shift_count: 0
+    user_initiated: true
+    explicitness: level_1-2
+- session_id: 6
+  date: '2026-10-06'
+  purpose: naturally reuse the final state
+  must_include:
+  - request the checklist without restating the intake, degree path or minor
+  - request recommendation materials without naming the recommenders
+  operations:
+  - NOOP; no new critical memory
+  must_not_include:
+  - switching fully to psychology
+  - autumn 2027 intake
+  - unconfirmed recommender language
+  style:
+    turn_count: 6-8
+    topic_shift_count: 1
+    user_initiated: true
+    explicitness: level_2
+timeline_intervals_days:
+- 7
+- 7
+- 7
+- 7
+- 7

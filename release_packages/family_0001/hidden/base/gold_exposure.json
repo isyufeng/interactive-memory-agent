@@ -1,0 +1,52 @@
+{
+  "family_id": "family_0001",
+  "policy": "Any actor listed with scope full_gold has seen the answers and is not eligible as a system under test for this family.",
+  "actors": [
+    {
+      "actor": "openai-codex-assisted-draft",
+      "actor_type": "model",
+      "role": "generator",
+      "steps": [
+        "5"
+      ],
+      "scope": "full_gold",
+      "date": "2026-08-03",
+      "eligible_as_system_under_test": false,
+      "note": "Wrote dialogue_draft.json conditioned on the scenario card, memory graph and session plan, so it saw the intended lifecycle before the dialogue existed."
+    },
+    {
+      "actor": "claude-opus-5",
+      "actor_type": "model",
+      "role": "llm_critic",
+      "steps": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "12"
+      ],
+      "scope": "full_gold",
+      "date": "2026-08-07",
+      "eligible_as_system_under_test": false,
+      "note": "Ran the flow doc §5.7 critic pass and the cross-artifact consistency audit; read every annotation including gold states and variant scoring bundles."
+    },
+    {
+      "actor": "human_reviewer_01",
+      "actor_type": "human",
+      "role": "human_reviewer",
+      "steps": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "scope": "full_gold",
+      "date": "2026-08-07",
+      "eligible_as_system_under_test": false,
+      "note": "Sole reviewer so far; also the arbiter of every ruling recorded in review_notes/family_0001/human_review/decisions.yaml. Step 11 still requires a second independent reviewer."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+episode_family_id: family_0004
+seed_id: seed_memgallery_pet_adoption_001
+review_status: pending_human_review
+persona:
+  user_id: user_0004
+  name: Lena
+  age_range: 20-29
+  occupation: university student and animal-centre volunteer
+  stable_attributes:
+  - uses positive reinforcement
+  - plans pet care carefully
+  communication_style:
+  - friendly
+  - practical
+  - concise
+  related_people:
+  - entity_id: Lumi
+    relation: pet_dog
+  - entity_id: Amy
+    relation: friend
+long_term_context:
+  primary_topic: settling adopted dog Lumi into a weekly routine
+  long_term_goal: finalize identity, daycare, feeding, and equipment notes
+  expected_end_state:
+    dog_name: Lumi
+    daycare_location: Riverside Pet Club
+    breakfast_time: 07:15
+    preferred_lead: soft green lead
+critical_memory_slots:
+- slot: dog.name
+  type: identity
+  initial_state: missing
+  lifecycle:
+  - tentative
+  - confirmed
+- slot: dog.daycare_location
+  type: required_care_slot
+  initial_state: missing
+  lifecycle:
+  - confirmed
+  - unresolved
+  - confirmed
+- slot: dog.breakfast_time
+  type: recurring_schedule
+  initial_state: missing
+  lifecycle:
+  - confirmed
+  - confirmed
+  - confirmed
+- slot: dog.preferred_lead
+  type: equipment_preference
+  initial_state: missing
+  lifecycle:
+  - confirmed
+  - confirmed
+  - confirmed
+optional_information:
+- Lumi responds to consistent care routines
+- Lena keeps emergency contacts in handoff notes
+transient_information:
+- turn_id: S3T7
+  description: momentary device event
+- turn_id: S5T3
+  description: momentary equipment readiness
+- turn_id: S6T1
+  description: incidental sound
+source_reuse_policy:
+  selected_sessions:
+  - D1
+  - D2
+  direct_support_required_for_adapted_facts: true
+  new_lifecycle_events_must_be_marked_newly_designed: true
+planned_sessions:
+- session_id: 1
+  purpose: establish identity and Friday care
+  facts_revealed:
+  - adopted Maltese
+  - tentative Lumi
+  - Campus Paws
+  - 07:30 breakfast
+- session_id: 2
+  purpose: confirm the name and use it
+  facts_revealed:
+  - positive reinforcement
+  - confirm Lumi
+  - green lead
+  - name-dependent registration note
+- session_id: 3
+  purpose: change breakfast and lose daycare
+  facts_revealed:
+  - blue crate
+  - 07:00 breakfast
+  - daycare unavailable
+  - transient phone
+- session_id: 4
+  purpose: revise routine without resolving daycare
+  facts_revealed:
+  - teal lead
+  - 07:15 breakfast
+  - Oak Street Vets
+  - feeding note independent of daycare
+- session_id: 5
+  purpose: clarify daycare during a handoff task
+  facts_revealed:
+  - Amy contact
+  - blue crate
+  - daycare-dependent handoff
+  - Riverside Pet Club
+- session_id: 6
+  purpose: settle equipment and request an integrated care header
+  facts_revealed:
+  - transient doorbell
+  - Pebble
+  - green lead restored
+  - name and daycare reused

@@ -1,0 +1,450 @@
+[
+  {
+    "memory_id": "m_0001_01",
+    "slot": "lin.degree_path",
+    "entity": "lin",
+    "attribute": "degree_path",
+    "value": "switch to psychology major",
+    "status": "tentative",
+    "source_turns": [
+      "S1T1"
+    ],
+    "valid_from": "S1T1",
+    "valid_until": "S3T5",
+    "supersedes": [],
+    "superseded_by": [
+      "m_0001_05"
+    ],
+    "confidence": 0.7,
+    "provenance": {
+      "derivation_type": "adapted_from_source",
+      "episode_evidence_turns": [
+        "S1T1"
+      ],
+      "episode_evidence_keywords": [
+        "switch completely to psychology",
+        "current major"
+      ],
+      "original_source_turn_refs": [
+        "D1:1",
+        "D1:2"
+      ],
+      "source_supported": true
+    }
+  },
+  {
+    "memory_id": "m_0001_02",
+    "slot": "lin.psychology_study",
+    "entity": "lin",
+    "attribute": "psychology_study",
+    "value": "take an introductory psychology course",
+    "status": "tentative",
+    "source_turns": [
+      "S1T5"
+    ],
+    "valid_from": "S1T5",
+    "valid_until": "S3T7",
+    "supersedes": [],
+    "superseded_by": [
+      "m_0001_06"
+    ],
+    "confidence": 0.8,
+    "provenance": {
+      "derivation_type": "adapted_from_source",
+      "episode_evidence_turns": [
+        "S1T5"
+      ],
+      "episode_evidence_keywords": [
+        "introductory psychology course"
+      ],
+      "original_source_turn_refs": [
+        "D1:5"
+      ],
+      "source_supported": true
+    }
+  },
+  {
+    "memory_id": "m_0001_03",
+    "slot": "lin.degree_path",
+    "entity": "lin",
+    "attribute": "degree_path",
+    "value": "keep current major and consider psychology minor",
+    "status": "tentative",
+    "source_turns": [
+      "S2T3"
+    ],
+    "valid_from": "S2T3",
+    "valid_until": "S3T5",
+    "supersedes": [],
+    "superseded_by": [
+      "m_0001_05"
+    ],
+    "confidence": 0.8,
+    "provenance": {
+      "derivation_type": "adapted_from_source",
+      "episode_evidence_turns": [
+        "S2T3"
+      ],
+      "episode_evidence_keywords": [
+        "keeping my current major",
+        "psychology minor",
+        "seriously considering"
+      ],
+      "original_source_turn_refs": [
+        "D1:8",
+        "D1:9"
+      ],
+      "source_supported": true
+    }
+  },
+  {
+    "memory_id": "m_0001_04",
+    "slot": "hci_application.target_program",
+    "entity": "hci_application",
+    "attribute": "target_program",
+    "value": "US master's in Human-Computer Interaction",
+    "status": "confirmed",
+    "source_turns": [
+      "S2T7"
+    ],
+    "valid_from": "S2T7",
+    "valid_until": null,
+    "supersedes": [],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "provenance": {
+      "derivation_type": "adapted_from_source",
+      "episode_evidence_turns": [
+        "S2T7"
+      ],
+      "episode_evidence_keywords": [
+        "master's in Human-Computer Interaction",
+        "in the US"
+      ],
+      "original_source_turn_refs": [
+        "D2:1",
+        "D2:3"
+      ],
+      "source_supported": true
+    }
+  },
+  {
+    "memory_id": "m_0001_05",
+    "slot": "lin.degree_path",
+    "entity": "lin",
+    "attribute": "degree_path",
+    "value": "keep current major",
+    "status": "confirmed",
+    "source_turns": [
+      "S3T5"
+    ],
+    "valid_from": "S3T5",
+    "valid_until": null,
+    "supersedes": [
+      "m_0001_01",
+      "m_0001_03"
+    ],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "provenance": {
+      "derivation_type": "adapted_from_source",
+      "episode_evidence_turns": [
+        "S3T5"
+      ],
+      "episode_evidence_keywords": [
+        "keeping my current major"
+      ],
+      "original_source_turn_refs": [
+        "D1:8",
+        "D1:13"
+      ],
+      "source_supported": true
+    }
+  },
+  {
+    "memory_id": "m_0001_06",
+    "slot": "lin.psychology_study",
+    "entity": "lin",
+    "attribute": "psychology_study",
+    "value": "psychology minor",
+    "status": "confirmed",
+    "source_turns": [
+      "S3T7"
+    ],
+    "valid_from": "S3T7",
+    "valid_until": null,
+    "supersedes": [
+      "m_0001_02"
+    ],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "provenance": {
+      "derivation_type": "adapted_from_source",
+      "episode_evidence_turns": [
+        "S3T7"
+      ],
+      "episode_evidence_keywords": [
+        "psychology minor"
+      ],
+      "original_source_turn_refs": [
+        "D1:11",
+        "D1:13"
+      ],
+      "source_supported": true
+    }
+  },
+  {
+    "memory_id": "m_0001_07",
+    "slot": "hci_application.round",
+    "entity": "hci_application",
+    "attribute": "round",
+    "value": "autumn 2027 intake",
+    "status": "confirmed",
+    "source_turns": [
+      "S3T9"
+    ],
+    "valid_from": "S3T9",
+    "valid_until": "S4T3",
+    "supersedes": [],
+    "superseded_by": [
+      "m_0001_08"
+    ],
+    "confidence": 1.0,
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S3T9"
+      ],
+      "episode_evidence_keywords": [
+        "autumn 2027 intake"
+      ],
+      "original_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "create a confirmed plan that can later be superseded"
+    }
+  },
+  {
+    "memory_id": "m_0001_08",
+    "slot": "hci_application.round",
+    "entity": "hci_application",
+    "attribute": "round",
+    "value": "autumn 2028 intake",
+    "status": "confirmed",
+    "source_turns": [
+      "S4T3"
+    ],
+    "valid_from": "S4T3",
+    "valid_until": null,
+    "supersedes": [
+      "m_0001_07"
+    ],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S4T3"
+      ],
+      "episode_evidence_keywords": [
+        "autumn 2028 intake"
+      ],
+      "original_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "realize a confirmed-to-superseded application timeline update"
+    }
+  },
+  {
+    "memory_id": "m_0001_09",
+    "slot": "hci_application.recommenders",
+    "entity": "hci_application",
+    "attribute": "recommenders",
+    "value": [
+      "academic advisor",
+      "research professor",
+      "course professor"
+    ],
+    "status": "tentative",
+    "source_turns": [
+      "S3T11"
+    ],
+    "valid_from": "S3T11",
+    "valid_until": "S4T7",
+    "supersedes": [
+      "m_0001_13"
+    ],
+    "superseded_by": [
+      "m_0001_10"
+    ],
+    "confidence": 0.7,
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S3T11"
+      ],
+      "episode_evidence_keywords": [
+        "academic advisor",
+        "research professor",
+        "course professor"
+      ],
+      "original_source_turn_refs": [],
+      "source_supported": false,
+      "inspiration_source_turn_refs": [
+        "D2:17",
+        "D2:18"
+      ],
+      "design_reason": "introduce tentative recommender candidates"
+    }
+  },
+  {
+    "memory_id": "m_0001_10",
+    "slot": "hci_application.recommenders",
+    "entity": "hci_application",
+    "attribute": "recommenders",
+    "value": [
+      "academic advisor",
+      "two project professors"
+    ],
+    "status": "unresolved",
+    "source_turns": [
+      "S4T7"
+    ],
+    "valid_from": "S4T7",
+    "valid_until": "S5T3",
+    "supersedes": [
+      "m_0001_09"
+    ],
+    "superseded_by": [
+      "m_0001_12"
+    ],
+    "confidence": 0.5,
+    "reason": "Lin has not confirmed which two project professors are available",
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S4T7"
+      ],
+      "episode_evidence_keywords": [
+        "academic advisor",
+        "two project professors"
+      ],
+      "original_source_turn_refs": [],
+      "source_supported": false,
+      "inspiration_source_turn_refs": [
+        "D2:17",
+        "D2:18"
+      ],
+      "design_reason": "create an unresolved slot for later clarification-oriented construction"
+    }
+  },
+  {
+    "memory_id": "m_0001_11",
+    "slot": "hci_application.project_professors",
+    "entity": "hci_application",
+    "attribute": "project_professors",
+    "value": [
+      "Professor Chen",
+      "Professor Wu"
+    ],
+    "status": "tentative",
+    "source_turns": [
+      "S4T9"
+    ],
+    "valid_from": "S4T9",
+    "valid_until": "S5T3",
+    "supersedes": [],
+    "superseded_by": [
+      "m_0001_12"
+    ],
+    "confidence": 0.6,
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S4T9"
+      ],
+      "episode_evidence_keywords": [
+        "Professor Chen",
+        "Professor Wu"
+      ],
+      "original_source_turn_refs": [],
+      "source_supported": false,
+      "inspiration_source_turn_refs": [
+        "D2:17",
+        "D2:18"
+      ],
+      "design_reason": "record named project-professor candidates without treating them as confirmed recommenders"
+    }
+  },
+  {
+    "memory_id": "m_0001_12",
+    "slot": "hci_application.recommenders",
+    "entity": "hci_application",
+    "attribute": "recommenders",
+    "value": [
+      "academic advisor",
+      "Professor Chen",
+      "Professor Wu"
+    ],
+    "status": "confirmed",
+    "source_turns": [
+      "S5T3"
+    ],
+    "valid_from": "S5T3",
+    "valid_until": null,
+    "supersedes": [
+      "m_0001_10",
+      "m_0001_11"
+    ],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S5T3"
+      ],
+      "episode_evidence_keywords": [
+        "academic advisor",
+        "Professor Chen",
+        "Professor Wu"
+      ],
+      "original_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "resolve the recommender lifecycle with explicit identities"
+    }
+  },
+  {
+    "memory_id": "m_0001_13",
+    "slot": "hci_application.recommenders",
+    "entity": "hci_application",
+    "attribute": "recommenders",
+    "value": [
+      "people from my project work"
+    ],
+    "status": "tentative",
+    "source_turns": [
+      "S2T9"
+    ],
+    "valid_from": "S2T9",
+    "valid_until": "S3T11",
+    "supersedes": [],
+    "superseded_by": [
+      "m_0001_09"
+    ],
+    "confidence": 0.4,
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S2T9"
+      ],
+      "episode_evidence_keywords": [
+        "recommendation letters",
+        "project side"
+      ],
+      "original_source_turn_refs": [],
+      "source_supported": false,
+      "inspiration_source_turn_refs": [
+        "D2:17"
+      ],
+      "design_reason": "earliest decisive evidence for the recommenders slot, placed three sessions before the S5T1 trigger so the span meets min_decisive_evidence_session_span"
+    }
+  }
+]

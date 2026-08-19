@@ -1,0 +1,11 @@
+# Benchmark runtime limits (step 0 §4).
+#
+# Status: max_memory_records is NOT frozen. specs/benchmark_protocol.md §4 records why:
+# 16 was derived from the gold unit peak, not measured against a running agent. The
+# The deterministic probe exists partly to settle it. See docs/EVALUATION.md.
+runtime_limits:
+  recent_context_limit: 4
+  max_memory_records: 20          # measured 2026-08-07: see benchmark_protocol.md §4
+  max_retrieved_records_per_turn: 8   # revised 2026-08-07 from 5: see benchmark_protocol.md §4
+  session_boundary_resets_raw_context: true
+  persistent_channel: benchmark_memory_api_only

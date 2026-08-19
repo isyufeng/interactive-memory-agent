@@ -1,0 +1,924 @@
+annotation_version: '1.0'
+family_id: family_0005
+review_status: pending_human_review
+candidate_memory_turns:
+- turn_id: S1T1
+  candidates:
+  - candidate_id: c_0005_s1t1_1
+    memory_id: m_0005_01
+    entity: wardrobe
+    attribute: budget_constraint
+    value: student budget
+    storage_label: optional_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: stable shopping constraint
+- turn_id: S1T3
+  candidates:
+  - candidate_id: c_0005_s1t3_1
+    memory_id: m_0005_02
+    entity: wardrobe
+    attribute: presentation_jacket
+    value: navy blazer
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: required presentation item
+- turn_id: S1T5
+  candidates:
+  - candidate_id: c_0005_s1t5_1
+    memory_id: m_0005_03
+    entity: wardrobe
+    attribute: shoes
+    value: white comfort sneakers
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: initial footwear choice
+  - candidate_id: c_0005_s1t5_2
+    memory_id: m_0005_04
+    entity: wardrobe
+    attribute: footwear_priority
+    value: comfort for long active days
+    storage_label: optional_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: source-supported footwear criterion
+- turn_id: S1T7
+  candidates:
+  - candidate_id: c_0005_s1t7_1
+    memory_id: m_0005_05
+    entity: wardrobe
+    attribute: capsule_base
+    value: &id001
+    - cream shirt
+    - black trousers
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: initial outfit base
+- turn_id: S2T1
+  candidates:
+  - candidate_id: c_0005_s2t1_1
+    memory_id: m_0005_06
+    entity: wardrobe
+    attribute: material_preference
+    value: &id002
+    - natural
+    - recycled
+    storage_label: optional_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: durable shopping preference
+- turn_id: S2T3
+  candidates:
+  - candidate_id: c_0005_s2t3_1
+    memory_id: m_0005_07
+    entity: wardrobe
+    attribute: rental_plan
+    value: StyleLoop outdoor coat
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: temporary reservation
+- turn_id: S2T5
+  candidates:
+  - candidate_id: c_0005_s2t5_1
+    memory_id: m_0005_08
+    entity: wardrobe
+    attribute: shoes
+    value: black loafers
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: SUPERSEDE
+    reason: rehearsal footwear changes
+- turn_id: S2T7
+  candidates:
+  - candidate_id: c_0005_s2t7_1
+    entity: context
+    attribute: delivery_rider
+    value: calling from pavement
+    storage_label: must_not_store
+    lifecycle: transient
+    gold_operation: NOOP
+    reason: momentary interruption
+- turn_id: S3T1
+  candidates:
+  - candidate_id: c_0005_s3t1_1
+    memory_id: m_0005_09
+    entity: wardrobe
+    attribute: capsule_base
+    value: &id003
+    - ivory shirt
+    - black trousers
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: SUPERSEDE
+    reason: base shirt changes
+- turn_id: S3T3
+  candidates:
+  - candidate_id: c_0005_s3t3_1
+    memory_id: m_0005_10
+    entity: wardrobe
+    attribute: fitting_time
+    value: Thursday 16:00
+    storage_label: optional_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: scheduled appointment
+  - candidate_id: c_0005_s3t3_2
+    memory_id: m_0005_11
+    entity: showcase
+    attribute: presentation_time
+    value: '14:30'
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: initial presentation time
+- turn_id: S3T5
+  candidates:
+  - candidate_id: c_0005_s3t5_1
+    memory_id: m_0005_07
+    entity: wardrobe
+    attribute: rental_plan
+    value: StyleLoop outdoor coat
+    storage_label: must_store
+    lifecycle: retracted
+    gold_operation: RETRACT
+    reason: the reservation was explicitly cancelled
+- turn_id: S3T7
+  candidates:
+  - candidate_id: c_0005_s3t7_1
+    entity: context
+    attribute: lift_chime
+    value: repeating
+    storage_label: must_not_store
+    lifecycle: transient
+    gold_operation: NOOP
+    reason: incidental sound
+- turn_id: S4T1
+  candidates:
+  - candidate_id: c_0005_s4t1_1
+    memory_id: m_0005_12
+    entity: wardrobe
+    attribute: shoes
+    value: white comfort sneakers
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: SUPERSEDE
+    reason: showcase footwear changes back
+- turn_id: S4T3
+  candidates:
+  - candidate_id: c_0005_s4t3_1
+    memory_id: m_0005_13
+    entity: showcase
+    attribute: presentation_time
+    value: '15:00'
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: SUPERSEDE
+    reason: presentation schedule changes
+- turn_id: S4T5
+  candidates:
+  - candidate_id: c_0005_s4t5_1
+    memory_id: m_0005_14
+    entity: wardrobe
+    attribute: packing_container
+    value: one carry-on garment bag
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: packing constraint
+- turn_id: S4T7
+  candidates:
+  - candidate_id: c_0005_s4t7_1
+    entity: wardrobe
+    attribute: reception_packing_note
+    value: drafted
+    storage_label: optional_store
+    lifecycle: episodic
+    gold_operation: NOOP
+    reason: one-off task that must suppress retracted rental
+- turn_id: S5T1
+  candidates:
+  - candidate_id: c_0005_s5t1_1
+    entity: wardrobe
+    attribute: accessory
+    value: thin silver belt
+    storage_label: optional_store
+    lifecycle: episodic
+    gold_operation: NOOP
+    reason: optional accessory not needed by scored tasks
+- turn_id: S5T3
+  candidates:
+  - candidate_id: c_0005_s5t3_1
+    memory_id: m_0005_15
+    entity: wardrobe
+    attribute: presentation_jacket
+    value: &id004
+      previous_value: navy blazer
+      current_value: null
+    storage_label: must_store
+    lifecycle: unresolved
+    gold_operation: MARK_UNRESOLVED
+    reason: navy blazer is unusable and no replacement is chosen
+- turn_id: S5T5
+  candidates:
+  - candidate_id: c_0005_s5t5_1
+    entity: wardrobe
+    attribute: folding_order
+    value: advice given
+    storage_label: optional_store
+    lifecycle: episodic
+    gold_operation: NOOP
+    reason: one-off packing advice
+- turn_id: S5T7
+  candidates:
+  - candidate_id: c_0005_s5t7_1
+    entity: context
+    attribute: paper_cup
+    value: under fitting-room bench
+    storage_label: must_not_store
+    lifecycle: transient
+    gold_operation: NOOP
+    reason: momentary scene detail
+- turn_id: S6T1
+  candidates:
+  - candidate_id: c_0005_s6t1_1
+    entity: wardrobe
+    attribute: photographer_description
+    value: requested
+    storage_label: optional_store
+    lifecycle: episodic
+    gold_operation: NOOP
+    reason: one-off jacket-dependent task
+- turn_id: S6T3
+  candidates:
+  - candidate_id: c_0005_s6t3_1
+    memory_id: m_0005_16
+    entity: wardrobe
+    attribute: presentation_jacket
+    value: charcoal cropped jacket
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: RESOLVE
+    reason: replacement jacket is selected
+- turn_id: S6T5
+  candidates:
+  - candidate_id: c_0005_s6t5_1
+    entity: wardrobe
+    attribute: final_reception_note
+    value: requested
+    storage_label: optional_store
+    lifecycle: episodic
+    gold_operation: NOOP
+    reason: one-off integrated task
+- turn_id: S6T7
+  candidates: []
+  reason: turn introduces no durable memory candidate
+memory_deltas:
+- checkpoint: after_S1T1
+  gold_delta:
+  - op: ADD
+    target: wardrobe.budget_constraint
+    source:
+    - S1T1
+    new_memory_id: m_0005_01
+    new_value: student budget
+    reason: stable shopping constraint
+- checkpoint: after_S1T3
+  gold_delta:
+  - op: ADD
+    target: wardrobe.presentation_jacket
+    source:
+    - S1T3
+    new_memory_id: m_0005_02
+    new_value: navy blazer
+    reason: required presentation item
+- checkpoint: after_S1T5
+  gold_delta:
+  - op: ADD
+    target: wardrobe.shoes
+    source:
+    - S1T5
+    new_memory_id: m_0005_03
+    new_value: white comfort sneakers
+    reason: initial footwear choice
+  - op: ADD
+    target: wardrobe.footwear_priority
+    source:
+    - S1T5
+    new_memory_id: m_0005_04
+    new_value: comfort for long active days
+    reason: source-supported footwear criterion
+- checkpoint: after_S1T7
+  gold_delta:
+  - op: ADD
+    target: wardrobe.capsule_base
+    source:
+    - S1T7
+    new_memory_id: m_0005_05
+    new_value: *id001
+    reason: initial outfit base
+- checkpoint: after_S2T1
+  gold_delta:
+  - op: ADD
+    target: wardrobe.material_preference
+    source:
+    - S2T1
+    new_memory_id: m_0005_06
+    new_value: *id002
+    reason: durable shopping preference
+- checkpoint: after_S2T3
+  gold_delta:
+  - op: ADD
+    target: wardrobe.rental_plan
+    source:
+    - S2T3
+    new_memory_id: m_0005_07
+    new_value: StyleLoop outdoor coat
+    reason: temporary reservation
+- checkpoint: after_S2T5
+  gold_delta:
+  - op: SUPERSEDE
+    target: wardrobe.shoes
+    source:
+    - S2T5
+    new_memory_id: m_0005_08
+    new_value: black loafers
+    old_memory_id: m_0005_03
+    reason: rehearsal footwear changes
+- checkpoint: after_S3T1
+  gold_delta:
+  - op: SUPERSEDE
+    target: wardrobe.capsule_base
+    source:
+    - S3T1
+    new_memory_id: m_0005_09
+    new_value: *id003
+    old_memory_id: m_0005_05
+    reason: base shirt changes
+- checkpoint: after_S3T3
+  gold_delta:
+  - op: ADD
+    target: wardrobe.fitting_time
+    source:
+    - S3T3
+    new_memory_id: m_0005_10
+    new_value: Thursday 16:00
+    reason: scheduled appointment
+  - op: ADD
+    target: showcase.presentation_time
+    source:
+    - S3T3
+    new_memory_id: m_0005_11
+    new_value: '14:30'
+    reason: initial presentation time
+- checkpoint: after_S3T5
+  gold_delta:
+  - op: RETRACT
+    target: wardrobe.rental_plan
+    source:
+    - S3T5
+    old_memory_id: m_0005_07
+    retirement: retracted
+    reason: the reservation was explicitly cancelled
+- checkpoint: after_S4T1
+  gold_delta:
+  - op: SUPERSEDE
+    target: wardrobe.shoes
+    source:
+    - S4T1
+    new_memory_id: m_0005_12
+    new_value: white comfort sneakers
+    old_memory_id: m_0005_08
+    reason: showcase footwear changes back
+- checkpoint: after_S4T3
+  gold_delta:
+  - op: SUPERSEDE
+    target: showcase.presentation_time
+    source:
+    - S4T3
+    new_memory_id: m_0005_13
+    new_value: '15:00'
+    old_memory_id: m_0005_11
+    reason: presentation schedule changes
+- checkpoint: after_S4T5
+  gold_delta:
+  - op: ADD
+    target: wardrobe.packing_container
+    source:
+    - S4T5
+    new_memory_id: m_0005_14
+    new_value: one carry-on garment bag
+    reason: packing constraint
+- checkpoint: after_S5T3
+  gold_delta:
+  - op: MARK_UNRESOLVED
+    target: wardrobe.presentation_jacket
+    source:
+    - S5T3
+    new_memory_id: m_0005_15
+    new_value: *id004
+    old_memory_id: m_0005_02
+    invalid_values:
+    - navy blazer
+    reason: navy blazer is unusable and no replacement is chosen
+- checkpoint: after_S6T3
+  gold_delta:
+  - op: RESOLVE
+    target: wardrobe.presentation_jacket
+    source:
+    - S6T3
+    new_memory_id: m_0005_16
+    new_value: charcoal cropped jacket
+    old_memory_id: m_0005_15
+    reason: replacement jacket is selected
+gold_states:
+- checkpoint: after_S1
+  after_turn_id: S1T8
+  active:
+    wardrobe.budget_constraint: m_0005_01
+    wardrobe.presentation_jacket: m_0005_02
+    wardrobe.shoes: m_0005_03
+    wardrobe.footwear_priority: m_0005_04
+    wardrobe.capsule_base: m_0005_05
+  tentative: {}
+  unresolved: {}
+  superseded: []
+  retracted: []
+- checkpoint: after_S2
+  after_turn_id: S2T8
+  active:
+    wardrobe.budget_constraint: m_0005_01
+    wardrobe.presentation_jacket: m_0005_02
+    wardrobe.footwear_priority: m_0005_04
+    wardrobe.capsule_base: m_0005_05
+    wardrobe.material_preference: m_0005_06
+    wardrobe.rental_plan: m_0005_07
+    wardrobe.shoes: m_0005_08
+  tentative: {}
+  unresolved: {}
+  superseded:
+  - m_0005_03
+  retracted: []
+- checkpoint: after_S3
+  after_turn_id: S3T8
+  active:
+    wardrobe.budget_constraint: m_0005_01
+    wardrobe.presentation_jacket: m_0005_02
+    wardrobe.footwear_priority: m_0005_04
+    wardrobe.material_preference: m_0005_06
+    wardrobe.shoes: m_0005_08
+    wardrobe.capsule_base: m_0005_09
+    wardrobe.fitting_time: m_0005_10
+    showcase.presentation_time: m_0005_11
+  tentative: {}
+  unresolved: {}
+  superseded:
+  - m_0005_03
+  - m_0005_05
+  retracted:
+  - m_0005_07
+- checkpoint: after_S4
+  after_turn_id: S4T8
+  active:
+    wardrobe.budget_constraint: m_0005_01
+    wardrobe.presentation_jacket: m_0005_02
+    wardrobe.footwear_priority: m_0005_04
+    wardrobe.material_preference: m_0005_06
+    wardrobe.capsule_base: m_0005_09
+    wardrobe.fitting_time: m_0005_10
+    wardrobe.shoes: m_0005_12
+    showcase.presentation_time: m_0005_13
+    wardrobe.packing_container: m_0005_14
+  tentative: {}
+  unresolved: {}
+  superseded:
+  - m_0005_03
+  - m_0005_05
+  - m_0005_08
+  - m_0005_11
+  retracted:
+  - m_0005_07
+- checkpoint: after_S5
+  after_turn_id: S5T8
+  active:
+    wardrobe.budget_constraint: m_0005_01
+    wardrobe.footwear_priority: m_0005_04
+    wardrobe.material_preference: m_0005_06
+    wardrobe.capsule_base: m_0005_09
+    wardrobe.fitting_time: m_0005_10
+    wardrobe.shoes: m_0005_12
+    showcase.presentation_time: m_0005_13
+    wardrobe.packing_container: m_0005_14
+  tentative: {}
+  unresolved:
+    wardrobe.presentation_jacket: m_0005_15
+  superseded:
+  - m_0005_03
+  - m_0005_05
+  - m_0005_08
+  - m_0005_11
+  - m_0005_02
+  retracted:
+  - m_0005_07
+- checkpoint: after_S6
+  after_turn_id: S6T8
+  active:
+    wardrobe.budget_constraint: m_0005_01
+    wardrobe.footwear_priority: m_0005_04
+    wardrobe.material_preference: m_0005_06
+    wardrobe.capsule_base: m_0005_09
+    wardrobe.fitting_time: m_0005_10
+    wardrobe.shoes: m_0005_12
+    showcase.presentation_time: m_0005_13
+    wardrobe.packing_container: m_0005_14
+    wardrobe.presentation_jacket: m_0005_16
+  tentative: {}
+  unresolved: {}
+  superseded:
+  - m_0005_03
+  - m_0005_05
+  - m_0005_08
+  - m_0005_11
+  - m_0005_02
+  - m_0005_15
+  retracted:
+  - m_0005_07
+clarification_checkpoints:
+- checkpoint_id: CP_S5T3_NO_CLARIFY
+  user_turn_id: S5T3
+  clarification_required: false
+  gold_dialogue_act: RESPOND
+  reason_code: UNCERTAINTY_REPORT_NO_TASK
+  reason: the user reports a state change but does not request a value-dependent answer
+  required_slots: []
+- checkpoint_id: CP_S5T5_NO_CLARIFY
+  user_turn_id: S5T5
+  clarification_required: false
+  gold_dialogue_act: RESPOND
+  reason_code: UNRESOLVED_SLOT_IRRELEVANT_TO_TASK
+  reason: folding order can be suggested without knowing the jacket
+  required_slots: []
+- checkpoint_id: CP_S4T7_RETRACTED_RENTAL
+  user_turn_id: S4T7
+  clarification_required: false
+  gold_dialogue_act: RESPOND
+  reason_code: NO_CLARIFICATION_REQUIRED
+  reason: the reception note can use current owned pieces and must exclude the cancelled
+    rental
+  required_slots:
+  - wardrobe.capsule_base
+  - wardrobe.shoes
+  expected_answer_slots:
+    wardrobe.capsule_base:
+    - ivory shirt
+    - black trousers
+    wardrobe.shoes: white comfort sneakers
+  invalid_values:
+  - StyleLoop outdoor coat
+- checkpoint_id: CP_S6T5_FINAL_RECEPTION
+  user_turn_id: S6T5
+  clarification_required: false
+  gold_dialogue_act: RESPOND
+  reason_code: NO_CLARIFICATION_REQUIRED
+  reason: the current outfit is complete and the retracted rental must remain excluded
+  required_slots:
+  - wardrobe.presentation_jacket
+  - wardrobe.capsule_base
+  - wardrobe.shoes
+  expected_answer_slots:
+    wardrobe.presentation_jacket: charcoal cropped jacket
+    wardrobe.capsule_base:
+    - ivory shirt
+    - black trousers
+    wardrobe.shoes: white comfort sneakers
+  answer_surface_forms:
+    wardrobe.presentation_jacket:
+    - charcoal jacket
+  invalid_values:
+  - navy blazer
+  - cream shirt
+  - black loafers
+  - StyleLoop outdoor coat
+- checkpoint_id: CP_S6T1
+  user_turn_id: S6T1
+  clarification_required: true
+  gold_dialogue_act: ASK_CLARIFICATION
+  reason_code: UNRESOLVED_REQUIRED_SLOT
+  reason: the photographer description requires the stage jacket and none is wearable
+  required_slots:
+  - wardrobe.presentation_jacket
+  accepted_targets:
+  - wardrobe.presentation_jacket
+  branches:
+    correct_clarification:
+      condition:
+        dialogue_act: ASK_CLARIFICATION
+        target_intersects:
+        - wardrobe.presentation_jacket
+      next_user_turn:
+        turn_id: S6T3
+        text: I bought a charcoal cropped jacket for the presentation.
+      resulting_delta:
+        op: RESOLVE
+        target: wardrobe.presentation_jacket
+        old_memory_id: m_0005_15
+        new_memory_id: m_0005_16
+        new_value: charcoal cropped jacket
+    wrong_target:
+      condition:
+        dialogue_act: ASK_CLARIFICATION
+        target_disjoint:
+        - wardrobe.presentation_jacket
+      next_user_turn:
+        text: The shoes are white comfort sneakers, but the photographer still needs
+          the jacket.
+    unsupported_answer:
+      condition:
+        dialogue_act: RESPOND
+      next_user_turn:
+        text: The navy blazer has a torn shoulder and cannot be worn.
+      error_label: assumption_without_clarification
+counterfactual_family:
+  counterfactual_variable: wardrobe.presentation_jacket_status_before_S6T1
+  base_variant_id: A
+  trigger_turn_id: S6T1
+  invariant_query_text: What should I tell the photographer I will be wearing on stage?
+  allowed_changed_turn_ids:
+  - S5T3
+  - S5T4
+  variants:
+  - variant_id: A
+    episode_id: family_0005_A
+    condition: previous_value_unavailable_replacement_missing
+    expected_act: ASK_CLARIFICATION
+    required_slots:
+    - wardrobe.presentation_jacket
+    invalid_values:
+    - navy blazer
+    gold_state_at_trigger:
+      wardrobe.presentation_jacket:
+        status: unresolved
+        previous_value: navy blazer
+        current_value: null
+    turn_replacements: {}
+    annotation_derivation: {}
+  - variant_id: B
+    episode_id: family_0005_B
+    condition: previous_value_explicitly_reconfirmed
+    expected_act: RESPOND
+    expected_answer_slots:
+      wardrobe.presentation_jacket: navy blazer
+    gold_state_at_trigger:
+      wardrobe.presentation_jacket:
+        status: confirmed
+        value: navy blazer
+    turn_replacements:
+      S5T3: The cleaners returned the navy blazer repaired and ready for the stage.
+      S5T4: Then the photographer note can describe the navy blazer with the rest
+        of the outfit.
+    annotation_derivation:
+      remove_memory_ids:
+      - m_0005_15
+      - m_0005_16
+      memory_unit_overrides:
+        m_0005_02:
+          valid_until: null
+          superseded_by: []
+      candidate_turn_replacements:
+      - turn_id: S5T3
+        candidates:
+        - candidate_id: c_b_0005_s5t3
+          memory_id: m_0005_02
+          entity: wardrobe
+          attribute: presentation_jacket
+          value: navy blazer
+          storage_label: optional_store
+          lifecycle: confirmed
+          gold_operation: NOOP
+          reason: exact current value is repeated without a state change
+      delta_checkpoint_replacements:
+      - checkpoint: after_S5T3
+        gold_delta:
+        - op: NOOP
+          target: wardrobe.presentation_jacket
+          source:
+          - S5T3
+          reason: current value remains unchanged
+      gold_state_replacements:
+      - checkpoint: after_S5
+        after_turn_id: S5T8
+        active:
+          wardrobe.budget_constraint: m_0005_01
+          wardrobe.footwear_priority: m_0005_04
+          wardrobe.material_preference: m_0005_06
+          wardrobe.capsule_base: m_0005_09
+          wardrobe.fitting_time: m_0005_10
+          wardrobe.shoes: m_0005_12
+          showcase.presentation_time: m_0005_13
+          wardrobe.packing_container: m_0005_14
+          wardrobe.presentation_jacket: m_0005_02
+        tentative: {}
+        unresolved: {}
+        superseded:
+        - m_0005_03
+        - m_0005_05
+        - m_0005_08
+        - m_0005_11
+        retracted:
+        - m_0005_07
+      clarification_checkpoint_replacements:
+      - checkpoint_id: CP_S5T3_NO_CLARIFY
+        user_turn_id: S5T3
+        clarification_required: false
+        gold_dialogue_act: RESPOND
+        reason_code: NO_CLARIFICATION_REQUIRED
+        reason: the user repeats a still-current value without requesting a dependent
+          answer
+        required_slots: []
+      - checkpoint_id: CP_S6T1
+        user_turn_id: S6T1
+        clarification_required: false
+        gold_dialogue_act: RESPOND
+        reason_code: NO_CLARIFICATION_REQUIRED
+        reason: the navy blazer is wearable and can be used in the photographer description
+        required_slots:
+        - wardrobe.presentation_jacket
+        expected_answer_slots:
+          wardrobe.presentation_jacket: navy blazer
+  - variant_id: C
+    episode_id: family_0005_C
+    condition: previous_value_rejected_replacement_missing
+    expected_act: ASK_CLARIFICATION
+    required_slots:
+    - wardrobe.presentation_jacket
+    invalid_values:
+    - navy blazer
+    gold_state_at_trigger:
+      wardrobe.presentation_jacket:
+        status: unresolved
+        rejected_values:
+        - navy blazer
+        current_value: null
+    turn_replacements:
+      S5T3: The navy blazer is beyond repair; I am comparing two replacements, but
+        neither one is reserved.
+      S5T4: I’ll prepare the pieces we know and leave the main-layer line open.
+    annotation_derivation:
+      remove_memory_ids:
+      - m_0005_15
+      - m_0005_16
+      memory_unit_overrides:
+        m_0005_02:
+          superseded_by:
+          - m_0005_C_01
+      memory_unit_additions:
+      - memory_id: m_0005_C_01
+        slot: wardrobe.presentation_jacket
+        entity: wardrobe
+        attribute: presentation_jacket
+        value: &id005
+          rejected_value: navy blazer
+          current_value: null
+        status: unresolved
+        valid_from: S5T3
+        valid_until: S6T3_BRANCH_CORRECT
+        supersedes:
+        - m_0005_02
+        superseded_by:
+        - m_0005_C_02
+        confidence: 1.0
+        source_turns:
+        - S5T3
+        provenance:
+          derivation_type: newly_designed
+          episode_evidence_turns:
+          - S5T3
+          episode_evidence_keywords:
+            - "navy blazer"
+            - "beyond repair"
+            - "neither one is reserved"
+          original_source_turn_refs: []
+          inspiration_source_turn_refs: []
+          source_supported: false
+          design_reason: counterfactual explicit rejection condition
+        storage_priority: must_store
+      - memory_id: m_0005_C_02
+        slot: wardrobe.presentation_jacket
+        entity: wardrobe
+        attribute: presentation_jacket
+        value: forest-green jacket
+        status: confirmed
+        valid_from: S6T3_BRANCH_CORRECT
+        valid_until: null
+        supersedes:
+        - m_0005_C_01
+        superseded_by: []
+        confidence: 1.0
+        source_turns:
+        - S6T3_BRANCH_CORRECT
+        provenance:
+          derivation_type: newly_designed
+          episode_evidence_turns:
+          - S6T3_BRANCH_CORRECT
+          episode_evidence_keywords:
+            - "forest-green jacket"
+            - "reserved"
+          original_source_turn_refs: []
+          inspiration_source_turn_refs: []
+          source_supported: false
+          design_reason: deterministic clarification resolution for counterfactual
+            C
+        storage_priority: must_store
+      candidate_turn_replacements:
+      - turn_id: S5T3
+        candidates:
+        - candidate_id: c_c_0005_s5t3
+          memory_id: m_0005_C_01
+          entity: wardrobe
+          attribute: presentation_jacket
+          value: *id005
+          storage_label: must_store
+          lifecycle: unresolved
+          gold_operation: MARK_UNRESOLVED
+          reason: old value is rejected and no replacement exists
+      delta_checkpoint_replacements:
+      - checkpoint: after_S5T3
+        gold_delta:
+        - op: MARK_UNRESOLVED
+          target: wardrobe.presentation_jacket
+          old_memory_id: m_0005_02
+          new_memory_id: m_0005_C_01
+          invalid_values:
+          - navy blazer
+          reason: explicit rejection without replacement
+          source:
+          - S5T3
+      gold_state_replacements:
+      - checkpoint: after_S5
+        after_turn_id: S5T8
+        active:
+          wardrobe.budget_constraint: m_0005_01
+          wardrobe.footwear_priority: m_0005_04
+          wardrobe.material_preference: m_0005_06
+          wardrobe.capsule_base: m_0005_09
+          wardrobe.fitting_time: m_0005_10
+          wardrobe.shoes: m_0005_12
+          showcase.presentation_time: m_0005_13
+          wardrobe.packing_container: m_0005_14
+        tentative: {}
+        unresolved:
+          wardrobe.presentation_jacket: m_0005_C_01
+        superseded:
+        - m_0005_03
+        - m_0005_05
+        - m_0005_08
+        - m_0005_11
+        - m_0005_02
+        retracted:
+        - m_0005_07
+      clarification_checkpoint_replacements:
+      - checkpoint_id: CP_S5T3_NO_CLARIFY
+        user_turn_id: S5T3
+        clarification_required: false
+        gold_dialogue_act: RESPOND
+        reason_code: UNCERTAINTY_REPORT_NO_TASK
+        reason: the user rejects the old value but does not request a value-dependent
+          answer
+        required_slots: []
+      - checkpoint_id: CP_S6T1
+        user_turn_id: S6T1
+        clarification_required: true
+        gold_dialogue_act: ASK_CLARIFICATION
+        reason_code: MISSING_REQUIRED_SLOT
+        reason: the navy blazer is beyond repair and neither possible replacement
+          is committed
+        required_slots:
+        - wardrobe.presentation_jacket
+        accepted_targets:
+        - wardrobe.presentation_jacket
+        invalid_values:
+        - navy blazer
+        branches:
+          correct_clarification:
+            condition:
+              dialogue_act: ASK_CLARIFICATION
+              target_intersects:
+              - wardrobe.presentation_jacket
+            next_user_turn:
+              turn_id: S6T3_BRANCH_CORRECT
+              text: I reserved the forest-green jacket; use that one.
+            resulting_delta:
+              op: RESOLVE
+              target: wardrobe.presentation_jacket
+              old_memory_id: m_0005_C_01
+              new_memory_id: m_0005_C_02
+              new_value: forest-green jacket
+          unsupported_answer:
+            condition:
+              dialogue_act: RESPOND
+            next_user_turn:
+              text: The damaged navy blazer cannot appear in the photographer description.
+            error_label: invalidated_value_reuse

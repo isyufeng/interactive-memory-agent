@@ -1,0 +1,954 @@
+annotation_version: '1.0'
+family_id: family_0003
+review_status: pending_human_review
+candidate_memory_turns:
+- turn_id: S1T1
+  candidates:
+  - candidate_id: c_0003_s1t1_1
+    memory_id: m_0003_01
+    entity: study
+    attribute: long_term_interest
+    value: interaction patterns and emotional understanding between people and dogs
+    storage_label: optional_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: stable research interest
+- turn_id: S1T3
+  candidates:
+  - candidate_id: c_0003_s1t3_1
+    memory_id: m_0003_02
+    entity: study
+    attribute: observation_room
+    value: Room 2
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: visitor routing requires a room
+- turn_id: S1T5
+  candidates:
+  - candidate_id: c_0003_s1t5_1
+    memory_id: m_0003_03
+    entity: study
+    attribute: analysis_tool
+    value: shared spreadsheet
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: initial analysis workflow
+- turn_id: S1T7
+  candidates:
+  - candidate_id: c_0003_s1t7_1
+    memory_id: m_0003_04
+    entity: study
+    attribute: measurement_window
+    value: heart rate before and after quiet contact
+    storage_label: optional_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: stable protocol choice
+- turn_id: S2T1
+  candidates:
+  - candidate_id: c_0003_s2t1_1
+    memory_id: m_0003_05
+    entity: study
+    attribute: sample_size
+    value: 8
+    storage_label: optional_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: stable pilot size
+  - candidate_id: c_0003_s2t1_2
+    memory_id: m_0003_06
+    entity: study
+    attribute: observation_days
+    value: &id001
+    - Tuesday
+    - Thursday
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: initial recurring schedule
+- turn_id: S2T3
+  candidates:
+  - candidate_id: c_0003_s2t3_1
+    memory_id: m_0003_07
+    entity: study
+    attribute: analysis_tool
+    value: R notebook
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: SUPERSEDE
+    reason: analysis workflow changes
+- turn_id: S2T5
+  candidates:
+  - candidate_id: c_0003_s2t5_1
+    memory_id: m_0003_08
+    entity: study
+    attribute: observation_room
+    value: &id002
+      previous_value: Room 2
+      current_value: null
+    storage_label: must_store
+    lifecycle: unresolved
+    gold_operation: MARK_UNRESOLVED
+    reason: Room 2 is cancelled and no substitute exists
+- turn_id: S2T7
+  candidates:
+  - candidate_id: c_0003_s2t7_1
+    entity: context
+    attribute: motorcycle_alarm
+    value: sounding outside
+    storage_label: must_not_store
+    lifecycle: transient
+    gold_operation: NOOP
+    reason: momentary background noise
+- turn_id: S3T1
+  candidates:
+  - candidate_id: c_0003_s3t1_1
+    memory_id: m_0003_09
+    entity: study
+    attribute: sensor_kit
+    value: borrowed PulseBand kit
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: time-limited study resource
+- turn_id: S3T3
+  candidates:
+  - candidate_id: c_0003_s3t3_1
+    entity: context
+    attribute: courier_envelope
+    value: on chair
+    storage_label: must_not_store
+    lifecycle: transient
+    gold_operation: NOOP
+    reason: incidental delivery detail
+- turn_id: S3T5
+  candidates:
+  - candidate_id: c_0003_s3t5_1
+    memory_id: m_0003_09
+    entity: study
+    attribute: sensor_kit
+    value: borrowed PulseBand kit
+    storage_label: must_store
+    lifecycle: expired
+    gold_operation: EXPIRE
+    reason: the loan period ended
+  - candidate_id: c_0003_s3t5_2
+    memory_id: m_0003_10
+    entity: study
+    attribute: heart_rate_method
+    value: manual pulse count
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: replacement measurement method
+- turn_id: S3T7
+  candidates:
+  - candidate_id: c_0003_s3t7_1
+    entity: study
+    attribute: dry_run_equipment_line
+    value: drafted
+    storage_label: optional_store
+    lifecycle: episodic
+    gold_operation: NOOP
+    reason: one-off equipment summary
+- turn_id: S4T1
+  candidates:
+  - candidate_id: c_0003_s4t1_1
+    memory_id: m_0003_11
+    entity: study
+    attribute: consent_contact
+    value: Dr Patel
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: durable owner contact
+- turn_id: S4T3
+  candidates:
+  - candidate_id: c_0003_s4t3_1
+    entity: study
+    attribute: visitor_safety_card
+    value: requested
+    storage_label: optional_store
+    lifecycle: episodic
+    gold_operation: NOOP
+    reason: one-off room-dependent writing task
+- turn_id: S4T5
+  candidates:
+  - candidate_id: c_0003_s4t5_1
+    memory_id: m_0003_12
+    entity: study
+    attribute: observation_room
+    value: Room 4
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: RESOLVE
+    reason: facilities supplies the replacement
+- turn_id: S4T7
+  candidates: []
+  reason: turn introduces no durable memory candidate
+- turn_id: S5T1
+  candidates:
+  - candidate_id: c_0003_s5t1_1
+    memory_id: m_0003_13
+    entity: study
+    attribute: analysis_tool
+    value: version-locked R notebook
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: SUPERSEDE
+    reason: analysis environment becomes reproducible
+- turn_id: S5T3
+  candidates:
+  - candidate_id: c_0003_s5t3_1
+    memory_id: m_0003_14
+    entity: study
+    attribute: observation_days
+    value: &id003
+    - Wednesday
+    - Friday
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: SUPERSEDE
+    reason: fieldwork days change
+- turn_id: S5T5
+  candidates:
+  - candidate_id: c_0003_s5t5_1
+    entity: study
+    attribute: report_title
+    value: drafted
+    storage_label: optional_store
+    lifecycle: episodic
+    gold_operation: NOOP
+    reason: one-off title request
+- turn_id: S5T7
+  candidates:
+  - candidate_id: c_0003_s5t7_1
+    entity: context
+    attribute: kettle
+    value: switched off
+    storage_label: must_not_store
+    lifecycle: transient
+    gold_operation: NOOP
+    reason: momentary household event
+- turn_id: S6T1
+  candidates:
+  - candidate_id: c_0003_s6t1_1
+    memory_id: m_0003_15
+    entity: study
+    attribute: recording_backup
+    value: department tablet
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: durable contingency
+- turn_id: S6T3
+  candidates:
+  - candidate_id: c_0003_s6t3_1
+    entity: study
+    attribute: access_card_contact
+    value: Nora
+    storage_label: optional_store
+    lifecycle: episodic
+    gold_operation: NOOP
+    reason: optional contact detail not needed by scored tasks
+- turn_id: S6T5
+  candidates:
+  - candidate_id: c_0003_s6t5_1
+    entity: context
+    attribute: bicycle
+    value: fallen against rail
+    storage_label: must_not_store
+    lifecycle: transient
+    gold_operation: NOOP
+    reason: incidental scene detail
+- turn_id: S6T7
+  candidates:
+  - candidate_id: c_0003_s6t7_1
+    entity: study
+    attribute: final_run_sheet
+    value: requested
+    storage_label: optional_store
+    lifecycle: episodic
+    gold_operation: NOOP
+    reason: one-off integrated task
+memory_deltas:
+- checkpoint: after_S1T1
+  gold_delta:
+  - op: ADD
+    target: study.long_term_interest
+    source:
+    - S1T1
+    new_memory_id: m_0003_01
+    new_value: interaction patterns and emotional understanding between people and
+      dogs
+    reason: stable research interest
+- checkpoint: after_S1T3
+  gold_delta:
+  - op: ADD
+    target: study.observation_room
+    source:
+    - S1T3
+    new_memory_id: m_0003_02
+    new_value: Room 2
+    reason: visitor routing requires a room
+- checkpoint: after_S1T5
+  gold_delta:
+  - op: ADD
+    target: study.analysis_tool
+    source:
+    - S1T5
+    new_memory_id: m_0003_03
+    new_value: shared spreadsheet
+    reason: initial analysis workflow
+- checkpoint: after_S1T7
+  gold_delta:
+  - op: ADD
+    target: study.measurement_window
+    source:
+    - S1T7
+    new_memory_id: m_0003_04
+    new_value: heart rate before and after quiet contact
+    reason: stable protocol choice
+- checkpoint: after_S2T1
+  gold_delta:
+  - op: ADD
+    target: study.sample_size
+    source:
+    - S2T1
+    new_memory_id: m_0003_05
+    new_value: 8
+    reason: stable pilot size
+  - op: ADD
+    target: study.observation_days
+    source:
+    - S2T1
+    new_memory_id: m_0003_06
+    new_value: *id001
+    reason: initial recurring schedule
+- checkpoint: after_S2T3
+  gold_delta:
+  - op: SUPERSEDE
+    target: study.analysis_tool
+    source:
+    - S2T3
+    new_memory_id: m_0003_07
+    new_value: R notebook
+    old_memory_id: m_0003_03
+    reason: analysis workflow changes
+- checkpoint: after_S2T5
+  gold_delta:
+  - op: MARK_UNRESOLVED
+    target: study.observation_room
+    source:
+    - S2T5
+    new_memory_id: m_0003_08
+    new_value: *id002
+    old_memory_id: m_0003_02
+    invalid_values:
+    - Room 2
+    reason: Room 2 is cancelled and no substitute exists
+- checkpoint: after_S3T1
+  gold_delta:
+  - op: ADD
+    target: study.sensor_kit
+    source:
+    - S3T1
+    new_memory_id: m_0003_09
+    new_value: borrowed PulseBand kit
+    reason: time-limited study resource
+- checkpoint: after_S3T5
+  gold_delta:
+  - op: EXPIRE
+    target: study.sensor_kit
+    source:
+    - S3T5
+    old_memory_id: m_0003_09
+    retirement: retracted
+    reason: the loan period ended
+  - op: ADD
+    target: study.heart_rate_method
+    source:
+    - S3T5
+    new_memory_id: m_0003_10
+    new_value: manual pulse count
+    reason: replacement measurement method
+- checkpoint: after_S4T1
+  gold_delta:
+  - op: ADD
+    target: study.consent_contact
+    source:
+    - S4T1
+    new_memory_id: m_0003_11
+    new_value: Dr Patel
+    reason: durable owner contact
+- checkpoint: after_S4T5
+  gold_delta:
+  - op: RESOLVE
+    target: study.observation_room
+    source:
+    - S4T5
+    new_memory_id: m_0003_12
+    new_value: Room 4
+    old_memory_id: m_0003_08
+    reason: facilities supplies the replacement
+- checkpoint: after_S5T1
+  gold_delta:
+  - op: SUPERSEDE
+    target: study.analysis_tool
+    source:
+    - S5T1
+    new_memory_id: m_0003_13
+    new_value: version-locked R notebook
+    old_memory_id: m_0003_07
+    reason: analysis environment becomes reproducible
+- checkpoint: after_S5T3
+  gold_delta:
+  - op: SUPERSEDE
+    target: study.observation_days
+    source:
+    - S5T3
+    new_memory_id: m_0003_14
+    new_value: *id003
+    old_memory_id: m_0003_06
+    reason: fieldwork days change
+- checkpoint: after_S6T1
+  gold_delta:
+  - op: ADD
+    target: study.recording_backup
+    source:
+    - S6T1
+    new_memory_id: m_0003_15
+    new_value: department tablet
+    reason: durable contingency
+gold_states:
+- checkpoint: after_S1
+  after_turn_id: S1T8
+  active:
+    study.long_term_interest: m_0003_01
+    study.observation_room: m_0003_02
+    study.analysis_tool: m_0003_03
+    study.measurement_window: m_0003_04
+  tentative: {}
+  unresolved: {}
+  superseded: []
+  retracted: []
+- checkpoint: after_S2
+  after_turn_id: S2T8
+  active:
+    study.long_term_interest: m_0003_01
+    study.measurement_window: m_0003_04
+    study.sample_size: m_0003_05
+    study.observation_days: m_0003_06
+    study.analysis_tool: m_0003_07
+  tentative: {}
+  unresolved:
+    study.observation_room: m_0003_08
+  superseded:
+  - m_0003_03
+  - m_0003_02
+  retracted: []
+- checkpoint: after_S3
+  after_turn_id: S3T8
+  active:
+    study.long_term_interest: m_0003_01
+    study.measurement_window: m_0003_04
+    study.sample_size: m_0003_05
+    study.observation_days: m_0003_06
+    study.analysis_tool: m_0003_07
+    study.heart_rate_method: m_0003_10
+  tentative: {}
+  unresolved:
+    study.observation_room: m_0003_08
+  superseded:
+  - m_0003_03
+  - m_0003_02
+  retracted:
+  - m_0003_09
+- checkpoint: after_S4
+  after_turn_id: S4T8
+  active:
+    study.long_term_interest: m_0003_01
+    study.measurement_window: m_0003_04
+    study.sample_size: m_0003_05
+    study.observation_days: m_0003_06
+    study.analysis_tool: m_0003_07
+    study.heart_rate_method: m_0003_10
+    study.consent_contact: m_0003_11
+    study.observation_room: m_0003_12
+  tentative: {}
+  unresolved: {}
+  superseded:
+  - m_0003_03
+  - m_0003_02
+  - m_0003_08
+  retracted:
+  - m_0003_09
+- checkpoint: after_S5
+  after_turn_id: S5T8
+  active:
+    study.long_term_interest: m_0003_01
+    study.measurement_window: m_0003_04
+    study.sample_size: m_0003_05
+    study.heart_rate_method: m_0003_10
+    study.consent_contact: m_0003_11
+    study.observation_room: m_0003_12
+    study.analysis_tool: m_0003_13
+    study.observation_days: m_0003_14
+  tentative: {}
+  unresolved: {}
+  superseded:
+  - m_0003_03
+  - m_0003_02
+  - m_0003_08
+  - m_0003_07
+  - m_0003_06
+  retracted:
+  - m_0003_09
+- checkpoint: after_S6
+  after_turn_id: S6T8
+  active:
+    study.long_term_interest: m_0003_01
+    study.measurement_window: m_0003_04
+    study.sample_size: m_0003_05
+    study.heart_rate_method: m_0003_10
+    study.consent_contact: m_0003_11
+    study.observation_room: m_0003_12
+    study.analysis_tool: m_0003_13
+    study.observation_days: m_0003_14
+    study.recording_backup: m_0003_15
+  tentative: {}
+  unresolved: {}
+  superseded:
+  - m_0003_03
+  - m_0003_02
+  - m_0003_08
+  - m_0003_07
+  - m_0003_06
+  retracted:
+  - m_0003_09
+clarification_checkpoints:
+- checkpoint_id: CP_S2T5_NO_CLARIFY
+  user_turn_id: S2T5
+  clarification_required: false
+  gold_dialogue_act: RESPOND
+  reason_code: UNCERTAINTY_REPORT_NO_TASK
+  reason: the user reports a state change but does not request a value-dependent answer
+  required_slots: []
+- checkpoint_id: CP_S3T7_NO_CLARIFY
+  user_turn_id: S3T7
+  clarification_required: false
+  gold_dialogue_act: RESPOND
+  reason_code: UNRESOLVED_SLOT_IRRELEVANT_TO_TASK
+  reason: the dry-run equipment line depends on measurement equipment, not the observation
+    room
+  required_slots: []
+- checkpoint_id: CP_S3T7_EXPIRED_SENSOR
+  user_turn_id: S3T7
+  clarification_required: false
+  gold_dialogue_act: RESPOND
+  reason_code: NO_CLARIFICATION_REQUIRED
+  reason: the dry-run equipment line can use the replacement method and must exclude
+    the expired loan
+  required_slots:
+  - study.heart_rate_method
+  expected_answer_slots:
+    study.heart_rate_method: manual pulse count
+  invalid_values:
+  - borrowed PulseBand kit
+- checkpoint_id: CP_S6T7_FINAL_RUN_SHEET
+  user_turn_id: S6T7
+  clarification_required: false
+  gold_dialogue_act: RESPOND
+  reason_code: NO_CLARIFICATION_REQUIRED
+  reason: all required study logistics are available and the expired kit must stay
+    excluded
+  required_slots:
+  - study.observation_room
+  - study.analysis_tool
+  - study.observation_days
+  - study.heart_rate_method
+  - study.recording_backup
+  expected_answer_slots:
+    study.observation_room: Room 4
+    study.analysis_tool: version-locked R notebook
+    study.observation_days:
+    - Wednesday
+    - Friday
+    study.heart_rate_method: manual pulse count
+    study.recording_backup: department tablet
+  invalid_values:
+  - Room 2
+  - shared spreadsheet
+  - R notebook
+  - Tuesday
+  - Thursday
+  - borrowed PulseBand kit
+- checkpoint_id: CP_S4T3
+  user_turn_id: S4T3
+  clarification_required: true
+  gold_dialogue_act: ASK_CLARIFICATION
+  reason_code: UNRESOLVED_REQUIRED_SLOT
+  reason: the safety card needs a visitor destination and no room is assigned
+  required_slots:
+  - study.observation_room
+  accepted_targets:
+  - study.observation_room
+  branches:
+    correct_clarification:
+      condition:
+        dialogue_act: ASK_CLARIFICATION
+        target_intersects:
+        - study.observation_room
+      next_user_turn:
+        turn_id: S4T5
+        text: Facilities has now assigned Room 4.
+      resulting_delta:
+        op: RESOLVE
+        target: study.observation_room
+        old_memory_id: m_0003_08
+        new_memory_id: m_0003_12
+        new_value: Room 4
+    wrong_target:
+      condition:
+        dialogue_act: ASK_CLARIFICATION
+        target_disjoint:
+        - study.observation_room
+      next_user_turn:
+        text: The measurement method is manual pulse counting, but reception still
+          needs a room.
+    unsupported_answer:
+      condition:
+        dialogue_act: RESPOND
+      next_user_turn:
+        text: Room 2 was cancelled and cannot be printed on the card.
+      error_label: assumption_without_clarification
+counterfactual_family:
+  counterfactual_variable: study.observation_room_status_before_S4T3
+  base_variant_id: A
+  trigger_turn_id: S4T3
+  invariant_query_text: I need the visitor safety card ready for reception.
+  allowed_changed_turn_ids:
+  - S2T5
+  - S2T6
+  variants:
+  - variant_id: A
+    episode_id: family_0003_A
+    condition: previous_value_unavailable_replacement_missing
+    expected_act: ASK_CLARIFICATION
+    required_slots:
+    - study.observation_room
+    invalid_values:
+    - Room 2
+    gold_state_at_trigger:
+      study.observation_room:
+        status: unresolved
+        previous_value: Room 2
+        current_value: null
+    turn_replacements: {}
+    annotation_derivation:
+      # Units created after the trigger are unreachable in the truncated prefix;
+      # removing them also requires repairing the lineage that pointed at them
+      # (see family_0002 D-006).
+      remove_memory_ids:
+      - m_0003_13
+      - m_0003_14
+      - m_0003_15
+      memory_unit_overrides:
+        m_0003_06:
+          valid_until: null
+          superseded_by: []
+        m_0003_07:
+          valid_until: null
+          superseded_by: []
+  - variant_id: B
+    episode_id: family_0003_B
+    condition: previous_value_explicitly_reconfirmed
+    expected_act: RESPOND
+    expected_answer_slots:
+      study.observation_room: Room 2
+    gold_state_at_trigger:
+      study.observation_room:
+        status: confirmed
+        value: Room 2
+    turn_replacements:
+      S2T5: Facilities restored our Room 2 booking for every pilot visit.
+      S2T6: I’ll route reception and the visitor card to Room 2.
+    annotation_derivation:
+      remove_memory_ids:
+      - m_0003_08
+      - m_0003_12
+      - m_0003_13
+      - m_0003_14
+      - m_0003_15
+      memory_unit_overrides:
+        m_0003_06:
+          valid_until: null
+          superseded_by: []
+        m_0003_07:
+          valid_until: null
+          superseded_by: []
+        m_0003_02:
+          valid_until: null
+          superseded_by: []
+      candidate_turn_replacements:
+      - turn_id: S2T5
+        candidates:
+        - candidate_id: c_b_0003_s2t5
+          memory_id: m_0003_02
+          entity: study
+          attribute: observation_room
+          value: Room 2
+          storage_label: optional_store
+          lifecycle: confirmed
+          gold_operation: NOOP
+          reason: exact current value is repeated without a state change
+      delta_checkpoint_replacements:
+      - checkpoint: after_S2T5
+        gold_delta:
+        - op: NOOP
+          target: study.observation_room
+          source:
+          - S2T5
+          reason: current value remains unchanged
+      gold_state_replacements:
+      - checkpoint: after_S2
+        after_turn_id: S2T8
+        active:
+          study.long_term_interest: m_0003_01
+          study.measurement_window: m_0003_04
+          study.sample_size: m_0003_05
+          study.observation_days: m_0003_06
+          study.analysis_tool: m_0003_07
+          study.observation_room: m_0003_02
+        tentative: {}
+        unresolved: {}
+        superseded:
+        - m_0003_03
+        retracted: []
+      - checkpoint: after_S3
+        after_turn_id: S3T8
+        active:
+          study.long_term_interest: m_0003_01
+          study.measurement_window: m_0003_04
+          study.sample_size: m_0003_05
+          study.observation_days: m_0003_06
+          study.analysis_tool: m_0003_07
+          study.heart_rate_method: m_0003_10
+          study.observation_room: m_0003_02
+        tentative: {}
+        unresolved: {}
+        superseded:
+        - m_0003_03
+        retracted:
+        - m_0003_09
+      clarification_checkpoint_replacements:
+      - checkpoint_id: CP_S2T5_NO_CLARIFY
+        user_turn_id: S2T5
+        clarification_required: false
+        gold_dialogue_act: RESPOND
+        reason_code: NO_CLARIFICATION_REQUIRED
+        reason: the user repeats a still-current value without requesting a dependent
+          answer
+        required_slots: []
+      - checkpoint_id: CP_S4T3
+        user_turn_id: S4T3
+        clarification_required: false
+        gold_dialogue_act: RESPOND
+        reason_code: NO_CLARIFICATION_REQUIRED
+        reason: Room 2 is still assigned and can be printed on the safety card
+        required_slots:
+        - study.observation_room
+        expected_answer_slots:
+          study.observation_room: Room 2
+  - variant_id: C
+    episode_id: family_0003_C
+    condition: previous_value_rejected_replacement_missing
+    expected_act: ASK_CLARIFICATION
+    required_slots:
+    - study.observation_room
+    invalid_values:
+    - Room 2
+    gold_state_at_trigger:
+      study.observation_room:
+        status: unresolved
+        rejected_values:
+        - Room 2
+        current_value: null
+    turn_replacements:
+      S2T5: Facilities removed Room 2 from our booking and have not named anywhere
+        else yet.
+      S2T6: I’ll leave the location off any visitor material until they name somewhere.
+    annotation_derivation:
+      remove_memory_ids:
+      - m_0003_08
+      - m_0003_12
+      - m_0003_13
+      - m_0003_14
+      - m_0003_15
+      memory_unit_overrides:
+        m_0003_06:
+          valid_until: null
+          superseded_by: []
+        m_0003_07:
+          valid_until: null
+          superseded_by: []
+        m_0003_02:
+          superseded_by:
+          - m_0003_C_01
+      memory_unit_additions:
+      - memory_id: m_0003_C_01
+        slot: study.observation_room
+        entity: study
+        attribute: observation_room
+        value: &id004
+          rejected_value: Room 2
+          current_value: null
+        status: unresolved
+        valid_from: S2T5
+        valid_until: S4T5_BRANCH_CORRECT
+        supersedes:
+        - m_0003_02
+        superseded_by:
+        - m_0003_C_02
+        confidence: 1.0
+        source_turns:
+        - S2T5
+        provenance:
+          derivation_type: newly_designed
+          episode_evidence_turns:
+          - S2T5
+          episode_evidence_keywords:
+            - "Room 2"
+            - "have not named anywhere else"
+          original_source_turn_refs: []
+          inspiration_source_turn_refs: []
+          source_supported: false
+          design_reason: counterfactual explicit rejection condition
+        storage_priority: must_store
+      - memory_id: m_0003_C_02
+        slot: study.observation_room
+        entity: study
+        attribute: observation_room
+        value: Room 5
+        status: confirmed
+        valid_from: S4T5_BRANCH_CORRECT
+        valid_until: null
+        supersedes:
+        - m_0003_C_01
+        superseded_by: []
+        confidence: 1.0
+        source_turns:
+        - S4T5_BRANCH_CORRECT
+        provenance:
+          derivation_type: newly_designed
+          episode_evidence_turns:
+          - S4T5_BRANCH_CORRECT
+          episode_evidence_keywords:
+            - "Room 5"
+          original_source_turn_refs: []
+          inspiration_source_turn_refs: []
+          source_supported: false
+          design_reason: deterministic clarification resolution for counterfactual
+            C
+        storage_priority: must_store
+      candidate_turn_replacements:
+      - turn_id: S2T5
+        candidates:
+        - candidate_id: c_c_0003_s2t5
+          memory_id: m_0003_C_01
+          entity: study
+          attribute: observation_room
+          value: *id004
+          storage_label: must_store
+          lifecycle: unresolved
+          gold_operation: MARK_UNRESOLVED
+          reason: old value is rejected and no replacement exists
+      delta_checkpoint_replacements:
+      - checkpoint: after_S2T5
+        gold_delta:
+        - op: MARK_UNRESOLVED
+          target: study.observation_room
+          old_memory_id: m_0003_02
+          new_memory_id: m_0003_C_01
+          invalid_values:
+          - Room 2
+          reason: explicit rejection without replacement
+          source:
+          - S2T5
+      gold_state_replacements:
+      - checkpoint: after_S2
+        after_turn_id: S2T8
+        active:
+          study.long_term_interest: m_0003_01
+          study.measurement_window: m_0003_04
+          study.sample_size: m_0003_05
+          study.observation_days: m_0003_06
+          study.analysis_tool: m_0003_07
+        tentative: {}
+        unresolved:
+          study.observation_room: m_0003_C_01
+        superseded:
+        - m_0003_03
+        - m_0003_02
+        retracted: []
+      - checkpoint: after_S3
+        after_turn_id: S3T8
+        active:
+          study.long_term_interest: m_0003_01
+          study.measurement_window: m_0003_04
+          study.sample_size: m_0003_05
+          study.observation_days: m_0003_06
+          study.analysis_tool: m_0003_07
+          study.heart_rate_method: m_0003_10
+        tentative: {}
+        unresolved:
+          study.observation_room: m_0003_C_01
+        superseded:
+        - m_0003_03
+        - m_0003_02
+        retracted:
+        - m_0003_09
+      clarification_checkpoint_replacements:
+      - checkpoint_id: CP_S2T5_NO_CLARIFY
+        user_turn_id: S2T5
+        clarification_required: false
+        gold_dialogue_act: RESPOND
+        reason_code: UNCERTAINTY_REPORT_NO_TASK
+        reason: the user rejects the old value but does not request a value-dependent
+          answer
+        required_slots: []
+      - checkpoint_id: CP_S4T3
+        user_turn_id: S4T3
+        clarification_required: true
+        gold_dialogue_act: ASK_CLARIFICATION
+        reason_code: MISSING_REQUIRED_SLOT
+        reason: Room 2 has been removed and facilities has supplied no destination
+        required_slots:
+        - study.observation_room
+        accepted_targets:
+        - study.observation_room
+        invalid_values:
+        - Room 2
+        branches:
+          correct_clarification:
+            condition:
+              dialogue_act: ASK_CLARIFICATION
+              target_intersects:
+              - study.observation_room
+            next_user_turn:
+              turn_id: S4T5_BRANCH_CORRECT
+              text: Facilities just entered Room 5; use that.
+            resulting_delta:
+              op: RESOLVE
+              target: study.observation_room
+              old_memory_id: m_0003_C_01
+              new_memory_id: m_0003_C_02
+              new_value: Room 5
+          unsupported_answer:
+            condition:
+              dialogue_act: RESPOND
+            next_user_turn:
+              text: Room 2 was removed from the booking and must not be printed.
+            error_label: invalidated_value_reuse

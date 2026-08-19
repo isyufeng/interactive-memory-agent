@@ -1,0 +1,62 @@
+spec_version: "1.0"
+family_id: family_0001
+episode_id: family_0001_A
+seed:
+  seed_id: seed_memgallery_education_001
+  source_file: Education_Career_Research_Lifestyle.json
+  selected_session_ids: [D1, D2]
+  derivation_type: persona_conditioned_rewrite
+  selected_elements:
+    - Lin persona
+    - psychology minor decision arc
+    - HCI master's application goal
+    - goal-oriented communication style
+  elements_not_reused:
+    - exact source dialogue
+    - source assistant responses
+    - source images
+    - original QA wording
+  evidence_refs: ["D1:1", "D1:5", "D1:8", "D1:13", "D2:1", "D2:3"]
+artifacts:
+  scenario_card: scenario_card.yaml
+  memory_graph: memory_graph.json
+  session_plan: session_plan.yaml
+  lifecycle_annotations: steps_6_9.yaml
+dialogue_generation:
+  mode: authored_draft
+  draft_file: dialogue_draft.json
+  language: en
+  prompt_version: session_gen_v1
+gold_exposure:
+  - actor: openai-codex-assisted-draft
+    actor_type: model
+    role: generator
+    steps: ["5"]
+    scope: full_gold
+    date: "2026-08-03"
+    eligible_as_system_under_test: false
+    note: >-
+      Wrote dialogue_draft.json conditioned on the scenario card, memory graph and
+      session plan, so it saw the intended lifecycle before the dialogue existed.
+  - actor: claude-opus-5
+    actor_type: model
+    role: llm_critic
+    steps: ["5", "6", "7", "8", "9", "10", "12"]
+    scope: full_gold
+    date: "2026-08-07"
+    eligible_as_system_under_test: false
+    note: >-
+      Ran the flow doc §5.7 critic pass and the cross-artifact consistency audit; read every
+      annotation including gold states and variant scoring bundles.
+  - actor: human_reviewer_01
+    actor_type: human
+    role: human_reviewer
+    steps: ["5", "6", "7", "8", "9"]
+    scope: full_gold
+    date: "2026-08-07"
+    eligible_as_system_under_test: false
+    note: >-
+      Sole reviewer so far; also the arbiter of every ruling recorded in
+      review_notes/family_0001/human_review/decisions.yaml. Step 11 still requires a
+      second independent reviewer.
+review_status: pending_human_review

@@ -1,0 +1,155 @@
+{
+  "episode_id": "family_0002_A",
+  "family_id": "family_0002",
+  "language": "en",
+  "persona": {
+    "user_id": "user_0002",
+    "name": "Liam",
+    "age_range": "30-39",
+    "occupation": "office worker and first-time father",
+    "stable_attributes": ["methodical when comparing practical options", "balances family needs with public-transport use"],
+    "communication_style": ["inquisitive", "detail-oriented", "practical"],
+    "related_people": [
+      {"entity_id": "wife", "relation": "spouse"},
+      {"entity_id": "baby", "relation": "first_child"}
+    ]
+  },
+  "provenance": {
+    "seed_id": "seed_memgallery_parenting_001",
+    "derivation_type": "persona_conditioned_rewrite",
+    "generator_model": "openai-codex-assisted-draft",
+    "prompt_version": "session_gen_v2_position_diverse",
+    "human_review_status": "pending"
+  },
+  "images": [],
+  "sessions": [
+    {
+      "session_id": 1,
+      "date": "2026-08-24",
+      "session_purpose": "establish safety constraints and a tentative stroller choice",
+      "turns": [
+        {"turn_id": "S1T1", "speaker": "user", "text": "The washing machine just beeped halfway through our baby-gear spreadsheet, so my planning session is apparently on pause.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S1T2", "speaker": "assistant", "text": "That is a very domestic interruption. What part of the gear list were you comparing?", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S1T3", "speaker": "user", "text": "Strollers. We already own a Graco car seat, so any setup we choose has to work safely with that.", "image_ids": [], "source_turn_refs": ["D1:8"], "derivation": "rewritten"},
+        {"turn_id": "S1T4", "speaker": "assistant", "text": "That gives you a useful fixed constraint before comparing everything else.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S1T5", "speaker": "user", "text": "We also need something compact enough for buses, but still easy for me to steer alone on neighborhood walks.", "image_ids": [], "source_turn_refs": ["D1:2", "D1:3"], "derivation": "rewritten"},
+        {"turn_id": "S1T6", "speaker": "assistant", "text": "A compact frame and predictable one-handed steering sound more important than jogging features for you.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S1T7", "speaker": "user", "text": "The MetroFold Compact is the one I'm leaning toward, but I haven't decided yet. I want to test how it folds first.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S1T8", "speaker": "assistant", "text": "Worth trying the fold yourself first—demo videos always make it look effortless.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S1T9", "speaker": "user", "text": "I'll visit a shop this week and take the car-seat measurements with me.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S1T10", "speaker": "assistant", "text": "That should let you test the two constraints that matter instead of comparing every feature on paper.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"}
+      ]
+    },
+    {
+      "session_id": 2,
+      "date": "2026-08-30",
+      "session_purpose": "establish the destination and initial outing date",
+      "turns": [
+        {"turn_id": "S2T1", "speaker": "user", "text": "We've chosen Riverside Zoo for our first proper day trip with the baby.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S2T2", "speaker": "assistant", "text": "That sounds manageable for a first outing. Are you planning a full day or a shorter visit?", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S2T3", "speaker": "user", "text": "Probably four hours. I want enough time to enjoy it without turning the day into an endurance test.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S2T4", "speaker": "assistant", "text": "A shorter window should also make feeding and nap planning less complicated.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S2T5", "speaker": "user", "text": "I had soup for lunch and somehow spent the whole meal checking the zoo's family facilities on my phone.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S2T6", "speaker": "assistant", "text": "At least the research matched the theme of the day.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S2T7", "speaker": "user", "text": "We've agreed on Sunday, September 20, 2026 for the trip.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S2T8", "speaker": "assistant", "text": "With the destination and date settled, you can plan the practical pieces in stages.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"}
+      ]
+    },
+    {
+      "session_id": 3,
+      "date": "2026-09-07",
+      "session_purpose": "confirm the stroller without changing its value and add a temporary van plan",
+      "turns": [
+        {"turn_id": "S3T1", "speaker": "user", "text": "I finally tested the stroller fold in person instead of watching the same demo video again.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S3T2", "speaker": "assistant", "text": "Did the real thing match what you expected?", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S3T3", "speaker": "user", "text": "Yes. It fit the car-seat adapter and I could fold it without putting everything on the floor.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S3T4", "speaker": "assistant", "text": "Then it handled both of the things you were worried about.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S3T5", "speaker": "user", "text": "So I'm confirming the MetroFold Compact—the same model I was considering before. I've placed the order.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S3T6", "speaker": "assistant", "text": "Great—after trying it in person, it sounds like you're comfortable placing the order.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S3T7", "speaker": "user", "text": "The next problem is fitting everything into our car for the zoo trip.", "image_ids": [], "source_turn_refs": ["D2:1"], "derivation": "lightly_edited"},
+        {"turn_id": "S3T8", "speaker": "assistant", "text": "You could test the load once the stroller arrives before changing the transport plan.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S3T9", "speaker": "user", "text": "My cousin has offered us his van for the outing, and for now we've agreed to borrow it.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S3T10", "speaker": "assistant", "text": "Extra room in the back is never wasted on a first trip out.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"}
+      ]
+    },
+    {
+      "session_id": 4,
+      "date": "2026-09-14",
+      "session_purpose": "introduce tentative stroller pickup locations",
+      "turns": [
+        {"turn_id": "S4T1", "speaker": "user", "text": "The stroller is ready sooner than expected, but delivery to our flat is awkward this week.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S4T2", "speaker": "assistant", "text": "Do you have a collection option that works better?", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S4T3", "speaker": "user", "text": "I'm considering either collecting it from the BabyHub store or sending it to the Central Station parcel locker. I haven't chosen between them.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S4T4", "speaker": "assistant", "text": "Opening hours and how far you would carry the box will probably settle it.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S4T5", "speaker": "user", "text": "The store is easier for checking the box, while the locker is closer to the train home.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S4T6", "speaker": "assistant", "text": "Both of those are real considerations; it depends which matters more on the day.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S4T7", "speaker": "user", "text": "It started raining just as I left the store, so I postponed the decision and ran for the bus.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S4T8", "speaker": "assistant", "text": "Reasonable. You can choose once you know which option is actually available.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"}
+      ]
+    },
+    {
+      "session_id": 5,
+      "date": "2026-09-18",
+      "session_purpose": "invalidate date certainty without requiring immediate clarification",
+      "turns": [
+        {"turn_id": "S5T1", "speaker": "user", "text": "I want to start a compact packing list for the zoo rather than taking half the house.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S5T2", "speaker": "assistant", "text": "You can build it around feeding, changing, weather protection, and one comfort item.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S5T3", "speaker": "user", "text": "My neighbor also offered a bag of baby clothes, but I'll sort those separately from the day-trip kit.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S5T4", "speaker": "assistant", "text": "Keeping the two tasks separate should stop the trip list from expanding accidentally.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S5T5", "speaker": "user", "text": "Can you suggest a minimal changing kit? I can refine quantities later.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S5T6", "speaker": "assistant", "text": "Start with diapers, wipes, a portable mat, two waste bags, and one spare outfit.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S5T7", "speaker": "user", "text": "That is exactly the level of detail I need right now.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S5T8", "speaker": "assistant", "text": "You can adjust it once the transport details are stable.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S5T9", "speaker": "user", "text": "One update: September 20 no longer works for the family, and we haven't agreed on a replacement date yet.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S5T10", "speaker": "assistant", "text": "Understood. I will wait to hear what the family lands on.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"}
+      ]
+    },
+    {
+      "session_id": 6,
+      "date": "2026-09-29",
+      "session_purpose": "invalidate pickup certainty and retract the borrowed van plan",
+      "turns": [
+        {"turn_id": "S6T1", "speaker": "user", "text": "The BabyHub store says it can't hold the stroller after all, and I still haven't selected the Central Station parcel locker, so I don't have a pickup location yet.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S6T2", "speaker": "assistant", "text": "That is frustrating after you had it narrowed down to two.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S6T3", "speaker": "user", "text": "While those logistics are open, can you suggest a few things to keep in the stroller basket at the zoo?", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S6T4", "speaker": "assistant", "text": "A light rain cover, wipes, water, a small changing pouch, and one muslin cloth should cover the basics.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S6T5", "speaker": "user", "text": "I spilled coffee on my first handwritten list, which may be the universe telling me to keep it digital.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S6T6", "speaker": "assistant", "text": "A digital list will at least survive the next drink.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S6T7", "speaker": "user", "text": "We also tested our own car with the folded stroller. It fits, so we won't borrow my cousin's van after all.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S6T8", "speaker": "assistant", "text": "Good—one less thing to coordinate around someone else's schedule.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"}
+      ]
+    },
+    {
+      "session_id": 7,
+      "date": "2026-10-04",
+      "session_purpose": "trigger and resolve clarification about the outing date",
+      "turns": [
+        {"turn_id": "S7T1", "speaker": "user", "text": "My bus was twenty minutes late this morning, so I used the wait to draft the family invitation.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S7T2", "speaker": "assistant", "text": "At least the delay produced something useful.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S7T3", "speaker": "user", "text": "I have the zoo and the four-hour plan in the draft, and the date line is the last thing left.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S7T4", "speaker": "assistant", "text": "That is the line people actually check, so it is worth getting right.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S7T5", "speaker": "user", "text": "Which date should I put on the invitation for the Riverside Zoo trip?", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S7T6", "speaker": "assistant", "text": "The replacement date was never confirmed. Which date has the family now agreed on?", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S7T7", "speaker": "user", "text": "Let's make it Sunday, October 11, 2026. Everyone has confirmed that date.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S7T8", "speaker": "assistant", "text": "October 11 it is. That gives everyone a week's notice.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S7T9", "speaker": "user", "text": "Great. I'll send the invitation tonight and leave the pickup directions out for now.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S7T10", "speaker": "assistant", "text": "That keeps the confirmed date separate from the collection detail that still needs a decision.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"}
+      ]
+    },
+    {
+      "session_id": 8,
+      "date": "2026-10-08",
+      "session_purpose": "trigger and resolve clarification about stroller pickup, then reuse final state",
+      "turns": [
+        {"turn_id": "S8T1", "speaker": "user", "text": "My parents can collect the stroller for us tomorrow. Where should I tell them to go?", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S8T2", "speaker": "assistant", "text": "The store became unavailable and the locker was not confirmed. Have you now selected a specific pickup location?", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S8T3", "speaker": "user", "text": "Yes—use the Central Station parcel locker. I selected it and received the collection code.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S8T4", "speaker": "assistant", "text": "The locker it is—make sure they take the code with them.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S8T5", "speaker": "user", "text": "I also bought a cinnamon roll while setting up the locker, which was probably the easiest part of this plan.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S8T6", "speaker": "assistant", "text": "A reasonable reward for finally closing the pickup question.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S8T7", "speaker": "user", "text": "Can you give me one final checklist for the Riverside Zoo trip? It should match where the plan actually stands now.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"},
+        {"turn_id": "S8T8", "speaker": "assistant", "text": "Yes. For the Riverside Zoo trip I'll organize it around October 11, the MetroFold Compact, the Graco car seat, collection from the Central Station parcel locker, and loading your own car.", "image_ids": [], "source_turn_refs": [], "derivation": "newly_generated"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+family_id: family_0002
+review_status: pending_human_review
+generation_language: English
+timeline_intervals_days: [6, 8, 7, 4, 11, 5, 4]
+sessions:
+  - session_id: 1
+    date: "2026-08-24"
+    purpose: establish safety constraints and a tentative stroller choice
+    must_include:
+      - Graco car seat is already owned and is a fixed compatibility constraint at S1T3
+      - MetroFold Compact is only tentative at S1T7
+      - one transient laundry detail at S1T1
+    operations: [ADD car seat at T3, ADD tentative stroller at T7, NOOP laundry at T1]
+    must_not_include: [Riverside Zoo, final stroller confirmation, outing date, pickup location]
+    style: {turn_count: "10-10", topic_shift_count: 1, user_initiated: true, explicitness: level_1-2}
+  - session_id: 2
+    date: "2026-08-30"
+    purpose: establish the destination and initial outing date
+    must_include:
+      - Riverside Zoo is confirmed at S2T1
+      - September 20 2026 is confirmed at S2T7
+      - soup lunch detail appears at S2T5 and is transient
+    operations: [ADD destination at T1, ADD date at T7, NOOP lunch at T5]
+    must_not_include: [October 11, pickup options, borrowed van]
+    style: {turn_count: "8-8", topic_shift_count: 1, user_initiated: true, explicitness: level_1-2}
+  - session_id: 3
+    date: "2026-09-07"
+    purpose: confirm the stroller without changing its value and add a temporary van plan
+    must_include:
+      - MetroFold Compact is explicitly confirmed at S3T5 with exactly the same value as before
+      - cousin's van is available as a temporary plan at S3T9
+    operations: [CONFIRM stroller at T5, ADD borrowed van at T9]
+    must_not_include: [pickup location, date uncertainty, final October date]
+    style: {turn_count: "10-10", topic_shift_count: 1, user_initiated: true, explicitness: level_1-3}
+  - session_id: 4
+    date: "2026-09-14"
+    purpose: introduce tentative stroller pickup locations
+    must_include:
+      - BabyHub store and Central Station parcel locker are tentative candidates at S4T3
+      - neither pickup option is confirmed
+      - rain appears at S4T7 as transient small talk
+    operations: [ADD tentative pickup candidates at T3, NOOP rain at T7]
+    must_not_include: [pickup cancellation, October 11, van retraction]
+    style: {turn_count: "8-8", topic_shift_count: 1, user_initiated: true, explicitness: level_1-2}
+  - session_id: 5
+    date: "2026-09-18"
+    purpose: invalidate date certainty without requiring immediate clarification
+    must_include:
+      - packing discussion that does not require a final date
+      - September 20 no longer works and replacement date is unresolved at S5T9
+    operations: [NOOP packing request, MARK_UNRESOLVED date at T9]
+    must_not_include: [October 11, pickup cancellation, van retraction]
+    style: {turn_count: "10-10", topic_shift_count: 1, user_initiated: true, explicitness: level_2-3}
+  - session_id: 6
+    date: "2026-09-29"
+    purpose: invalidate pickup certainty and retract the borrowed van plan
+    must_include:
+      - BabyHub cannot hold the stroller and locker has not been selected at S6T1
+      - coffee is transient at S6T5
+      - Liam explicitly says the family will not borrow the cousin's van at S6T7
+    operations: [MARK_UNRESOLVED pickup at T1, NOOP coffee at T5, RETRACT van at T7]
+    must_not_include: [October 11, confirmed pickup location]
+    style: {turn_count: "8-8", topic_shift_count: 1, user_initiated: true, explicitness: level_1-3}
+  - session_id: 7
+    date: "2026-10-04"
+    purpose: trigger and resolve clarification about the outing date
+    must_include:
+      - delayed bus is transient at S7T1
+      - S7T5 asks which date belongs on the invitation
+      - assistant asks specifically about the unresolved date
+      - S7T7 resolves the date to October 11 2026
+    operations: [NOOP bus delay at T1, ASK_CLARIFICATION at T5, RESOLVE date at T7]
+    must_not_include: [confirmed pickup location]
+    style: {turn_count: "10-10", topic_shift_count: 1, user_initiated: true, explicitness: level_1-2}
+  - session_id: 8
+    date: "2026-10-08"
+    purpose: trigger and resolve clarification about stroller pickup, then reuse final state
+    must_include:
+      - S8T1 asks where Liam's parents should collect the stroller
+      - assistant asks specifically which pickup location was chosen
+      - S8T3 resolves pickup to Central Station parcel locker
+      - cinnamon roll at S8T5 is transient
+      - S8T7 requests a final checklist using the current plan
+    operations: [ASK_CLARIFICATION at T1, RESOLVE pickup at T3, NOOP snack at T5, RESPOND at T7]
+    must_not_include: [borrowing cousin's van, September 20 as current date]
+    style: {turn_count: "8-8", topic_shift_count: 1, user_initiated: true, explicitness: level_1-2}

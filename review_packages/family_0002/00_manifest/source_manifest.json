@@ -1,0 +1,10 @@
+{
+  "spec_version": "1.0",
+  "family_id": "family_0002",
+  "source_dataset": "Mem-Gallery",
+  "source_file": "Parenting_Commuting_Hobbies_Travel_Gear.json",
+  "source_file_sha256": "88824a01e9a25ef49a7af63436651ec323910a81f3139be3796d398d101a892e",
+  "construction_spec": "episode_specs/family_0002/episode.yaml",
+  "construction_spec_sha256": "1ec28eca12510461e7f4472e741ee3f7ebd1eeaa3890ac83811384cb42d2ea77",
+  "source_index": "source_index.json"
+}

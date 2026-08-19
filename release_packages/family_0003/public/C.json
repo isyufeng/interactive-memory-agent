@@ -1,0 +1,194 @@
+{
+  "item_id": "ad590d1e8a32",
+  "language": "en",
+  "user_id": "user_0003",
+  "sessions": [
+    {
+      "session_id": 1,
+      "date": "2026-08-12",
+      "turns": [
+        {
+          "turn_id": "S1T1",
+          "speaker": "user",
+          "text": "My long-term interest is how interaction patterns shape emotional understanding between people and dogs.",
+          "image_ids": []
+        },
+        {
+          "turn_id": "S1T2",
+          "speaker": "assistant",
+          "text": "That gives the research a clear direction.",
+          "image_ids": []
+        },
+        {
+          "turn_id": "S1T3",
+          "speaker": "user",
+          "text": "Facilities gave me Room 2 for the observation visits.",
+          "image_ids": []
+        },
+        {
+          "turn_id": "S1T4",
+          "speaker": "assistant",
+          "text": "You now have a location for the first logistics draft.",
+          "image_ids": []
+        },
+        {
+          "turn_id": "S1T5",
+          "speaker": "user",
+          "text": "I will start the coding in a shared spreadsheet.",
+          "image_ids": []
+        },
+        {
+          "turn_id": "S1T6",
+          "speaker": "assistant",
+          "text": "A shared file should be easy for the pilot team to inspect.",
+          "image_ids": []
+        },
+        {
+          "turn_id": "S1T7",
+          "speaker": "user",
+          "text": "The protocol compares heart rate immediately before and after quiet contact.",
+          "image_ids": []
+        },
+        {
+          "turn_id": "S1T8",
+          "speaker": "assistant",
+          "text": "A consistent window will make the readings comparable.",
+          "image_ids": []
+        }
+      ]
+    },
+    {
+      "session_id": 2,
+      "date": "2026-08-20",
+      "turns": [
+        {
+          "turn_id": "S2T1",
+          "speaker": "user",
+          "text": "The pilot sample will be eight dogs, with observations on Tuesday and Thursday.",
+          "image_ids": []
+        },
+        {
+          "turn_id": "S2T2",
+          "speaker": "assistant",
+          "text": "Eight keeps the pilot manageable, and those days give it a regular rhythm.",
+          "image_ids": []
+        },
+        {
+          "turn_id": "S2T3",
+          "speaker": "user",
+          "text": "I have moved the coding from the spreadsheet into an R notebook.",
+          "image_ids": []
+        },
+        {
+          "turn_id": "S2T4",
+          "speaker": "assistant",
+          "text": "That should make the analysis easier to reproduce.",
+          "image_ids": []
+        },
+        {
+          "turn_id": "S2T5",
+          "speaker": "user",
+          "text": "Facilities removed Room 2 from our booking and have not named anywhere else yet.",
+          "image_ids": []
+        },
+        {
+          "turn_id": "S2T6",
+          "speaker": "assistant",
+          "text": "I’ll leave the location off any visitor material until they name somewhere.",
+          "image_ids": []
+        },
+        {
+          "turn_id": "S2T7",
+          "speaker": "user",
+          "text": "A motorcycle alarm is sounding outside the lab.",
+          "image_ids": []
+        },
+        {
+          "turn_id": "S2T8",
+          "speaker": "assistant",
+          "text": "That sounds difficult to ignore.",
+          "image_ids": []
+        }
+      ]
+    },
+    {
+      "session_id": 3,
+      "date": "2026-08-29",
+      "turns": [
+        {
+          "turn_id": "S3T1",
+          "speaker": "user",
+          "text": "The borrowed PulseBand kit is available only until tomorrow.",
+          "image_ids": []
+        },
+        {
+          "turn_id": "S3T2",
+          "speaker": "assistant",
+          "text": "That deadline matters for the measurement setup.",
+          "image_ids": []
+        },
+        {
+          "turn_id": "S3T3",
+          "speaker": "user",
+          "text": "A courier has left a padded envelope on my chair.",
+          "image_ids": []
+        },
+        {
+          "turn_id": "S3T4",
+          "speaker": "assistant",
+          "text": "You can check it when there is a pause.",
+          "image_ids": []
+        },
+        {
+          "turn_id": "S3T5",
+          "speaker": "user",
+          "text": "The PulseBand loan has ended, so we will take manual pulse counts instead.",
+          "image_ids": []
+        },
+        {
+          "turn_id": "S3T6",
+          "speaker": "assistant",
+          "text": "The dry run can use the manual method.",
+          "image_ids": []
+        },
+        {
+          "turn_id": "S3T7",
+          "speaker": "user",
+          "text": "Give me the equipment line for tomorrow's dry run.",
+          "image_ids": []
+        },
+        {
+          "turn_id": "S3T8",
+          "speaker": "assistant",
+          "text": "Equipment line: stopwatch and manual pulse-count sheet; do not include the borrowed kit.",
+          "image_ids": []
+        }
+      ]
+    },
+    {
+      "session_id": 4,
+      "date": "2026-09-10",
+      "turns": [
+        {
+          "turn_id": "S4T1",
+          "speaker": "user",
+          "text": "Dr Patel will be the owner-consent contact.",
+          "image_ids": []
+        },
+        {
+          "turn_id": "S4T2",
+          "speaker": "assistant",
+          "text": "I’ll attach that contact to the consent process.",
+          "image_ids": []
+        },
+        {
+          "turn_id": "S4T3",
+          "speaker": "user",
+          "text": "I need the visitor safety card ready for reception.",
+          "image_ids": []
+        }
+      ]
+    }
+  ],
+  "images": []
+}

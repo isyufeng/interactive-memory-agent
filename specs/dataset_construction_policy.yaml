@@ -1,0 +1,68 @@
+policy_version: "0.1.0"
+updated: "2026-08-07"
+status: active_for_new_families
+# 1, not 2: family_0001 was exempted only because it predated these rules. Its position
+# distribution was reworked on 2026-08-11 and now passes all 11 checks, so the exemption
+# is no longer load-bearing — dropping it makes a regression fail the build.
+enforce_from_family_number: 1
+
+operation_position_diversity:
+  rationale: >-
+    Prevent shortcut learning from fixed turn/session positions. family_0001 clustered most
+    critical lifecycle transitions at T3 and usually opened sessions with transient details.
+  min_distinct_turn_indices_per_family: 3
+  max_single_turn_index_ratio_per_family: 0.50
+  min_distinct_session_indices_per_family: 3
+  max_single_session_ratio_per_family: 0.50
+  max_transient_session_opening_ratio_per_family: 0.50
+  require_critical_operations_outside_t3: true
+  record_actual_distribution_in_review_package: true
+
+answer_slot_memory_coverage:
+  rationale: >-
+    An answer slot whose fact is still inside recent_context_limit can be answered with
+    no memory at all. One per family is expected: the counterfactual resolution is always
+    used by the task right after it. A slot whose only answer test is in-window is a
+    memory blind spot and must not accumulate.
+  max_memory_blind_slots_per_family: 1
+
+memory_span:
+  min_decisive_evidence_session_span: 3
+
+corpus_session_pattern_diversity:
+  rationale: >-
+    Prevent a batch from passing turn-position checks while copying the same
+    MARK_UNRESOLVED / RESOLVE / required-trigger session skeleton across families.
+  min_family_count: 4
+  max_identical_pattern_ratio: 0.60
+
+clarification_coverage_for_family_0002:
+  min_required_checkpoints: 2
+  min_no_clarification_checkpoints: 2
+
+lifecycle_coverage_for_family_0002:
+  required_operations: [CONFIRM, RETRACT]
+
+clarification_coverage_for_family_0003: &standard_clarification_coverage
+  min_required_checkpoints: 1
+  min_no_clarification_checkpoints: 2
+lifecycle_coverage_for_family_0003:
+  required_operations: [EXPIRE, MARK_UNRESOLVED, RESOLVE]
+downstream_operator_coverage_for_family_0003:
+  required_operations: [EXPIRE]
+
+clarification_coverage_for_family_0004: *standard_clarification_coverage
+lifecycle_coverage_for_family_0004:
+  required_operations: [CONFIRM, MARK_UNRESOLVED, RESOLVE]
+downstream_operator_coverage_for_family_0004:
+  required_operations: [CONFIRM]
+
+clarification_coverage_for_family_0005: *standard_clarification_coverage
+lifecycle_coverage_for_family_0005:
+  required_operations: [RETRACT, MARK_UNRESOLVED, RESOLVE]
+downstream_operator_coverage_for_family_0005:
+  required_operations: [RETRACT]
+
+notes:
+  - Position diversity is deterministic design diversity, not unseeded runtime randomness.
+  - Future families should vary positions against the corpus distribution, not independently roll dice.

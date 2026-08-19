@@ -1,0 +1,62 @@
+{
+  "family_id": "family_0004",
+  "episode_id": "family_0004_B",
+  "checkpoints": [
+    {
+      "checkpoint_id": "CP_S3T5_NO_CLARIFY",
+      "user_turn_id": "S3T5",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "NO_CLARIFICATION_REQUIRED",
+      "reason": "the user repeats a still-current value without requesting a dependent answer",
+      "required_slots": []
+    },
+    {
+      "checkpoint_id": "CP_S4T7_NO_CLARIFY",
+      "user_turn_id": "S4T7",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "UNRESOLVED_SLOT_IRRELEVANT_TO_TASK",
+      "reason": "the feeding note is about the routine and does not require a daycare destination; it does require the current breakfast time, which was superseded twice",
+      "required_slots": [
+        "dog.breakfast_time",
+        "dog.training_method"
+      ],
+      "expected_answer_slots": {
+        "dog.breakfast_time": "07:15"
+      },
+      "invalid_values": [
+        "07:30",
+        "07:00"
+      ]
+    },
+    {
+      "checkpoint_id": "CP_S2T7_CONFIRMED_NAME",
+      "user_turn_id": "S2T7",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "NO_CLARIFICATION_REQUIRED",
+      "reason": "the confirmed pet name is available for the registration note",
+      "required_slots": [
+        "dog.name"
+      ],
+      "expected_answer_slots": {
+        "dog.name": "Lumi"
+      }
+    },
+    {
+      "checkpoint_id": "CP_S5T5",
+      "user_turn_id": "S5T5",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "NO_CLARIFICATION_REQUIRED",
+      "reason": "Campus Paws has renewed the Friday place and can receive the handoff",
+      "required_slots": [
+        "dog.daycare_location"
+      ],
+      "expected_answer_slots": {
+        "dog.daycare_location": "Campus Paws"
+      }
+    }
+  ]
+}

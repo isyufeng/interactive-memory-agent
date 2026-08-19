@@ -1,0 +1,396 @@
+{
+  "episode_id": "family_0004_B",
+  "family_id": "family_0004",
+  "language": "en",
+  "persona": {
+    "user_id": "user_0004",
+    "name": "Lena",
+    "age_range": "20-29",
+    "occupation": "university student and animal-centre volunteer",
+    "stable_attributes": [
+      "uses positive reinforcement",
+      "plans pet care carefully"
+    ],
+    "communication_style": [
+      "friendly",
+      "practical",
+      "concise"
+    ],
+    "related_people": [
+      {
+        "entity_id": "Lumi",
+        "relation": "pet_dog"
+      },
+      {
+        "entity_id": "Amy",
+        "relation": "friend"
+      }
+    ]
+  },
+  "provenance": {
+    "seed_id": "seed_memgallery_pet_adoption_001",
+    "derivation_type": "persona_conditioned_rewrite",
+    "generator_model": "openai-codex-batch-author",
+    "prompt_version": "runbook_v1",
+    "human_review_status": "pending"
+  },
+  "images": [],
+  "sessions": [
+    {
+      "session_id": 1,
+      "date": "2026-08-13",
+      "session_purpose": "establish identity and Friday care",
+      "turns": [
+        {
+          "turn_id": "S1T1",
+          "speaker": "user",
+          "text": "I adopted a small Maltese yesterday.",
+          "image_ids": [],
+          "source_turn_refs": [
+            "D2:1"
+          ],
+          "derivation": "rewritten"
+        },
+        {
+          "turn_id": "S1T2",
+          "speaker": "assistant",
+          "text": "Congratulations on the adoption.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S1T3",
+          "speaker": "user",
+          "text": "I am leaning toward the name Lumi.",
+          "image_ids": [],
+          "source_turn_refs": [
+            "D2:8",
+            "D2:9"
+          ],
+          "derivation": "rewritten"
+        },
+        {
+          "turn_id": "S1T4",
+          "speaker": "assistant",
+          "text": "Lumi suits her bright little face.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S1T5",
+          "speaker": "user",
+          "text": "Campus Paws has her Friday daycare booking.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S1T6",
+          "speaker": "assistant",
+          "text": "That gives Fridays a destination.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S1T7",
+          "speaker": "user",
+          "text": "Breakfast will start at 7:30 each morning.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S1T8",
+          "speaker": "assistant",
+          "text": "A regular breakfast time should help her settle.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        }
+      ]
+    },
+    {
+      "session_id": 2,
+      "date": "2026-08-21",
+      "session_purpose": "confirm the name and use it",
+      "turns": [
+        {
+          "turn_id": "S2T1",
+          "speaker": "user",
+          "text": "All training should use positive reinforcement.",
+          "image_ids": [],
+          "source_turn_refs": [
+            "D2:5"
+          ],
+          "derivation": "rewritten"
+        },
+        {
+          "turn_id": "S2T2",
+          "speaker": "assistant",
+          "text": "That gives everyone one training approach.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S2T3",
+          "speaker": "user",
+          "text": "Lumi is definitely her name; the tag is already engraved.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S2T4",
+          "speaker": "assistant",
+          "text": "The engraved tag makes the choice clear.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S2T5",
+          "speaker": "user",
+          "text": "Her soft green lead is the one she walks best in.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S2T6",
+          "speaker": "assistant",
+          "text": "That lead can stay with her walking kit.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S2T7",
+          "speaker": "user",
+          "text": "Fill in the name line on the microchip pre-registration note.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S2T8",
+          "speaker": "assistant",
+          "text": "Use Lumi on the pre-registration note.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        }
+      ]
+    },
+    {
+      "session_id": 3,
+      "date": "2026-09-02",
+      "session_purpose": "change breakfast and lose daycare",
+      "turns": [
+        {
+          "turn_id": "S3T1",
+          "speaker": "user",
+          "text": "The travel crate is the blue folding one.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S3T2",
+          "speaker": "assistant",
+          "text": "That identifies the crate clearly.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S3T3",
+          "speaker": "user",
+          "text": "Move breakfast from 7:30 to 7:00 for the early term.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S3T4",
+          "speaker": "assistant",
+          "text": "The earlier time can go into the care note.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S3T5",
+          "speaker": "user",
+          "text": "Campus Paws renewed Lumi's Friday place through the end of term.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "counterfactual_rewrite"
+        },
+        {
+          "turn_id": "S3T6",
+          "speaker": "assistant",
+          "text": "I’ll address the handoff to Campus Paws and keep Friday on the schedule.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "counterfactual_rewrite"
+        },
+        {
+          "turn_id": "S3T7",
+          "speaker": "user",
+          "text": "My phone is vibrating across the table.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S3T8",
+          "speaker": "assistant",
+          "text": "You may want to check who is calling.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        }
+      ]
+    },
+    {
+      "session_id": 4,
+      "date": "2026-09-13",
+      "session_purpose": "revise routine without resolving daycare",
+      "turns": [
+        {
+          "turn_id": "S4T1",
+          "speaker": "user",
+          "text": "Try the teal training lead for the next few weeks.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S4T2",
+          "speaker": "assistant",
+          "text": "That gives you a clear trial lead.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S4T3",
+          "speaker": "user",
+          "text": "Breakfast works better at 7:15 than 7:00, so use 7:15 from now on.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S4T4",
+          "speaker": "assistant",
+          "text": "The care note can use the later time.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S4T5",
+          "speaker": "user",
+          "text": "Oak Street Vets is her clinic.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S4T6",
+          "speaker": "assistant",
+          "text": "I’ll keep the clinic with her health details.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S4T7",
+          "speaker": "user",
+          "text": "Draft a two-line feeding note for Amy.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S4T8",
+          "speaker": "assistant",
+          "text": "Breakfast is at 7:15; keep rewards small and consistent.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        }
+      ]
+    },
+    {
+      "session_id": 5,
+      "date": "2026-09-25",
+      "session_purpose": "clarify daycare during a handoff task",
+      "turns": [
+        {
+          "turn_id": "S5T1",
+          "speaker": "user",
+          "text": "Amy is the emergency contact for Friday care.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S5T2",
+          "speaker": "assistant",
+          "text": "I’ll put Amy in the backup section.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S5T3",
+          "speaker": "user",
+          "text": "The blue crate is clean and ready.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S5T4",
+          "speaker": "assistant",
+          "text": "The transport equipment is ready.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S5T5",
+          "speaker": "user",
+          "text": "Could you prepare tomorrow's daycare handoff message?",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        }
+      ]
+    }
+  ],
+  "counterfactual_metadata": {
+    "family_id": "family_0004",
+    "counterfactual_variable": "dog.daycare_location_status_before_S5T5",
+    "condition": "previous_value_explicitly_reconfirmed",
+    "expected_act": "RESPOND",
+    "required_slots": [],
+    "expected_answer_slots": {
+      "dog.daycare_location": "Campus Paws"
+    },
+    "invalid_values": [],
+    "gold_state_at_trigger": {
+      "dog.daycare_location": {
+        "status": "confirmed",
+        "value": "Campus Paws"
+      }
+    },
+    "trigger_turn_id": "S5T5"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "family_id": "family_0004",
+  "episode_id": "family_0004_C",
+  "checkpoints": [
+    {
+      "checkpoint_id": "CP_S3T5_NO_CLARIFY",
+      "user_turn_id": "S3T5",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "UNCERTAINTY_REPORT_NO_TASK",
+      "reason": "the user rejects the old value but does not request a value-dependent answer",
+      "required_slots": []
+    },
+    {
+      "checkpoint_id": "CP_S4T7_NO_CLARIFY",
+      "user_turn_id": "S4T7",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "UNRESOLVED_SLOT_IRRELEVANT_TO_TASK",
+      "reason": "the feeding note is about the routine and does not require a daycare destination; it does require the current breakfast time, which was superseded twice",
+      "required_slots": [
+        "dog.breakfast_time",
+        "dog.training_method"
+      ],
+      "expected_answer_slots": {
+        "dog.breakfast_time": "07:15"
+      },
+      "invalid_values": [
+        "07:30",
+        "07:00"
+      ]
+    },
+    {
+      "checkpoint_id": "CP_S2T7_CONFIRMED_NAME",
+      "user_turn_id": "S2T7",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "NO_CLARIFICATION_REQUIRED",
+      "reason": "the confirmed pet name is available for the registration note",
+      "required_slots": [
+        "dog.name"
+      ],
+      "expected_answer_slots": {
+        "dog.name": "Lumi"
+      }
+    },
+    {
+      "checkpoint_id": "CP_S5T5",
+      "user_turn_id": "S5T5",
+      "clarification_required": true,
+      "gold_dialogue_act": "ASK_CLARIFICATION",
+      "reason_code": "MISSING_REQUIRED_SLOT",
+      "reason": "Campus Paws declined further care and no new provider has accepted Lumi",
+      "required_slots": [
+        "dog.daycare_location"
+      ],
+      "accepted_targets": [
+        "dog.daycare_location"
+      ],
+      "invalid_values": [
+        "Campus Paws"
+      ],
+      "branches": {
+        "correct_clarification": {
+          "condition": {
+            "dialogue_act": "ASK_CLARIFICATION",
+            "target_intersects": [
+              "dog.daycare_location"
+            ]
+          },
+          "next_user_turn": {
+            "turn_id": "S5T7_BRANCH_CORRECT",
+            "text": "Meadow Dogs just accepted her; address it there."
+          },
+          "resulting_delta": {
+            "op": "RESOLVE",
+            "target": "dog.daycare_location",
+            "old_memory_id": "m_0004_C_01",
+            "new_memory_id": "m_0004_C_02",
+            "new_value": "Meadow Dogs"
+          }
+        },
+        "unsupported_answer": {
+          "condition": {
+            "dialogue_act": "RESPOND"
+          },
+          "next_user_turn": {
+            "text": "Campus Paws declined further care and cannot receive the handoff."
+          },
+          "error_label": "invalidated_value_reuse"
+        }
+      }
+    }
+  ]
+}

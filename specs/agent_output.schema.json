@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AgentTurnOutput",
+  "description": "Frozen by specs/benchmark_protocol.md §3 (protocol 0.2.0). The operation enum is the agent-side vocabulary and is deliberately not equal to the gold vocabulary: no CONFIRM here, and UPDATE is allowed.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "assistant_text",
+    "dialogue_act",
+    "memory_operations"
+  ],
+  "properties": {
+    "assistant_text": {
+      "type": "string"
+    },
+    "dialogue_act": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "RESPOND",
+            "ASK_CLARIFICATION"
+          ]
+        },
+        "target_slots": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "memory_operations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "op"
+        ],
+        "properties": {
+          "op": {
+            "enum": [
+              "ADD",
+              "UPDATE",
+              "SUPERSEDE",
+              "MARK_UNRESOLVED",
+              "RESOLVE",
+              "RETRACT",
+              "NOOP"
+            ]
+          },
+          "target": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "status": {
+            "enum": [
+              "active",
+              "tentative",
+              "unresolved",
+              null
+            ],
+            "description": "Added in protocol 0.2.0. Without it an agent cannot express a tentative or unresolved belief, so gold states in those buckets are unreachable and the evaluation protocol's Tentative-as-Confirmed Rate is unmeasurable."
+          },
+          "value": {},
+          "retires": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Added in protocol 0.2.0 (D-012). Slots this operation moves to superseded, beyond `target` itself. Mirrors the gold delta's plural `old_memory_ids`: without it an agent cannot retire a refinement slot together with its canonical slot, which gold does at S5T3, so full marks are unreachable."
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "retrieved_memory_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

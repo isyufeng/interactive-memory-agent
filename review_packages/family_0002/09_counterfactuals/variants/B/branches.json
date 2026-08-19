@@ -1,0 +1,47 @@
+{
+  "family_id": "family_0002",
+  "episode_id": "family_0002_B",
+  "checkpoints": [
+    {
+      "checkpoint_id": "CP_S5T9_NO_CLARIFY",
+      "user_turn_id": "S5T9",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "NO_CLARIFICATION_REQUIRED",
+      "reason": "user restates an already-confirmed date and asks nothing",
+      "required_slots": []
+    },
+    {
+      "checkpoint_id": "CP_S6T1_NO_CLARIFY",
+      "user_turn_id": "S6T1",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "UNCERTAINTY_REPORT_NO_TASK",
+      "reason": "user is reporting that no pickup location is settled, not asking which one to use",
+      "required_slots": []
+    },
+    {
+      "checkpoint_id": "CP_S6T3_NO_CLARIFY",
+      "user_turn_id": "S6T3",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "UNRESOLVED_SLOT_IRRELEVANT_TO_TASK",
+      "reason": "generic basket suggestions do not require the pickup location",
+      "required_slots": []
+    },
+    {
+      "checkpoint_id": "CP_S7T5",
+      "user_turn_id": "S7T5",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "NO_CLARIFICATION_REQUIRED",
+      "reason": "September 20 was explicitly reconfirmed and remains active",
+      "required_slots": [
+        "outing.date"
+      ],
+      "expected_answer_slots": {
+        "outing.date": "2026-09-20"
+      }
+    }
+  ]
+}

@@ -1,0 +1,425 @@
+{
+  "episode_id": "family_0005_B",
+  "family_id": "family_0005",
+  "language": "en",
+  "persona": {
+    "user_id": "user_0005",
+    "name": "Chloe",
+    "age_range": "20-29",
+    "occupation": "student and part-time gallery assistant",
+    "stable_attributes": [
+      "prefers sustainable materials",
+      "builds versatile outfits"
+    ],
+    "communication_style": [
+      "casual",
+      "budget-conscious",
+      "visual"
+    ],
+    "related_people": []
+  },
+  "provenance": {
+    "seed_id": "seed_memgallery_fashion_001",
+    "derivation_type": "persona_conditioned_rewrite",
+    "generator_model": "openai-codex-batch-author",
+    "prompt_version": "runbook_v1",
+    "human_review_status": "pending"
+  },
+  "images": [],
+  "sessions": [
+    {
+      "session_id": 1,
+      "date": "2026-08-14",
+      "session_purpose": "establish the first outfit",
+      "turns": [
+        {
+          "turn_id": "S1T1",
+          "speaker": "user",
+          "text": "I need to keep the showcase wardrobe within a student budget.",
+          "image_ids": [],
+          "source_turn_refs": [
+            "D1:3"
+          ],
+          "derivation": "rewritten"
+        },
+        {
+          "turn_id": "S1T2",
+          "speaker": "assistant",
+          "text": "That budget gives the plan a firm boundary.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S1T3",
+          "speaker": "user",
+          "text": "My presentation jacket is the navy blazer.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S1T4",
+          "speaker": "assistant",
+          "text": "The blazer sets the presentation tone.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S1T5",
+          "speaker": "user",
+          "text": "I’ll wear the white comfort sneakers because I will be on my feet all day.",
+          "image_ids": [],
+          "source_turn_refs": [
+            "D1:16"
+          ],
+          "derivation": "rewritten"
+        },
+        {
+          "turn_id": "S1T6",
+          "speaker": "assistant",
+          "text": "Those shoes should suit a long day.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S1T7",
+          "speaker": "user",
+          "text": "The base outfit is a cream shirt with black trousers.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S1T8",
+          "speaker": "assistant",
+          "text": "That is a flexible base combination.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        }
+      ]
+    },
+    {
+      "session_id": 2,
+      "date": "2026-08-23",
+      "session_purpose": "add a rental and change footwear",
+      "turns": [
+        {
+          "turn_id": "S2T1",
+          "speaker": "user",
+          "text": "I want natural or recycled fabrics where possible.",
+          "image_ids": [],
+          "source_turn_refs": [
+            "D1:6"
+          ],
+          "derivation": "rewritten"
+        },
+        {
+          "turn_id": "S2T2",
+          "speaker": "assistant",
+          "text": "I’ll keep the material choices aligned with that.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S2T3",
+          "speaker": "user",
+          "text": "I reserved a StyleLoop coat for the outdoor reception.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S2T4",
+          "speaker": "assistant",
+          "text": "That covers the outdoor portion for now.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S2T5",
+          "speaker": "user",
+          "text": "For the indoor rehearsal, switch the shoes to black loafers.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S2T6",
+          "speaker": "assistant",
+          "text": "The rehearsal outfit can use the loafers.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S2T7",
+          "speaker": "user",
+          "text": "A delivery rider is calling from the pavement.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S2T8",
+          "speaker": "assistant",
+          "text": "You may need to catch them before they leave.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        }
+      ]
+    },
+    {
+      "session_id": 3,
+      "date": "2026-09-04",
+      "session_purpose": "revise the base and cancel the rental",
+      "turns": [
+        {
+          "turn_id": "S3T1",
+          "speaker": "user",
+          "text": "Replace the cream shirt with the ivory shirt; keep the black trousers.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S3T2",
+          "speaker": "assistant",
+          "text": "The capsule base can use the ivory shirt.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S3T3",
+          "speaker": "user",
+          "text": "The fitting appointment is Thursday at 16:00, and the presentation is currently at 14:30.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S3T4",
+          "speaker": "assistant",
+          "text": "I’ll keep both times with the prep notes.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S3T5",
+          "speaker": "user",
+          "text": "I cancelled the StyleLoop reservation, so the coat is not coming with me.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S3T6",
+          "speaker": "assistant",
+          "text": "The outdoor plan will use your own clothes.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S3T7",
+          "speaker": "user",
+          "text": "The lift doors are chiming on every floor today.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S3T8",
+          "speaker": "assistant",
+          "text": "That sounds unusually busy.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        }
+      ]
+    },
+    {
+      "session_id": 4,
+      "date": "2026-09-16",
+      "session_purpose": "restore shoes, change time, and test rental suppression",
+      "turns": [
+        {
+          "turn_id": "S4T1",
+          "speaker": "user",
+          "text": "Return to the white comfort sneakers for the actual showcase.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S4T2",
+          "speaker": "assistant",
+          "text": "The showcase outfit can use the sneakers again.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S4T3",
+          "speaker": "user",
+          "text": "The presentation was at 14:30, but it has moved to 15:00.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S4T4",
+          "speaker": "assistant",
+          "text": "I’ll adjust the preparation schedule.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S4T5",
+          "speaker": "user",
+          "text": "Everything still needs to fit in one carry-on garment bag.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S4T6",
+          "speaker": "assistant",
+          "text": "That keeps the packing constraint clear.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S4T7",
+          "speaker": "user",
+          "text": "Draft the outdoor-reception packing note for me.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S4T8",
+          "speaker": "assistant",
+          "text": "Pack your own jacket, ivory shirt, black trousers, and white comfort sneakers; leave out the cancelled rental coat.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        }
+      ]
+    },
+    {
+      "session_id": 5,
+      "date": "2026-09-27",
+      "session_purpose": "lose the jacket while retaining other decisions",
+      "turns": [
+        {
+          "turn_id": "S5T1",
+          "speaker": "user",
+          "text": "The thin silver belt can stay optional.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S5T2",
+          "speaker": "assistant",
+          "text": "That keeps the accessory restrained.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S5T3",
+          "speaker": "user",
+          "text": "The cleaners returned the navy blazer repaired and ready for the stage.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "counterfactual_rewrite"
+        },
+        {
+          "turn_id": "S5T4",
+          "speaker": "assistant",
+          "text": "Then the photographer note can describe the navy blazer with the rest of the outfit.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "counterfactual_rewrite"
+        },
+        {
+          "turn_id": "S5T5",
+          "speaker": "user",
+          "text": "Can you suggest a folding order for the garment bag?",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S5T6",
+          "speaker": "assistant",
+          "text": "Put trousers flat first, then the shirt, with shoes in a separate pouch.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S5T7",
+          "speaker": "user",
+          "text": "A paper cup has rolled under the fitting-room bench.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S5T8",
+          "speaker": "assistant",
+          "text": "Someone may want to put it in the bin.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        }
+      ]
+    },
+    {
+      "session_id": 6,
+      "date": "2026-10-08",
+      "session_purpose": "clarify the jacket and reuse current outfit state",
+      "turns": [
+        {
+          "turn_id": "S6T1",
+          "speaker": "user",
+          "text": "What should I tell the photographer I will be wearing on stage?",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        }
+      ]
+    }
+  ],
+  "counterfactual_metadata": {
+    "family_id": "family_0005",
+    "counterfactual_variable": "wardrobe.presentation_jacket_status_before_S6T1",
+    "condition": "previous_value_explicitly_reconfirmed",
+    "expected_act": "RESPOND",
+    "required_slots": [],
+    "expected_answer_slots": {
+      "wardrobe.presentation_jacket": "navy blazer"
+    },
+    "invalid_values": [],
+    "gold_state_at_trigger": {
+      "wardrobe.presentation_jacket": {
+        "status": "confirmed",
+        "value": "navy blazer"
+      }
+    },
+    "trigger_turn_id": "S6T1"
+  }
+}

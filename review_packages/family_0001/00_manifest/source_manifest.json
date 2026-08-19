@@ -1,0 +1,10 @@
+{
+  "spec_version": "1.0",
+  "family_id": "family_0001",
+  "source_dataset": "Mem-Gallery",
+  "source_file": "Education_Career_Research_Lifestyle.json",
+  "source_file_sha256": "6e8c712397dc41ae0da623250c36250f5b71a85a4f86199159d729337136cc8b",
+  "construction_spec": "episode_specs/family_0001/episode.yaml",
+  "construction_spec_sha256": "90635fca0d8f62563e87fbc8c04bebe1d999a33912acbc6d8b96c16fe6b48921",
+  "source_index": "source_index.json"
+}

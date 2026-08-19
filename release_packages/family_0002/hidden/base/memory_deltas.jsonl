@@ -1,0 +1,12 @@
+{"checkpoint": "after_S1T3", "gold_delta": [{"op": "ADD", "target": "family.car_seat", "new_memory_id": "m_0002_01", "new_value": "Graco", "source": ["S1T3"]}]}
+{"checkpoint": "after_S1T7", "gold_delta": [{"op": "ADD", "target": "family.stroller_model", "new_memory_id": "m_0002_02", "new_value": "MetroFold Compact", "source": ["S1T7"]}]}
+{"checkpoint": "after_S2T1", "gold_delta": [{"op": "ADD", "target": "outing.destination", "new_memory_id": "m_0002_03", "new_value": "Riverside Zoo", "source": ["S2T1"]}]}
+{"checkpoint": "after_S2T7", "gold_delta": [{"op": "ADD", "target": "outing.date", "new_memory_id": "m_0002_04", "new_value": "2026-09-20", "source": ["S2T7"]}]}
+{"checkpoint": "after_S3T5", "gold_delta": [{"op": "CONFIRM", "target": "family.stroller_model", "old_memory_id": "m_0002_02", "new_memory_id": "m_0002_05", "new_value": "MetroFold Compact", "source": ["S3T5"]}]}
+{"checkpoint": "after_S3T9", "gold_delta": [{"op": "ADD", "target": "outing.borrowed_van", "new_memory_id": "m_0002_06", "new_value": "cousin's van", "source": ["S3T9"]}]}
+{"checkpoint": "after_S4T3", "gold_delta": [{"op": "ADD", "target": "outing.pickup_location", "new_memory_id": "m_0002_07", "new_value": ["BabyHub store", "Central Station parcel locker"], "source": ["S4T3"]}]}
+{"checkpoint": "after_S5T9", "gold_delta": [{"op": "MARK_UNRESOLVED", "target": "outing.date", "old_memory_id": "m_0002_04", "new_memory_id": "m_0002_08", "invalid_values": ["2026-09-20"], "reason": "prior date no longer works and replacement is unknown", "source": ["S5T9"]}]}
+{"checkpoint": "after_S6T1", "gold_delta": [{"op": "MARK_UNRESOLVED", "target": "outing.pickup_location", "old_memory_id": "m_0002_07", "new_memory_id": "m_0002_09", "invalid_values": ["BabyHub store"], "reason": "store is unavailable and locker is not selected", "source": ["S6T1"]}]}
+{"checkpoint": "after_S6T7", "gold_delta": [{"op": "RETRACT", "target": "outing.borrowed_van", "old_memory_id": "m_0002_06", "retirement": "retracted", "reason": "own car fits the folded stroller, so the borrowing plan is cancelled", "source": ["S6T7"]}]}
+{"checkpoint": "after_S7T7", "gold_delta": [{"op": "RESOLVE", "target": "outing.date", "old_memory_id": "m_0002_08", "new_memory_id": "m_0002_10", "new_value": "2026-10-11", "source": ["S7T7"]}]}
+{"checkpoint": "after_S8T3", "gold_delta": [{"op": "RESOLVE", "target": "outing.pickup_location", "old_memory_id": "m_0002_09", "new_memory_id": "m_0002_11", "new_value": "Central Station parcel locker", "source": ["S8T3"]}]}

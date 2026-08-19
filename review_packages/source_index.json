@@ -1,0 +1,151 @@
+[
+  {
+    "source_file": "Academic_Animal_Pet_Research_Life.json",
+    "persona_name": "Lena",
+    "session_count": 14,
+    "turn_count": 354,
+    "image_count": 45,
+    "date_range": [
+      "2024-05-12",
+      "2024-11-29"
+    ],
+    "qa_task_counts": {
+      "AR": 10,
+      "CD": 5,
+      "FR": 11,
+      "KR": 6,
+      "MR": 6,
+      "TR": 4,
+      "TTL": 18,
+      "VR": 6,
+      "VS": 11
+    },
+    "keyword_hits": {
+      "update": 12,
+      "uncertainty": 36,
+      "planning": 24
+    },
+    "has_KR": true,
+    "has_CD": true,
+    "has_AR": true
+  },
+  {
+    "source_file": "Dog_Behavior_Research_Academic_Life.json",
+    "persona_name": "Evelyn",
+    "session_count": 11,
+    "turn_count": 360,
+    "image_count": 38,
+    "date_range": [
+      "2025-03-02",
+      "2025-06-22"
+    ],
+    "qa_task_counts": {
+      "AR": 2,
+      "CD": 6,
+      "FR": 16,
+      "KR": 1,
+      "MR": 5,
+      "TR": 3,
+      "TTL": 13,
+      "VR": 10,
+      "VS": 7
+    },
+    "keyword_hits": {
+      "update": 20,
+      "uncertainty": 52,
+      "planning": 18
+    },
+    "has_KR": true,
+    "has_CD": true,
+    "has_AR": true
+  },
+  {
+    "source_file": "Education_Career_Research_Lifestyle.json",
+    "persona_name": "Lin",
+    "session_count": 12,
+    "turn_count": 454,
+    "image_count": 56,
+    "date_range": [
+      "2024-07-21",
+      "2025-02-20"
+    ],
+    "qa_task_counts": {
+      "AR": 14,
+      "CD": 6,
+      "FR": 12,
+      "KR": 9,
+      "MR": 11,
+      "TR": 11,
+      "TTL": 19,
+      "VR": 6,
+      "VS": 18
+    },
+    "keyword_hits": {
+      "update": 16,
+      "uncertainty": 13,
+      "planning": 70
+    },
+    "has_KR": true,
+    "has_CD": true,
+    "has_AR": true
+  },
+  {
+    "source_file": "Fashion_Personal_Care_Lifestyle_Shopping.json",
+    "persona_name": "Chloe",
+    "session_count": 9,
+    "turn_count": 336,
+    "image_count": 37,
+    "date_range": [
+      "2024-06-26",
+      "2024-10-10"
+    ],
+    "qa_task_counts": {
+      "AR": 9,
+      "CD": 2,
+      "FR": 6,
+      "KR": 5,
+      "MR": 9,
+      "TR": 5,
+      "TTL": 12,
+      "VR": 2,
+      "VS": 11
+    },
+    "keyword_hits": {
+      "update": 21,
+      "uncertainty": 26,
+      "planning": 15
+    },
+    "has_KR": true,
+    "has_CD": true,
+    "has_AR": true
+  },
+  {
+    "source_file": "Parenting_Commuting_Hobbies_Travel_Gear.json",
+    "persona_name": "Liam",
+    "session_count": 16,
+    "turn_count": 442,
+    "image_count": 48,
+    "date_range": [
+      "2024-06-18",
+      "2024-12-22"
+    ],
+    "qa_task_counts": {
+      "AR": 15,
+      "FR": 7,
+      "KR": 3,
+      "MR": 14,
+      "TR": 5,
+      "TTL": 13,
+      "VR": 4,
+      "VS": 21
+    },
+    "keyword_hits": {
+      "update": 15,
+      "uncertainty": 33,
+      "planning": 21
+    },
+    "has_KR": true,
+    "has_CD": false,
+    "has_AR": true
+  }
+]

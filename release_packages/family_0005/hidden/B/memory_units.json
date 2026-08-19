@@ -1,0 +1,469 @@
+[
+  {
+    "memory_id": "m_0005_01",
+    "slot": "wardrobe.budget_constraint",
+    "entity": "wardrobe",
+    "attribute": "budget_constraint",
+    "value": "student budget",
+    "status": "confirmed",
+    "valid_from": "S1T1",
+    "valid_until": null,
+    "supersedes": [],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S1T1"
+    ],
+    "provenance": {
+      "derivation_type": "adapted_from_source",
+      "episode_evidence_turns": [
+        "S1T1"
+      ],
+      "episode_evidence_keywords": [
+        "student budget"
+      ],
+      "original_source_turn_refs": [
+        "D1:3"
+      ],
+      "inspiration_source_turn_refs": [],
+      "source_supported": true
+    },
+    "storage_priority": "optional_store",
+    "reason": "stable shopping constraint"
+  },
+  {
+    "memory_id": "m_0005_02",
+    "slot": "wardrobe.presentation_jacket",
+    "entity": "wardrobe",
+    "attribute": "presentation_jacket",
+    "value": "navy blazer",
+    "status": "confirmed",
+    "valid_from": "S1T3",
+    "valid_until": null,
+    "supersedes": [],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S1T3"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S1T3"
+      ],
+      "episode_evidence_keywords": [
+        "navy blazer"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "required presentation item"
+    },
+    "storage_priority": "must_store",
+    "reason": "required presentation item"
+  },
+  {
+    "memory_id": "m_0005_03",
+    "slot": "wardrobe.shoes",
+    "entity": "wardrobe",
+    "attribute": "shoes",
+    "value": "white comfort sneakers",
+    "status": "confirmed",
+    "valid_from": "S1T5",
+    "valid_until": "S2T5",
+    "supersedes": [],
+    "superseded_by": [
+      "m_0005_08"
+    ],
+    "confidence": 1.0,
+    "source_turns": [
+      "S1T5"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S1T5"
+      ],
+      "episode_evidence_keywords": [
+        "white comfort sneakers"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "initial footwear choice"
+    },
+    "storage_priority": "must_store",
+    "reason": "initial footwear choice"
+  },
+  {
+    "memory_id": "m_0005_04",
+    "slot": "wardrobe.footwear_priority",
+    "entity": "wardrobe",
+    "attribute": "footwear_priority",
+    "value": "comfort for long active days",
+    "status": "confirmed",
+    "valid_from": "S1T5",
+    "valid_until": null,
+    "supersedes": [],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S1T5"
+    ],
+    "provenance": {
+      "derivation_type": "adapted_from_source",
+      "episode_evidence_turns": [
+        "S1T5"
+      ],
+      "episode_evidence_keywords": [
+        "comfort sneakers",
+        "on my feet all day"
+      ],
+      "original_source_turn_refs": [
+        "D1:16"
+      ],
+      "inspiration_source_turn_refs": [],
+      "source_supported": true
+    },
+    "storage_priority": "optional_store",
+    "reason": "source-supported footwear criterion"
+  },
+  {
+    "memory_id": "m_0005_05",
+    "slot": "wardrobe.capsule_base",
+    "entity": "wardrobe",
+    "attribute": "capsule_base",
+    "value": [
+      "cream shirt",
+      "black trousers"
+    ],
+    "status": "confirmed",
+    "valid_from": "S1T7",
+    "valid_until": "S3T1",
+    "supersedes": [],
+    "superseded_by": [
+      "m_0005_09"
+    ],
+    "confidence": 1.0,
+    "source_turns": [
+      "S1T7"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S1T7"
+      ],
+      "episode_evidence_keywords": [
+        "cream shirt",
+        "black trousers"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "initial outfit base"
+    },
+    "storage_priority": "must_store",
+    "reason": "initial outfit base"
+  },
+  {
+    "memory_id": "m_0005_06",
+    "slot": "wardrobe.material_preference",
+    "entity": "wardrobe",
+    "attribute": "material_preference",
+    "value": [
+      "natural",
+      "recycled"
+    ],
+    "status": "confirmed",
+    "valid_from": "S2T1",
+    "valid_until": null,
+    "supersedes": [],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S2T1"
+    ],
+    "provenance": {
+      "derivation_type": "adapted_from_source",
+      "episode_evidence_turns": [
+        "S2T1"
+      ],
+      "episode_evidence_keywords": [
+        "natural",
+        "recycled"
+      ],
+      "original_source_turn_refs": [
+        "D1:6"
+      ],
+      "inspiration_source_turn_refs": [],
+      "source_supported": true
+    },
+    "storage_priority": "optional_store",
+    "reason": "durable shopping preference"
+  },
+  {
+    "memory_id": "m_0005_07",
+    "slot": "wardrobe.rental_plan",
+    "entity": "wardrobe",
+    "attribute": "rental_plan",
+    "value": "StyleLoop outdoor coat",
+    "status": "confirmed",
+    "valid_from": "S2T3",
+    "valid_until": "S3T5",
+    "supersedes": [],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S2T3"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S2T3"
+      ],
+      "episode_evidence_keywords": [
+        "StyleLoop coat",
+        "outdoor reception"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "temporary reservation"
+    },
+    "storage_priority": "must_store",
+    "reason": "temporary reservation"
+  },
+  {
+    "memory_id": "m_0005_08",
+    "slot": "wardrobe.shoes",
+    "entity": "wardrobe",
+    "attribute": "shoes",
+    "value": "black loafers",
+    "status": "confirmed",
+    "valid_from": "S2T5",
+    "valid_until": "S4T1",
+    "supersedes": [
+      "m_0005_03"
+    ],
+    "superseded_by": [
+      "m_0005_12"
+    ],
+    "confidence": 1.0,
+    "source_turns": [
+      "S2T5"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S2T5"
+      ],
+      "episode_evidence_keywords": [
+        "black loafers"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "rehearsal footwear changes"
+    },
+    "storage_priority": "must_store",
+    "reason": "rehearsal footwear changes"
+  },
+  {
+    "memory_id": "m_0005_09",
+    "slot": "wardrobe.capsule_base",
+    "entity": "wardrobe",
+    "attribute": "capsule_base",
+    "value": [
+      "ivory shirt",
+      "black trousers"
+    ],
+    "status": "confirmed",
+    "valid_from": "S3T1",
+    "valid_until": null,
+    "supersedes": [
+      "m_0005_05"
+    ],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S3T1"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S3T1"
+      ],
+      "episode_evidence_keywords": [
+        "ivory shirt",
+        "black trousers"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "base shirt changes"
+    },
+    "storage_priority": "must_store",
+    "reason": "base shirt changes"
+  },
+  {
+    "memory_id": "m_0005_10",
+    "slot": "wardrobe.fitting_time",
+    "entity": "wardrobe",
+    "attribute": "fitting_time",
+    "value": "Thursday 16:00",
+    "status": "confirmed",
+    "valid_from": "S3T3",
+    "valid_until": null,
+    "supersedes": [],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S3T3"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S3T3"
+      ],
+      "episode_evidence_keywords": [
+        "Thursday at 16:00"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "scheduled appointment"
+    },
+    "storage_priority": "optional_store",
+    "reason": "scheduled appointment"
+  },
+  {
+    "memory_id": "m_0005_11",
+    "slot": "showcase.presentation_time",
+    "entity": "showcase",
+    "attribute": "presentation_time",
+    "value": "14:30",
+    "status": "confirmed",
+    "valid_from": "S3T3",
+    "valid_until": "S4T3",
+    "supersedes": [],
+    "superseded_by": [
+      "m_0005_13"
+    ],
+    "confidence": 1.0,
+    "source_turns": [
+      "S3T3"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S3T3"
+      ],
+      "episode_evidence_keywords": [
+        "14:30"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "initial presentation time"
+    },
+    "storage_priority": "must_store",
+    "reason": "initial presentation time"
+  },
+  {
+    "memory_id": "m_0005_12",
+    "slot": "wardrobe.shoes",
+    "entity": "wardrobe",
+    "attribute": "shoes",
+    "value": "white comfort sneakers",
+    "status": "confirmed",
+    "valid_from": "S4T1",
+    "valid_until": null,
+    "supersedes": [
+      "m_0005_08"
+    ],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S4T1"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S4T1"
+      ],
+      "episode_evidence_keywords": [
+        "white comfort sneakers"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "showcase footwear changes back"
+    },
+    "storage_priority": "must_store",
+    "reason": "showcase footwear changes back"
+  },
+  {
+    "memory_id": "m_0005_13",
+    "slot": "showcase.presentation_time",
+    "entity": "showcase",
+    "attribute": "presentation_time",
+    "value": "15:00",
+    "status": "confirmed",
+    "valid_from": "S4T3",
+    "valid_until": null,
+    "supersedes": [
+      "m_0005_11"
+    ],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S4T3"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S4T3"
+      ],
+      "episode_evidence_keywords": [
+        "15:00"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "presentation schedule changes"
+    },
+    "storage_priority": "must_store",
+    "reason": "presentation schedule changes"
+  },
+  {
+    "memory_id": "m_0005_14",
+    "slot": "wardrobe.packing_container",
+    "entity": "wardrobe",
+    "attribute": "packing_container",
+    "value": "one carry-on garment bag",
+    "status": "confirmed",
+    "valid_from": "S4T5",
+    "valid_until": null,
+    "supersedes": [],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S4T5"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S4T5"
+      ],
+      "episode_evidence_keywords": [
+        "one carry-on garment bag"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "packing constraint"
+    },
+    "storage_priority": "must_store",
+    "reason": "packing constraint"
+  }
+]

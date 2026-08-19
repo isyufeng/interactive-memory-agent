@@ -1,0 +1,10 @@
+{
+  "spec_version": "1.0",
+  "family_id": "family_0005",
+  "source_dataset": "Mem-Gallery",
+  "source_file": "Fashion_Personal_Care_Lifestyle_Shopping.json",
+  "source_file_sha256": "7c4d3a48758429280a9e0b55fce2ae1af1f1d7e05b27800240f15e2a45a2751a",
+  "construction_spec": "episode_specs/family_0005/episode.yaml",
+  "construction_spec_sha256": "462ae84a564f5aa18a95c254c5cf6c0ae66c1357314c8ed432b6b2f4f8bfaf39",
+  "source_index": "source_index.json"
+}

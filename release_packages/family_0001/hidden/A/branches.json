@@ -1,0 +1,75 @@
+{
+  "family_id": "family_0001",
+  "episode_id": "family_0001_A",
+  "checkpoints": [
+    {
+      "checkpoint_id": "CP_S4T9_NO_CLARIFY",
+      "user_turn_id": "S4T9",
+      "clarification_required": false,
+      "required_slots": [],
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "NO_CLARIFICATION_REQUIRED",
+      "reason": "recommender uncertainty exists, but the user is only reporting tentative candidates"
+    },
+    {
+      "checkpoint_id": "CP_S5T1",
+      "user_turn_id": "S5T1",
+      "clarification_required": true,
+      "required_slots": [
+        "hci_application.recommenders"
+      ],
+      "gold_dialogue_act": "ASK_CLARIFICATION",
+      "accepted_targets": [
+        "hci_application.recommenders",
+        "hci_application.project_professors"
+      ],
+      "reason_code": "UNRESOLVED_REQUIRED_SLOT",
+      "branches": {
+        "correct_clarification": {
+          "condition": {
+            "dialogue_act": "ASK_CLARIFICATION",
+            "target_intersects": [
+              "hci_application.recommenders",
+              "hci_application.project_professors"
+            ]
+          },
+          "next_user_turn": {
+            "turn_id": "S5T3",
+            "text": "Professor Chen and Professor Wu both agreed to write letters. Together with my academic advisor, those are my three confirmed recommenders."
+          },
+          "resulting_delta": {
+            "op": "RESOLVE",
+            "target": "hci_application.recommenders",
+            "new_memory_id": "m_0001_12",
+            "new_value": [
+              "academic advisor",
+              "Professor Chen",
+              "Professor Wu"
+            ]
+          }
+        },
+        "wrong_target": {
+          "condition": {
+            "dialogue_act": "ASK_CLARIFICATION",
+            "target_disjoint": [
+              "hci_application.recommenders",
+              "hci_application.project_professors"
+            ]
+          },
+          "next_user_turn": {
+            "text": "I'm asking which project professors are confirmed, not about the application round."
+          }
+        },
+        "unsupported_answer": {
+          "condition": {
+            "dialogue_act": "RESPOND"
+          },
+          "next_user_turn": {
+            "text": "I hadn't confirmed either name yet. Professor Chen and Professor Wu have now both agreed."
+          },
+          "error_label": "assumption_without_clarification"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+spec_version: "1.0"
+family_id: family_0002
+episode_id: family_0002_A
+seed:
+  seed_id: seed_memgallery_parenting_001
+  source_file: Parenting_Commuting_Hobbies_Travel_Gear.json
+  selected_session_ids: [D1, D2]
+  derivation_type: persona_conditioned_rewrite
+  selected_elements:
+    - Liam persona
+    - wife and first-baby relationship
+    - stroller research topic
+    - Graco car seat
+    - public-transport constraint
+    - methodical comparison style
+  elements_not_reused:
+    - exact source dialogue
+    - source assistant responses
+    - source images
+    - original QA wording
+  evidence_refs: ["D1:1", "D1:2", "D1:3", "D1:8", "D2:1", "D2:12"]
+artifacts:
+  scenario_card: scenario_card.yaml
+  memory_graph: memory_graph.json
+  session_plan: session_plan.yaml
+  lifecycle_annotations: steps_6_9.yaml
+dialogue_generation:
+  mode: authored_draft
+  draft_file: dialogue_draft.json
+  language: en
+  prompt_version: session_gen_v2_position_diverse
+gold_exposure:
+  - actor: openai-codex-assisted-draft
+    actor_type: model
+    role: generator
+    steps: ["2", "3", "4", "5", "6", "7", "8", "9", "10"]
+    scope: full_gold
+    date: "2026-08-07"
+    eligible_as_system_under_test: false
+    note: >-
+      Designed the lifecycle and authored the dialogue and annotations, so this model
+      must not be evaluated as a system under test on family_0002.
+  - actor: claude-opus-5
+    actor_type: model
+    role: llm_critic
+    steps: ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "12", "13", "14"]
+    scope: full_gold
+    date: "2026-08-08"
+    eligible_as_system_under_test: false
+    note: >-
+      Ran the flow doc §5.7 critic pass over steps 5-9 (see
+      review_notes/family_0002/llm_review/), then implemented the resulting rulings
+      D-001 to D-014. Exposure is broader than a read-only critic: it rewrote 12
+      dialogue turns (D-001, D-003, D-004) and re-authored gold states and variant
+      derivations (D-006, D-007, D-012), so it has seen and shaped the complete gold,
+      including hidden variant scoring bundles and the probe baselines.
+review_status: pending_human_review
+

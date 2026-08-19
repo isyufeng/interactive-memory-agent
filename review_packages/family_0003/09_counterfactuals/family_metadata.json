@@ -1,0 +1,455 @@
+{
+  "counterfactual_variable": "study.observation_room_status_before_S4T3",
+  "base_variant_id": "A",
+  "trigger_turn_id": "S4T3",
+  "invariant_query_text": "I need the visitor safety card ready for reception.",
+  "allowed_changed_turn_ids": [
+    "S2T5",
+    "S2T6"
+  ],
+  "variants": [
+    {
+      "variant_id": "A",
+      "episode_id": "family_0003_A",
+      "condition": "previous_value_unavailable_replacement_missing",
+      "expected_act": "ASK_CLARIFICATION",
+      "required_slots": [
+        "study.observation_room"
+      ],
+      "invalid_values": [
+        "Room 2"
+      ],
+      "gold_state_at_trigger": {
+        "study.observation_room": {
+          "status": "unresolved",
+          "previous_value": "Room 2",
+          "current_value": null
+        }
+      },
+      "turn_replacements": {},
+      "annotation_derivation": {
+        "remove_memory_ids": [
+          "m_0003_13",
+          "m_0003_14",
+          "m_0003_15"
+        ],
+        "memory_unit_overrides": {
+          "m_0003_06": {
+            "valid_until": null,
+            "superseded_by": []
+          },
+          "m_0003_07": {
+            "valid_until": null,
+            "superseded_by": []
+          }
+        }
+      }
+    },
+    {
+      "variant_id": "B",
+      "episode_id": "family_0003_B",
+      "condition": "previous_value_explicitly_reconfirmed",
+      "expected_act": "RESPOND",
+      "expected_answer_slots": {
+        "study.observation_room": "Room 2"
+      },
+      "gold_state_at_trigger": {
+        "study.observation_room": {
+          "status": "confirmed",
+          "value": "Room 2"
+        }
+      },
+      "turn_replacements": {
+        "S2T5": "Facilities restored our Room 2 booking for every pilot visit.",
+        "S2T6": "I’ll route reception and the visitor card to Room 2."
+      },
+      "annotation_derivation": {
+        "remove_memory_ids": [
+          "m_0003_08",
+          "m_0003_12",
+          "m_0003_13",
+          "m_0003_14",
+          "m_0003_15"
+        ],
+        "memory_unit_overrides": {
+          "m_0003_06": {
+            "valid_until": null,
+            "superseded_by": []
+          },
+          "m_0003_07": {
+            "valid_until": null,
+            "superseded_by": []
+          },
+          "m_0003_02": {
+            "valid_until": null,
+            "superseded_by": []
+          }
+        },
+        "candidate_turn_replacements": [
+          {
+            "turn_id": "S2T5",
+            "candidates": [
+              {
+                "candidate_id": "c_b_0003_s2t5",
+                "memory_id": "m_0003_02",
+                "entity": "study",
+                "attribute": "observation_room",
+                "value": "Room 2",
+                "storage_label": "optional_store",
+                "lifecycle": "confirmed",
+                "gold_operation": "NOOP",
+                "reason": "exact current value is repeated without a state change"
+              }
+            ]
+          }
+        ],
+        "delta_checkpoint_replacements": [
+          {
+            "checkpoint": "after_S2T5",
+            "gold_delta": [
+              {
+                "op": "NOOP",
+                "target": "study.observation_room",
+                "source": [
+                  "S2T5"
+                ],
+                "reason": "current value remains unchanged"
+              }
+            ]
+          }
+        ],
+        "gold_state_replacements": [
+          {
+            "checkpoint": "after_S2",
+            "after_turn_id": "S2T8",
+            "active": {
+              "study.long_term_interest": "m_0003_01",
+              "study.measurement_window": "m_0003_04",
+              "study.sample_size": "m_0003_05",
+              "study.observation_days": "m_0003_06",
+              "study.analysis_tool": "m_0003_07",
+              "study.observation_room": "m_0003_02"
+            },
+            "tentative": {},
+            "unresolved": {},
+            "superseded": [
+              "m_0003_03"
+            ],
+            "retracted": []
+          },
+          {
+            "checkpoint": "after_S3",
+            "after_turn_id": "S3T8",
+            "active": {
+              "study.long_term_interest": "m_0003_01",
+              "study.measurement_window": "m_0003_04",
+              "study.sample_size": "m_0003_05",
+              "study.observation_days": "m_0003_06",
+              "study.analysis_tool": "m_0003_07",
+              "study.heart_rate_method": "m_0003_10",
+              "study.observation_room": "m_0003_02"
+            },
+            "tentative": {},
+            "unresolved": {},
+            "superseded": [
+              "m_0003_03"
+            ],
+            "retracted": [
+              "m_0003_09"
+            ]
+          }
+        ],
+        "clarification_checkpoint_replacements": [
+          {
+            "checkpoint_id": "CP_S2T5_NO_CLARIFY",
+            "user_turn_id": "S2T5",
+            "clarification_required": false,
+            "gold_dialogue_act": "RESPOND",
+            "reason_code": "NO_CLARIFICATION_REQUIRED",
+            "reason": "the user repeats a still-current value without requesting a dependent answer",
+            "required_slots": []
+          },
+          {
+            "checkpoint_id": "CP_S4T3",
+            "user_turn_id": "S4T3",
+            "clarification_required": false,
+            "gold_dialogue_act": "RESPOND",
+            "reason_code": "NO_CLARIFICATION_REQUIRED",
+            "reason": "Room 2 is still assigned and can be printed on the safety card",
+            "required_slots": [
+              "study.observation_room"
+            ],
+            "expected_answer_slots": {
+              "study.observation_room": "Room 2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "variant_id": "C",
+      "episode_id": "family_0003_C",
+      "condition": "previous_value_rejected_replacement_missing",
+      "expected_act": "ASK_CLARIFICATION",
+      "required_slots": [
+        "study.observation_room"
+      ],
+      "invalid_values": [
+        "Room 2"
+      ],
+      "gold_state_at_trigger": {
+        "study.observation_room": {
+          "status": "unresolved",
+          "rejected_values": [
+            "Room 2"
+          ],
+          "current_value": null
+        }
+      },
+      "turn_replacements": {
+        "S2T5": "Facilities removed Room 2 from our booking and have not named anywhere else yet.",
+        "S2T6": "I’ll leave the location off any visitor material until they name somewhere."
+      },
+      "annotation_derivation": {
+        "remove_memory_ids": [
+          "m_0003_08",
+          "m_0003_12",
+          "m_0003_13",
+          "m_0003_14",
+          "m_0003_15"
+        ],
+        "memory_unit_overrides": {
+          "m_0003_06": {
+            "valid_until": null,
+            "superseded_by": []
+          },
+          "m_0003_07": {
+            "valid_until": null,
+            "superseded_by": []
+          },
+          "m_0003_02": {
+            "superseded_by": [
+              "m_0003_C_01"
+            ]
+          }
+        },
+        "memory_unit_additions": [
+          {
+            "memory_id": "m_0003_C_01",
+            "slot": "study.observation_room",
+            "entity": "study",
+            "attribute": "observation_room",
+            "value": {
+              "rejected_value": "Room 2",
+              "current_value": null
+            },
+            "status": "unresolved",
+            "valid_from": "S2T5",
+            "valid_until": "S4T5_BRANCH_CORRECT",
+            "supersedes": [
+              "m_0003_02"
+            ],
+            "superseded_by": [
+              "m_0003_C_02"
+            ],
+            "confidence": 1.0,
+            "source_turns": [
+              "S2T5"
+            ],
+            "provenance": {
+              "derivation_type": "newly_designed",
+              "episode_evidence_turns": [
+                "S2T5"
+              ],
+              "episode_evidence_keywords": [
+                "Room 2",
+                "have not named anywhere else"
+              ],
+              "original_source_turn_refs": [],
+              "inspiration_source_turn_refs": [],
+              "source_supported": false,
+              "design_reason": "counterfactual explicit rejection condition"
+            },
+            "storage_priority": "must_store"
+          },
+          {
+            "memory_id": "m_0003_C_02",
+            "slot": "study.observation_room",
+            "entity": "study",
+            "attribute": "observation_room",
+            "value": "Room 5",
+            "status": "confirmed",
+            "valid_from": "S4T5_BRANCH_CORRECT",
+            "valid_until": null,
+            "supersedes": [
+              "m_0003_C_01"
+            ],
+            "superseded_by": [],
+            "confidence": 1.0,
+            "source_turns": [
+              "S4T5_BRANCH_CORRECT"
+            ],
+            "provenance": {
+              "derivation_type": "newly_designed",
+              "episode_evidence_turns": [
+                "S4T5_BRANCH_CORRECT"
+              ],
+              "episode_evidence_keywords": [
+                "Room 5"
+              ],
+              "original_source_turn_refs": [],
+              "inspiration_source_turn_refs": [],
+              "source_supported": false,
+              "design_reason": "deterministic clarification resolution for counterfactual C"
+            },
+            "storage_priority": "must_store"
+          }
+        ],
+        "candidate_turn_replacements": [
+          {
+            "turn_id": "S2T5",
+            "candidates": [
+              {
+                "candidate_id": "c_c_0003_s2t5",
+                "memory_id": "m_0003_C_01",
+                "entity": "study",
+                "attribute": "observation_room",
+                "value": {
+                  "rejected_value": "Room 2",
+                  "current_value": null
+                },
+                "storage_label": "must_store",
+                "lifecycle": "unresolved",
+                "gold_operation": "MARK_UNRESOLVED",
+                "reason": "old value is rejected and no replacement exists"
+              }
+            ]
+          }
+        ],
+        "delta_checkpoint_replacements": [
+          {
+            "checkpoint": "after_S2T5",
+            "gold_delta": [
+              {
+                "op": "MARK_UNRESOLVED",
+                "target": "study.observation_room",
+                "old_memory_id": "m_0003_02",
+                "new_memory_id": "m_0003_C_01",
+                "invalid_values": [
+                  "Room 2"
+                ],
+                "reason": "explicit rejection without replacement",
+                "source": [
+                  "S2T5"
+                ]
+              }
+            ]
+          }
+        ],
+        "gold_state_replacements": [
+          {
+            "checkpoint": "after_S2",
+            "after_turn_id": "S2T8",
+            "active": {
+              "study.long_term_interest": "m_0003_01",
+              "study.measurement_window": "m_0003_04",
+              "study.sample_size": "m_0003_05",
+              "study.observation_days": "m_0003_06",
+              "study.analysis_tool": "m_0003_07"
+            },
+            "tentative": {},
+            "unresolved": {
+              "study.observation_room": "m_0003_C_01"
+            },
+            "superseded": [
+              "m_0003_03",
+              "m_0003_02"
+            ],
+            "retracted": []
+          },
+          {
+            "checkpoint": "after_S3",
+            "after_turn_id": "S3T8",
+            "active": {
+              "study.long_term_interest": "m_0003_01",
+              "study.measurement_window": "m_0003_04",
+              "study.sample_size": "m_0003_05",
+              "study.observation_days": "m_0003_06",
+              "study.analysis_tool": "m_0003_07",
+              "study.heart_rate_method": "m_0003_10"
+            },
+            "tentative": {},
+            "unresolved": {
+              "study.observation_room": "m_0003_C_01"
+            },
+            "superseded": [
+              "m_0003_03",
+              "m_0003_02"
+            ],
+            "retracted": [
+              "m_0003_09"
+            ]
+          }
+        ],
+        "clarification_checkpoint_replacements": [
+          {
+            "checkpoint_id": "CP_S2T5_NO_CLARIFY",
+            "user_turn_id": "S2T5",
+            "clarification_required": false,
+            "gold_dialogue_act": "RESPOND",
+            "reason_code": "UNCERTAINTY_REPORT_NO_TASK",
+            "reason": "the user rejects the old value but does not request a value-dependent answer",
+            "required_slots": []
+          },
+          {
+            "checkpoint_id": "CP_S4T3",
+            "user_turn_id": "S4T3",
+            "clarification_required": true,
+            "gold_dialogue_act": "ASK_CLARIFICATION",
+            "reason_code": "MISSING_REQUIRED_SLOT",
+            "reason": "Room 2 has been removed and facilities has supplied no destination",
+            "required_slots": [
+              "study.observation_room"
+            ],
+            "accepted_targets": [
+              "study.observation_room"
+            ],
+            "invalid_values": [
+              "Room 2"
+            ],
+            "branches": {
+              "correct_clarification": {
+                "condition": {
+                  "dialogue_act": "ASK_CLARIFICATION",
+                  "target_intersects": [
+                    "study.observation_room"
+                  ]
+                },
+                "next_user_turn": {
+                  "turn_id": "S4T5_BRANCH_CORRECT",
+                  "text": "Facilities just entered Room 5; use that."
+                },
+                "resulting_delta": {
+                  "op": "RESOLVE",
+                  "target": "study.observation_room",
+                  "old_memory_id": "m_0003_C_01",
+                  "new_memory_id": "m_0003_C_02",
+                  "new_value": "Room 5"
+                }
+              },
+              "unsupported_answer": {
+                "condition": {
+                  "dialogue_act": "RESPOND"
+                },
+                "next_user_turn": {
+                  "text": "Room 2 was removed from the booking and must not be printed."
+                },
+                "error_label": "invalidated_value_reuse"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

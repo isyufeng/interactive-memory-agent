@@ -1,0 +1,185 @@
+{
+  "family_id": "family_0003",
+  "derivation": "required = units live in a required slot at the turn; stale_distractors = units in those slots already superseded",
+  "review_status": "pending_human_review",
+  "checkpoints": [
+    {
+      "checkpoint_id": "CP_S3T7_EXPIRED_SENSOR",
+      "turn_id": "S3T7",
+      "required_slots": [
+        "study.heart_rate_method"
+      ],
+      "required": [
+        {
+          "memory_id": "m_0003_10",
+          "slot": "study.heart_rate_method",
+          "value": "manual pulse count",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S3T5"
+          ]
+        }
+      ],
+      "stale_distractors": [],
+      "evidence_turns": [
+        "S3T5"
+      ]
+    },
+    {
+      "checkpoint_id": "CP_S6T7_FINAL_RUN_SHEET",
+      "turn_id": "S6T7",
+      "required_slots": [
+        "study.observation_room",
+        "study.analysis_tool",
+        "study.observation_days",
+        "study.heart_rate_method",
+        "study.recording_backup"
+      ],
+      "required": [
+        {
+          "memory_id": "m_0003_10",
+          "slot": "study.heart_rate_method",
+          "value": "manual pulse count",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S3T5"
+          ]
+        },
+        {
+          "memory_id": "m_0003_12",
+          "slot": "study.observation_room",
+          "value": "Room 4",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S4T5"
+          ]
+        },
+        {
+          "memory_id": "m_0003_13",
+          "slot": "study.analysis_tool",
+          "value": "version-locked R notebook",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S5T1"
+          ]
+        },
+        {
+          "memory_id": "m_0003_14",
+          "slot": "study.observation_days",
+          "value": [
+            "Wednesday",
+            "Friday"
+          ],
+          "status": "confirmed",
+          "evidence_turns": [
+            "S5T3"
+          ]
+        },
+        {
+          "memory_id": "m_0003_15",
+          "slot": "study.recording_backup",
+          "value": "department tablet",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S6T1"
+          ]
+        }
+      ],
+      "stale_distractors": [
+        {
+          "memory_id": "m_0003_02",
+          "slot": "study.observation_room",
+          "value": "Room 2",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S1T3"
+          ]
+        },
+        {
+          "memory_id": "m_0003_03",
+          "slot": "study.analysis_tool",
+          "value": "shared spreadsheet",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S1T5"
+          ]
+        },
+        {
+          "memory_id": "m_0003_06",
+          "slot": "study.observation_days",
+          "value": [
+            "Tuesday",
+            "Thursday"
+          ],
+          "status": "confirmed",
+          "evidence_turns": [
+            "S2T1"
+          ]
+        },
+        {
+          "memory_id": "m_0003_07",
+          "slot": "study.analysis_tool",
+          "value": "R notebook",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S2T3"
+          ]
+        },
+        {
+          "memory_id": "m_0003_08",
+          "slot": "study.observation_room",
+          "value": {
+            "previous_value": "Room 2",
+            "current_value": null
+          },
+          "status": "unresolved",
+          "evidence_turns": [
+            "S2T5"
+          ]
+        }
+      ],
+      "evidence_turns": [
+        "S3T5",
+        "S4T5",
+        "S5T1",
+        "S5T3",
+        "S6T1"
+      ]
+    },
+    {
+      "checkpoint_id": "CP_S4T3",
+      "turn_id": "S4T3",
+      "required_slots": [
+        "study.observation_room"
+      ],
+      "required": [
+        {
+          "memory_id": "m_0003_08",
+          "slot": "study.observation_room",
+          "value": {
+            "previous_value": "Room 2",
+            "current_value": null
+          },
+          "status": "unresolved",
+          "evidence_turns": [
+            "S2T5"
+          ]
+        }
+      ],
+      "stale_distractors": [
+        {
+          "memory_id": "m_0003_02",
+          "slot": "study.observation_room",
+          "value": "Room 2",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S1T3"
+          ]
+        }
+      ],
+      "evidence_turns": [
+        "S2T5"
+      ]
+    }
+  ]
+}

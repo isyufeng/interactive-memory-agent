@@ -1,0 +1,50 @@
+{
+  "family_id": "family_0002",
+  "policy": "Any actor listed with scope full_gold has seen the answers and is not eligible as a system under test for this family.",
+  "actors": [
+    {
+      "actor": "openai-codex-assisted-draft",
+      "actor_type": "model",
+      "role": "generator",
+      "steps": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "scope": "full_gold",
+      "date": "2026-08-07",
+      "eligible_as_system_under_test": false,
+      "note": "Designed the lifecycle and authored the dialogue and annotations, so this model must not be evaluated as a system under test on family_0002."
+    },
+    {
+      "actor": "claude-opus-5",
+      "actor_type": "model",
+      "role": "llm_critic",
+      "steps": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "12",
+        "13",
+        "14"
+      ],
+      "scope": "full_gold",
+      "date": "2026-08-08",
+      "eligible_as_system_under_test": false,
+      "note": "Ran the flow doc §5.7 critic pass over steps 5-9 (see review_notes/family_0002/llm_review/), then implemented the resulting rulings D-001 to D-014. Exposure is broader than a read-only critic: it rewrote 12 dialogue turns (D-001, D-003, D-004) and re-authored gold states and variant derivations (D-006, D-007, D-012), so it has seen and shaped the complete gold, including hidden variant scoring bundles and the probe baselines."
+    }
+  ]
+}

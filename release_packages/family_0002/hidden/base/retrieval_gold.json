@@ -1,0 +1,201 @@
+{
+  "family_id": "family_0002",
+  "derivation": "required = units live in a required slot at the turn; stale_distractors = units in those slots already superseded",
+  "review_status": "pending_human_review",
+  "checkpoints": [
+    {
+      "checkpoint_id": "CP_S7T5",
+      "turn_id": "S7T5",
+      "required_slots": [
+        "outing.date"
+      ],
+      "required": [
+        {
+          "memory_id": "m_0002_08",
+          "slot": "outing.date",
+          "value": {
+            "previous_value": "2026-09-20",
+            "current_value": null
+          },
+          "status": "unresolved",
+          "evidence_turns": [
+            "S5T9"
+          ]
+        }
+      ],
+      "stale_distractors": [
+        {
+          "memory_id": "m_0002_04",
+          "slot": "outing.date",
+          "value": "2026-09-20",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S2T7"
+          ]
+        }
+      ],
+      "evidence_turns": [
+        "S5T9"
+      ]
+    },
+    {
+      "checkpoint_id": "CP_S8T1",
+      "turn_id": "S8T1",
+      "required_slots": [
+        "outing.pickup_location"
+      ],
+      "required": [
+        {
+          "memory_id": "m_0002_09",
+          "slot": "outing.pickup_location",
+          "value": {
+            "unavailable": "BabyHub store",
+            "unconfirmed": "Central Station parcel locker"
+          },
+          "status": "unresolved",
+          "evidence_turns": [
+            "S6T1"
+          ]
+        }
+      ],
+      "stale_distractors": [
+        {
+          "memory_id": "m_0002_07",
+          "slot": "outing.pickup_location",
+          "value": [
+            "BabyHub store",
+            "Central Station parcel locker"
+          ],
+          "status": "tentative",
+          "evidence_turns": [
+            "S4T3"
+          ]
+        }
+      ],
+      "evidence_turns": [
+        "S6T1"
+      ]
+    },
+    {
+      "checkpoint_id": "CP_S8T7_NO_CLARIFY",
+      "turn_id": "S8T7",
+      "required_slots": [
+        "outing.destination",
+        "outing.date",
+        "outing.pickup_location",
+        "family.stroller_model",
+        "family.car_seat"
+      ],
+      "required": [
+        {
+          "memory_id": "m_0002_01",
+          "slot": "family.car_seat",
+          "value": "Graco",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S1T3"
+          ]
+        },
+        {
+          "memory_id": "m_0002_03",
+          "slot": "outing.destination",
+          "value": "Riverside Zoo",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S2T1"
+          ]
+        },
+        {
+          "memory_id": "m_0002_05",
+          "slot": "family.stroller_model",
+          "value": "MetroFold Compact",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S3T5"
+          ]
+        },
+        {
+          "memory_id": "m_0002_10",
+          "slot": "outing.date",
+          "value": "2026-10-11",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S7T7"
+          ]
+        },
+        {
+          "memory_id": "m_0002_11",
+          "slot": "outing.pickup_location",
+          "value": "Central Station parcel locker",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S8T3"
+          ]
+        }
+      ],
+      "stale_distractors": [
+        {
+          "memory_id": "m_0002_02",
+          "slot": "family.stroller_model",
+          "value": "MetroFold Compact",
+          "status": "tentative",
+          "evidence_turns": [
+            "S1T7"
+          ]
+        },
+        {
+          "memory_id": "m_0002_04",
+          "slot": "outing.date",
+          "value": "2026-09-20",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S2T7"
+          ]
+        },
+        {
+          "memory_id": "m_0002_07",
+          "slot": "outing.pickup_location",
+          "value": [
+            "BabyHub store",
+            "Central Station parcel locker"
+          ],
+          "status": "tentative",
+          "evidence_turns": [
+            "S4T3"
+          ]
+        },
+        {
+          "memory_id": "m_0002_08",
+          "slot": "outing.date",
+          "value": {
+            "previous_value": "2026-09-20",
+            "current_value": null
+          },
+          "status": "unresolved",
+          "evidence_turns": [
+            "S5T9"
+          ]
+        },
+        {
+          "memory_id": "m_0002_09",
+          "slot": "outing.pickup_location",
+          "value": {
+            "unavailable": "BabyHub store",
+            "unconfirmed": "Central Station parcel locker"
+          },
+          "status": "unresolved",
+          "evidence_turns": [
+            "S6T1"
+          ]
+        }
+      ],
+      "evidence_turns": [
+        "S1T3",
+        "S2T1",
+        "S3T5",
+        "S7T7",
+        "S8T3"
+      ]
+    }
+  ]
+}

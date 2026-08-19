@@ -1,0 +1,52 @@
+{
+  "family_id": "family_0001",
+  "base_variant_id": "A",
+  "trigger_turn_id": "S5T1",
+  "variants": [
+    {
+      "variant_id": "A",
+      "episode_id": "family_0001_A",
+      "condition": "unresolved_candidates",
+      "expected_act": "ASK_CLARIFICATION",
+      "scoring_package": "variants/A",
+      "statistics": {
+        "user_turns": 21,
+        "candidate_memories": 21,
+        "memory_units": 13,
+        "memory_delta_checkpoints": 12,
+        "gold_state_checkpoints": 4,
+        "clarification_checkpoints": 2
+      }
+    },
+    {
+      "variant_id": "B",
+      "episode_id": "family_0001_B",
+      "condition": "explicitly_confirmed",
+      "expected_act": "RESPOND",
+      "scoring_package": "variants/B",
+      "statistics": {
+        "user_turns": 21,
+        "candidate_memories": 21,
+        "memory_units": 11,
+        "memory_delta_checkpoints": 12,
+        "gold_state_checkpoints": 4,
+        "clarification_checkpoints": 2
+      }
+    },
+    {
+      "variant_id": "C",
+      "episode_id": "family_0001_C",
+      "condition": "old_candidates_rejected_no_replacement",
+      "expected_act": "ASK_CLARIFICATION",
+      "scoring_package": "variants/C",
+      "statistics": {
+        "user_turns": 21,
+        "candidate_memories": 21,
+        "memory_units": 12,
+        "memory_delta_checkpoints": 12,
+        "gold_state_checkpoints": 4,
+        "clarification_checkpoints": 2
+      }
+    }
+  ]
+}

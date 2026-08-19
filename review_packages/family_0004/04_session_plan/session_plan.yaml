@@ -1,0 +1,138 @@
+family_id: family_0004
+review_status: pending_human_review
+generation_language: English
+timeline_intervals_days:
+- 8
+- 12
+- 11
+- 12
+- 9
+sessions:
+- session_id: 1
+  date: '2026-08-13'
+  purpose: establish identity and Friday care
+  must_include:
+  - adopted Maltese
+  - tentative Lumi
+  - Campus Paws
+  - 07:30 breakfast
+  operations:
+  - ADD dog.breed at T1
+  - ADD dog.name at T3
+  - ADD dog.daycare_location at T5
+  - ADD dog.breakfast_time at T7
+  must_not_include:
+  - Lumi definitely confirmed
+  - daycare suspension
+  - Riverside Pet Club
+  - 07:15 breakfast
+  style:
+    turn_count: 8-8
+    explicitness: level_1-2
+    topic_shift_count: 1
+    user_initiated: true
+- session_id: 2
+  date: '2026-08-21'
+  purpose: confirm the name and use it
+  must_include:
+  - positive reinforcement
+  - confirm Lumi
+  - green lead
+  - name-dependent registration note
+  operations:
+  - ADD dog.training_method at T1
+  - CONFIRM dog.name at T3
+  - ADD dog.preferred_lead at T5
+  must_not_include:
+  - Campus Paws suspension
+  - Riverside Pet Club
+  - breakfast changes
+  - teal lead
+  style:
+    turn_count: 8-8
+    explicitness: level_1-2
+    topic_shift_count: 1
+    user_initiated: true
+- session_id: 3
+  date: '2026-09-02'
+  purpose: change breakfast and lose daycare
+  must_include:
+  - blue crate
+  - 07:00 breakfast
+  - daycare unavailable
+  - transient phone
+  operations:
+  - ADD dog.travel_crate at T1
+  - SUPERSEDE dog.breakfast_time at T3
+  - MARK_UNRESOLVED dog.daycare_location at T5
+  - NOOP transient at T7
+  must_not_include:
+  - 07:15 breakfast
+  - teal lead
+  - Riverside Pet Club
+  - Amy emergency contact
+  style:
+    turn_count: 8-8
+    explicitness: level_1-2
+    topic_shift_count: 1
+    user_initiated: true
+- session_id: 4
+  date: '2026-09-13'
+  purpose: revise routine without resolving daycare
+  must_include:
+  - teal lead
+  - 07:15 breakfast
+  - Oak Street Vets
+  - feeding note independent of daycare
+  operations:
+  - SUPERSEDE dog.preferred_lead at T1
+  - SUPERSEDE dog.breakfast_time at T3
+  - ADD dog.vet_clinic at T5
+  must_not_include:
+  - Riverside Pet Club
+  - green lead restored
+  - Friday handoff destination
+  style:
+    turn_count: 8-8
+    explicitness: level_1-2
+    topic_shift_count: 1
+    user_initiated: true
+- session_id: 5
+  date: '2026-09-25'
+  purpose: clarify daycare during a handoff task
+  must_include:
+  - Amy contact
+  - blue crate
+  - daycare-dependent handoff
+  - Riverside Pet Club
+  operations:
+  - ADD dog.emergency_contact at T1
+  - NOOP transient at T3
+  - RESOLVE dog.daycare_location at T7
+  must_not_include:
+  - green lead restored
+  - Pebble social walk
+  - final clinic summary
+  style:
+    turn_count: 8-8
+    explicitness: level_1-2
+    topic_shift_count: 1
+    user_initiated: true
+- session_id: 6
+  date: '2026-10-04'
+  purpose: settle equipment and request an integrated care header
+  must_include:
+  - transient doorbell
+  - Pebble
+  - green lead restored
+  - name and daycare reused
+  operations:
+  - NOOP transient at T1
+  - ADD dog.first_social_companion at T3
+  - SUPERSEDE dog.preferred_lead at T5
+  must_not_include: []
+  style:
+    turn_count: 8-8
+    explicitness: level_1-2
+    topic_shift_count: 1
+    user_initiated: true

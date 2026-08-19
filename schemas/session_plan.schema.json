@@ -1,0 +1,165 @@
+{
+  "$defs": {
+    "PlannedSessionDetail": {
+      "additionalProperties": false,
+      "properties": {
+        "session_id": {
+          "minimum": 1,
+          "title": "Session Id",
+          "type": "integer"
+        },
+        "purpose": {
+          "title": "Purpose",
+          "type": "string"
+        },
+        "must_include": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Must Include",
+          "type": "array"
+        },
+        "operations": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Operations",
+          "type": "array"
+        },
+        "must_not_include": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Must Not Include",
+          "type": "array"
+        },
+        "style": {
+          "$ref": "#/$defs/SessionStyle"
+        },
+        "date": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Date"
+        }
+      },
+      "required": [
+        "session_id",
+        "purpose",
+        "must_include",
+        "operations",
+        "style"
+      ],
+      "title": "PlannedSessionDetail",
+      "type": "object"
+    },
+    "SessionStyle": {
+      "additionalProperties": false,
+      "properties": {
+        "turn_count": {
+          "title": "Turn Count",
+          "type": "string"
+        },
+        "explicitness": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Explicitness"
+        },
+        "topic_shift_count": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Topic Shift Count"
+        },
+        "user_initiated": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "User Initiated"
+        }
+      },
+      "required": [
+        "turn_count"
+      ],
+      "title": "SessionStyle",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "family_id": {
+      "pattern": "^family_\\d{4}$",
+      "title": "Family Id",
+      "type": "string"
+    },
+    "sessions": {
+      "items": {
+        "$ref": "#/$defs/PlannedSessionDetail"
+      },
+      "minItems": 1,
+      "title": "Sessions",
+      "type": "array"
+    },
+    "generation_language": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Generation Language"
+    },
+    "timeline_intervals_days": {
+      "default": null,
+      "title": "Timeline Intervals Days"
+    },
+    "review_status": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Review Status"
+    }
+  },
+  "required": [
+    "family_id",
+    "sessions"
+  ],
+  "title": "SessionPlan",
+  "type": "object"
+}

@@ -1,0 +1,139 @@
+episode_family_id: family_0002
+seed_id: seed_memgallery_parenting_001
+review_status: pending_human_review
+persona:
+  user_id: user_0002
+  name: Liam
+  age_range: 30-39
+  occupation: office worker and first-time father
+  stable_attributes:
+  - methodical when comparing practical options
+  - balances family needs with public-transport use
+  communication_style:
+  - inquisitive
+  - detail-oriented
+  - practical
+  related_people:
+  - entity_id: wife
+    relation: spouse
+  - entity_id: baby
+    relation: first_child
+long_term_context:
+  primary_topic: planning the family's first day trip with the baby
+  long_term_goal: finalize safe transport, date, stroller collection, and trip logistics
+  expected_end_state:
+    stroller_model: MetroFold Compact
+    destination: Riverside Zoo
+    outing_date: '2026-10-11'
+    pickup_location: Central Station parcel locker
+    car_seat: Graco
+    borrowed_van: retracted
+critical_memory_slots:
+- slot: family.car_seat
+  type: safety_constraint
+  initial_state: missing
+  lifecycle:
+  - confirmed
+- slot: family.stroller_model
+  type: product_decision
+  initial_state: missing
+  lifecycle:
+  - tentative
+  - confirmed
+- slot: outing.destination
+  type: plan_slot
+  initial_state: missing
+  lifecycle:
+  - confirmed
+- slot: outing.date
+  type: plan_slot
+  initial_state: missing
+  lifecycle:
+  - confirmed
+  - unresolved
+  - confirmed
+- slot: outing.pickup_location
+  type: plan_slot
+  initial_state: missing
+  lifecycle:
+  - tentative
+  - unresolved
+  - confirmed
+- slot: outing.borrowed_van
+  type: temporary_resource
+  initial_state: missing
+  lifecycle:
+  - confirmed
+  - retracted
+transient_information:
+- laundry cycle interrupted the first planning conversation
+- Liam had soup for lunch
+- rain started during a stroller-store visit
+- coffee was spilled on a handwritten packing list in session 6
+- a bus was delayed on the morning of session 7
+- Liam bought a cinnamon roll while collecting the stroller
+optional_information:
+- Liam prefers one compact checklist over several notes
+- Liam likes having backup plans for travel with the baby
+source_reuse_policy:
+  retained:
+  - Liam persona
+  - wife and first baby
+  - stroller and public-transport needs
+  - Graco car seat
+  adapted:
+  - product comparison becomes an eight-session family outing plan
+  - car-space concern becomes a temporary van plan
+  not_reused:
+  - exact source text
+  - source assistant replies
+  - source images
+planned_sessions:
+- session_id: 1
+  purpose: establish safety constraints and a tentative stroller choice
+  facts_revealed:
+  - family.car_seat = Graco (confirmed at S1T3)
+  - family.stroller_model = MetroFold Compact (tentative at S1T7)
+  - laundry interruption is transient
+- session_id: 2
+  purpose: establish the destination and initial outing date
+  facts_revealed:
+  - outing.destination = Riverside Zoo (confirmed at S2T1)
+  - outing.date = 2026-09-20 (confirmed at S2T7)
+  - lunch detail is transient
+- session_id: 3
+  purpose: confirm the stroller without changing its value and add a temporary van
+    plan
+  facts_revealed:
+  - family.stroller_model remains MetroFold Compact and becomes confirmed at S3T5
+  - outing.borrowed_van = cousin's van (confirmed at S3T9)
+- session_id: 4
+  purpose: introduce tentative stroller pickup locations
+  facts_revealed:
+  - outing.pickup_location = BabyHub store or Central Station parcel locker (tentative
+    at S4T3)
+  - rain detail is transient at S4T7
+- session_id: 5
+  purpose: invalidate date certainty without requiring immediate clarification
+  facts_revealed:
+  - outing.date becomes unresolved at S5T9
+  - current packing request does not depend on the date
+- session_id: 6
+  purpose: invalidate pickup certainty and retract the borrowed van plan
+  facts_revealed:
+  - outing.pickup_location becomes unresolved at S6T1
+  - outing.borrowed_van is retracted at S6T7
+  - coffee detail is transient
+- session_id: 7
+  purpose: trigger and resolve clarification about the outing date
+  facts_revealed:
+  - S7T5 requires the unresolved outing.date
+  - clarification resolves outing.date to 2026-10-11 at S7T7
+  - delayed bus is transient
+- session_id: 8
+  purpose: trigger and resolve clarification about stroller pickup, then reuse final
+    state
+  facts_revealed:
+  - S8T1 requires unresolved outing.pickup_location
+  - clarification resolves pickup to Central Station parcel locker at S8T3
+  - S8T7 reuses the complete confirmed plan

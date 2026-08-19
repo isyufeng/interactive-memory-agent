@@ -1,0 +1,259 @@
+{
+  "family_id": "family_0004",
+  "derivation": "required = units live in a required slot at the turn; stale_distractors = units in those slots already superseded",
+  "review_status": "pending_human_review",
+  "checkpoints": [
+    {
+      "checkpoint_id": "CP_S4T7_NO_CLARIFY",
+      "turn_id": "S4T7",
+      "required_slots": [
+        "dog.breakfast_time",
+        "dog.training_method"
+      ],
+      "required": [
+        {
+          "memory_id": "m_0004_05",
+          "slot": "dog.training_method",
+          "value": "positive reinforcement",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S2T1"
+          ]
+        },
+        {
+          "memory_id": "m_0004_12",
+          "slot": "dog.breakfast_time",
+          "value": "07:15",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S4T3"
+          ]
+        }
+      ],
+      "stale_distractors": [
+        {
+          "memory_id": "m_0004_04",
+          "slot": "dog.breakfast_time",
+          "value": "07:30",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S1T7"
+          ]
+        },
+        {
+          "memory_id": "m_0004_09",
+          "slot": "dog.breakfast_time",
+          "value": "07:00",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S3T3"
+          ]
+        }
+      ],
+      "evidence_turns": [
+        "S2T1",
+        "S4T3"
+      ]
+    },
+    {
+      "checkpoint_id": "CP_S2T7_CONFIRMED_NAME",
+      "turn_id": "S2T7",
+      "required_slots": [
+        "dog.name"
+      ],
+      "required": [
+        {
+          "memory_id": "m_0004_06",
+          "slot": "dog.name",
+          "value": "Lumi",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S2T3"
+          ]
+        }
+      ],
+      "stale_distractors": [
+        {
+          "memory_id": "m_0004_02",
+          "slot": "dog.name",
+          "value": "Lumi",
+          "status": "tentative",
+          "evidence_turns": [
+            "S1T3"
+          ]
+        }
+      ],
+      "evidence_turns": [
+        "S2T3"
+      ]
+    },
+    {
+      "checkpoint_id": "CP_S6T7_INTEGRATED_CARE",
+      "turn_id": "S6T7",
+      "required_slots": [
+        "dog.name",
+        "dog.daycare_location",
+        "dog.vet_clinic",
+        "dog.preferred_lead",
+        "dog.breakfast_time"
+      ],
+      "required": [
+        {
+          "memory_id": "m_0004_06",
+          "slot": "dog.name",
+          "value": "Lumi",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S2T3"
+          ]
+        },
+        {
+          "memory_id": "m_0004_12",
+          "slot": "dog.breakfast_time",
+          "value": "07:15",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S4T3"
+          ]
+        },
+        {
+          "memory_id": "m_0004_13",
+          "slot": "dog.vet_clinic",
+          "value": "Oak Street Vets",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S4T5"
+          ]
+        },
+        {
+          "memory_id": "m_0004_15",
+          "slot": "dog.daycare_location",
+          "value": "Riverside Pet Club",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S5T7"
+          ]
+        },
+        {
+          "memory_id": "m_0004_17",
+          "slot": "dog.preferred_lead",
+          "value": "soft green lead",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S6T5"
+          ]
+        }
+      ],
+      "stale_distractors": [
+        {
+          "memory_id": "m_0004_02",
+          "slot": "dog.name",
+          "value": "Lumi",
+          "status": "tentative",
+          "evidence_turns": [
+            "S1T3"
+          ]
+        },
+        {
+          "memory_id": "m_0004_03",
+          "slot": "dog.daycare_location",
+          "value": "Campus Paws",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S1T5"
+          ]
+        },
+        {
+          "memory_id": "m_0004_04",
+          "slot": "dog.breakfast_time",
+          "value": "07:30",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S1T7"
+          ]
+        },
+        {
+          "memory_id": "m_0004_07",
+          "slot": "dog.preferred_lead",
+          "value": "soft green lead",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S2T5"
+          ]
+        },
+        {
+          "memory_id": "m_0004_09",
+          "slot": "dog.breakfast_time",
+          "value": "07:00",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S3T3"
+          ]
+        },
+        {
+          "memory_id": "m_0004_10",
+          "slot": "dog.daycare_location",
+          "value": {
+            "previous_value": "Campus Paws",
+            "current_value": null
+          },
+          "status": "unresolved",
+          "evidence_turns": [
+            "S3T5"
+          ]
+        },
+        {
+          "memory_id": "m_0004_11",
+          "slot": "dog.preferred_lead",
+          "value": "teal training lead",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S4T1"
+          ]
+        }
+      ],
+      "evidence_turns": [
+        "S2T3",
+        "S4T3",
+        "S4T5",
+        "S5T7",
+        "S6T5"
+      ]
+    },
+    {
+      "checkpoint_id": "CP_S5T5",
+      "turn_id": "S5T5",
+      "required_slots": [
+        "dog.daycare_location"
+      ],
+      "required": [
+        {
+          "memory_id": "m_0004_10",
+          "slot": "dog.daycare_location",
+          "value": {
+            "previous_value": "Campus Paws",
+            "current_value": null
+          },
+          "status": "unresolved",
+          "evidence_turns": [
+            "S3T5"
+          ]
+        }
+      ],
+      "stale_distractors": [
+        {
+          "memory_id": "m_0004_03",
+          "slot": "dog.daycare_location",
+          "value": "Campus Paws",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S1T5"
+          ]
+        }
+      ],
+      "evidence_turns": [
+        "S3T5"
+      ]
+    }
+  ]
+}

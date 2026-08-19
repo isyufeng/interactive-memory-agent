@@ -1,0 +1,10 @@
+{
+  "spec_version": "1.0",
+  "family_id": "family_0004",
+  "source_dataset": "Mem-Gallery",
+  "source_file": "Academic_Animal_Pet_Research_Life.json",
+  "source_file_sha256": "9289425b20c81b25a217ad1a76009c88ddf02a784881b719f8b7e5b25911b948",
+  "construction_spec": "episode_specs/family_0004/episode.yaml",
+  "construction_spec_sha256": "d8a8e8348435a6a6d54bf821beb576c17edf05aa6e5e5a3d1cc00aa6fd4e9204",
+  "source_index": "source_index.json"
+}

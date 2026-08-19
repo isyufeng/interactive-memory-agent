@@ -1,0 +1,45 @@
+{
+  "family_id": "family_0003",
+  "episode_id": "family_0003_C",
+  "variant_id": "C",
+  "episode": "../C.json",
+  "condition": "previous_value_rejected_replacement_missing",
+  "expected_act": "ASK_CLARIFICATION",
+  "trigger_turn_id": "S4T3",
+  "derivation_record": {
+    "base_variant": "A",
+    "removed_memory_ids": [
+      "m_0003_08",
+      "m_0003_12",
+      "m_0003_13",
+      "m_0003_14",
+      "m_0003_15"
+    ],
+    "added_memory_ids": [
+      "m_0003_C_01",
+      "m_0003_C_02"
+    ],
+    "overridden_candidate_turns": [
+      "S2T5"
+    ],
+    "overridden_delta_checkpoints": [
+      "after_S2T5"
+    ],
+    "overridden_gold_states": [
+      "after_S2",
+      "after_S3"
+    ]
+  },
+  "validation": {
+    "passed": true,
+    "errors": [],
+    "statistics": {
+      "user_turns": 14,
+      "candidate_memories": 16,
+      "memory_units": 12,
+      "memory_delta_checkpoints": 10,
+      "gold_state_checkpoints": 3,
+      "clarification_checkpoints": 4
+    }
+  }
+}

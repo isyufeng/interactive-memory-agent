@@ -1,0 +1,59 @@
+{
+  "seed_id": "seed_memgallery_dog_research_001",
+  "source_file": "Dog_Behavior_Research_Academic_Life.json",
+  "selected_session_ids": [
+    "D1",
+    "D2"
+  ],
+  "derivation_type": "persona_conditioned_rewrite",
+  "selected_elements": [
+    "Evelyn persona",
+    "Milo and Beethoven inspiration",
+    "heart-rate study idea",
+    "calm-dog preference",
+    "careful research style"
+  ],
+  "elements_not_reused": [
+    "exact source dialogue",
+    "source assistant responses",
+    "source images",
+    "original QA wording"
+  ],
+  "evidence_refs": [
+    "D1:11",
+    "D1:7"
+  ],
+  "source_dataset": "Mem-Gallery",
+  "automatic_analysis": {
+    "source_file": "Dog_Behavior_Research_Academic_Life.json",
+    "persona_name": "Evelyn",
+    "session_count": 11,
+    "turn_count": 360,
+    "image_count": 38,
+    "date_range": [
+      "2025-03-02",
+      "2025-06-22"
+    ],
+    "qa_task_counts": {
+      "AR": 2,
+      "CD": 6,
+      "FR": 16,
+      "KR": 1,
+      "MR": 5,
+      "TR": 3,
+      "TTL": 13,
+      "VR": 10,
+      "VS": 7
+    },
+    "keyword_hits": {
+      "update": 20,
+      "uncertainty": 52,
+      "planning": 18
+    },
+    "has_KR": true,
+    "has_CD": true,
+    "has_AR": true
+  },
+  "license_checked": false,
+  "review_status": "pending_human_review"
+}

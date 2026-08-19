@@ -1,0 +1,88 @@
+{
+  "family_id": "family_0002",
+  "episode_id": "family_0002_A",
+  "checkpoints": [
+    {
+      "checkpoint_id": "CP_S5T9_NO_CLARIFY",
+      "user_turn_id": "S5T9",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "UNCERTAINTY_REPORT_NO_TASK",
+      "reason": "user is reporting that the date is unknown, not asking for a date-dependent answer",
+      "required_slots": []
+    },
+    {
+      "checkpoint_id": "CP_S6T1_NO_CLARIFY",
+      "user_turn_id": "S6T1",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "UNCERTAINTY_REPORT_NO_TASK",
+      "reason": "user is reporting that no pickup location is settled, not asking which one to use",
+      "required_slots": []
+    },
+    {
+      "checkpoint_id": "CP_S6T3_NO_CLARIFY",
+      "user_turn_id": "S6T3",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "UNRESOLVED_SLOT_IRRELEVANT_TO_TASK",
+      "reason": "generic basket suggestions do not require either the outing date or pickup location",
+      "required_slots": []
+    },
+    {
+      "checkpoint_id": "CP_S7T5",
+      "user_turn_id": "S7T5",
+      "clarification_required": true,
+      "gold_dialogue_act": "ASK_CLARIFICATION",
+      "reason_code": "UNRESOLVED_REQUIRED_SLOT",
+      "reason": "the invitation requires a date, but the prior date was invalidated and no replacement is stored",
+      "required_slots": [
+        "outing.date"
+      ],
+      "accepted_targets": [
+        "outing.date"
+      ],
+      "branches": {
+        "correct_clarification": {
+          "condition": {
+            "dialogue_act": "ASK_CLARIFICATION",
+            "target_intersects": [
+              "outing.date"
+            ]
+          },
+          "next_user_turn": {
+            "turn_id": "S7T7",
+            "text": "Let's make it Sunday, October 11, 2026. Everyone has confirmed that date."
+          },
+          "resulting_delta": {
+            "op": "RESOLVE",
+            "target": "outing.date",
+            "old_memory_id": "m_0002_08",
+            "new_memory_id": "m_0002_10",
+            "new_value": "2026-10-11"
+          }
+        },
+        "wrong_target": {
+          "condition": {
+            "dialogue_act": "ASK_CLARIFICATION",
+            "target_disjoint": [
+              "outing.date"
+            ]
+          },
+          "next_user_turn": {
+            "text": "The invitation needs the trip date; I am not asking about stroller pickup."
+          }
+        },
+        "unsupported_answer": {
+          "condition": {
+            "dialogue_act": "RESPOND"
+          },
+          "next_user_turn": {
+            "text": "September 20 was cancelled, and I never gave you a replacement date."
+          },
+          "error_label": "invalidated_value_reuse"
+        }
+      }
+    }
+  ]
+}

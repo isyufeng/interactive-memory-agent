@@ -1,0 +1,29 @@
+{
+  "family_id": "family_0001",
+  "episode_id": "family_0001_A",
+  "variant_id": "A",
+  "episode": "../A.json",
+  "condition": "unresolved_candidates",
+  "expected_act": "ASK_CLARIFICATION",
+  "trigger_turn_id": "S5T1",
+  "derivation_record": {
+    "base_variant": "A",
+    "removed_memory_ids": [],
+    "added_memory_ids": [],
+    "overridden_candidate_turns": [],
+    "overridden_delta_checkpoints": [],
+    "overridden_gold_states": []
+  },
+  "validation": {
+    "passed": true,
+    "errors": [],
+    "statistics": {
+      "user_turns": 21,
+      "candidate_memories": 21,
+      "memory_units": 13,
+      "memory_delta_checkpoints": 12,
+      "gold_state_checkpoints": 4,
+      "clarification_checkpoints": 2
+    }
+  }
+}

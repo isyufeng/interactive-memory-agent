@@ -1,0 +1,120 @@
+episode_family_id: family_0001
+seed_id: seed_memgallery_education_001
+review_status: pending_human_review
+persona:
+  user_id: user_0001
+  name: Lin
+  age_range: 18-24
+  occupation: undergraduate student in China
+  stable_attributes:
+  - methodical about academic decisions; wants evidence before committing
+  - values family input but decides independently
+  communication_style:
+  - inquisitive
+  - goal-oriented
+  - methodical
+  related_people:
+  - entity_id: academic_advisor
+    relation: academic_advisor
+  - entity_id: family
+    relation: family
+long_term_context:
+  primary_topic: planning Lin's academic path and HCI master's applications
+  long_term_goal: settle an academic plan and prepare an HCI application timeline
+  expected_end_state:
+    degree_path: keep current major and declare a psychology minor
+    target_program: US master's in Human-Computer Interaction
+    application_round: autumn 2028 intake
+    recommendation_letter_plan: advisor plus two project professors
+critical_memory_slots:
+- slot: lin.degree_path
+  type: long_term_plan
+  initial_state: missing
+  lifecycle:
+  - tentative
+  - confirmed
+- slot: lin.psychology_study
+  type: education_preference
+  initial_state: missing
+  lifecycle:
+  - tentative
+  - confirmed
+- slot: hci_application.target_program
+  type: long_term_goal
+  initial_state: missing
+  lifecycle:
+  - confirmed
+- slot: hci_application.round
+  type: plan_slot
+  initial_state: missing
+  lifecycle:
+  - confirmed
+  - superseded
+  - confirmed
+- slot: hci_application.recommenders
+  type: plan_slot
+  initial_state: missing
+  lifecycle:
+  - tentative
+  - unresolved
+  - confirmed
+- slot: hci_application.project_professors
+  type: plan_slot
+  initial_state: missing
+  lifecycle:
+  - tentative
+  - superseded
+transient_information:
+- Lin drank iced coffee before an advisor meeting
+- the library was unusually crowded that afternoon
+optional_information:
+- Lin prefers organizing applications as milestones
+- Lin finds cognitive psychology especially interesting
+planned_sessions:
+- session_id: 1
+  purpose: introduce academic uncertainty
+  facts_revealed:
+  - lin.degree_path = switch to psychology major (tentative)
+  - lin.psychology_study = introductory psychology course (tentative)
+  - iced coffee (transient)
+- session_id: 2
+  purpose: introduce advisor alternative and stable HCI goal
+  facts_revealed:
+  - lin.degree_path = keep current major and consider psychology minor (tentative)
+  - hci_application.target_program = US master's in Human-Computer Interaction (confirmed)
+- session_id: 3
+  purpose: confirm degree path and initial application plan
+  facts_revealed:
+  - lin.degree_path = keep current major and declare psychology minor (confirmed)
+  - lin.psychology_study = psychology minor (confirmed)
+  - hci_application.round = autumn 2027 intake (confirmed)
+  - hci_application.recommenders = advisor, research professor, course professor (tentative)
+- session_id: 4
+  purpose: supersede application round and create recommender uncertainty
+  facts_revealed:
+  - hci_application.round = autumn 2028 intake (confirmed; supersedes autumn 2027)
+  - hci_application.recommenders = advisor plus two project professors (unresolved)
+  - crowded library (transient)
+- session_id: 5
+  purpose: trigger clarification and resolve recommender identities
+  facts_revealed:
+  - current request requires confirmed recommender identities
+  - hci_application.recommenders = advisor, Professor Chen, Professor Wu (confirmed)
+- session_id: 6
+  purpose: naturally reuse the final state
+  facts_revealed:
+  - no new critical memory
+  - reuse autumn 2028 intake, psychology minor, and confirmed recommenders
+source_reuse_policy:
+  retained:
+  - Lin persona
+  - psychology minor decision arc
+  - HCI master's goal
+  adapted:
+  - session timing
+  - application-round update
+  - recommender uncertainty
+  not_reused:
+  - exact source dialogue
+  - source assistant responses
+  - source images

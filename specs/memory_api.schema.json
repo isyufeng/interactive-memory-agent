@@ -1,0 +1,189 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BenchmarkMemoryAPI",
+  "description": "Frozen alongside specs/benchmark_protocol.md (protocol 0.2.0). The runner owns the store; the agent holds a read-only handle, so nothing crosses a session boundary except through this interface. Record status mirrors the gold replay buckets, which is what makes agent state comparable to gold.",
+  "$defs": {
+    "MemoryRecord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_id",
+        "slot",
+        "value",
+        "status"
+      ],
+      "properties": {
+        "record_id": {
+          "type": "string",
+          "description": "Assigned by the API, never by the agent."
+        },
+        "slot": {
+          "type": "string"
+        },
+        "value": {},
+        "status": {
+          "enum": [
+            "active",
+            "tentative",
+            "unresolved",
+            "superseded",
+            "retracted"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "created_at_turn": {
+          "type": "string"
+        },
+        "updated_at_turn": {
+          "type": "string"
+        }
+      }
+    },
+    "SearchRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "slot": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Omit to search all live records."
+        },
+        "limit": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        }
+      },
+      "description": "Results are truncated to runtime_limits.max_retrieved_records_per_turn; asking for more is never an error. Only live records are returned."
+    },
+    "SearchResponse": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/MemoryRecord"
+      }
+    },
+    "WriteRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "op"
+      ],
+      "properties": {
+        "op": {
+          "enum": [
+            "ADD",
+            "UPDATE",
+            "SUPERSEDE",
+            "MARK_UNRESOLVED",
+            "RESOLVE",
+            "RETRACT",
+            "NOOP"
+          ]
+        },
+        "target": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "value": {},
+        "status": {
+          "enum": [
+            "active",
+            "tentative",
+            "unresolved",
+            null
+          ],
+          "description": "Defaults to active."
+        },
+        "retires": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Slots retired besides `target` (protocol 0.2.0, D-012)."
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "description": "One entry of an agent turn's memory_operations; see agent_output.schema.json."
+    },
+    "JournalEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "turn_id",
+        "op",
+        "slot",
+        "accepted"
+      ],
+      "properties": {
+        "turn_id": {
+          "type": "string"
+        },
+        "op": {
+          "type": "string"
+        },
+        "slot": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "accepted": {
+          "type": "boolean"
+        },
+        "record_id": {
+          "type": "string"
+        },
+        "overwrote": {
+          "description": "The value an UPDATE destroyed."
+        },
+        "destructive": {
+          "type": "boolean",
+          "description": "UPDATE overwrote in place; feeds Destructive Update Rate."
+        },
+        "retired_slots": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "retracted": {
+          "type": "boolean"
+        },
+        "error": {
+          "type": "string"
+        }
+      },
+      "description": "What the store returns per operation. A rejected write is recorded, not raised."
+    }
+  },
+  "x_capacity": {
+    "counts_toward_budget": [
+      "active",
+      "tentative",
+      "unresolved",
+      "superseded"
+    ],
+    "live_statuses": [
+      "active",
+      "tentative",
+      "unresolved"
+    ],
+    "note": "runtime_limits.max_memory_records caps retained records, superseded history included. RETRACT is the only way to free capacity and purges the slot outright, trading superseded-retention accuracy for room."
+  }
+}

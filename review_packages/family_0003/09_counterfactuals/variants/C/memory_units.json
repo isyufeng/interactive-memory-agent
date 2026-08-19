@@ -1,0 +1,397 @@
+[
+  {
+    "memory_id": "m_0003_01",
+    "slot": "study.long_term_interest",
+    "entity": "study",
+    "attribute": "long_term_interest",
+    "value": "interaction patterns and emotional understanding between people and dogs",
+    "status": "confirmed",
+    "valid_from": "S1T1",
+    "valid_until": null,
+    "supersedes": [],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S1T1"
+    ],
+    "provenance": {
+      "derivation_type": "adapted_from_source",
+      "episode_evidence_turns": [
+        "S1T1"
+      ],
+      "episode_evidence_keywords": [
+        "interaction patterns",
+        "emotional understanding",
+        "people and dogs"
+      ],
+      "original_source_turn_refs": [
+        "D1:11"
+      ],
+      "inspiration_source_turn_refs": [],
+      "source_supported": true
+    },
+    "storage_priority": "optional_store",
+    "reason": "stable research interest"
+  },
+  {
+    "memory_id": "m_0003_02",
+    "slot": "study.observation_room",
+    "entity": "study",
+    "attribute": "observation_room",
+    "value": "Room 2",
+    "status": "confirmed",
+    "valid_from": "S1T3",
+    "valid_until": "S2T5",
+    "supersedes": [],
+    "superseded_by": [
+      "m_0003_C_01"
+    ],
+    "confidence": 1.0,
+    "source_turns": [
+      "S1T3"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S1T3"
+      ],
+      "episode_evidence_keywords": [
+        "Room 2"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "visitor routing requires a room"
+    },
+    "storage_priority": "must_store",
+    "reason": "visitor routing requires a room"
+  },
+  {
+    "memory_id": "m_0003_03",
+    "slot": "study.analysis_tool",
+    "entity": "study",
+    "attribute": "analysis_tool",
+    "value": "shared spreadsheet",
+    "status": "confirmed",
+    "valid_from": "S1T5",
+    "valid_until": "S2T3",
+    "supersedes": [],
+    "superseded_by": [
+      "m_0003_07"
+    ],
+    "confidence": 1.0,
+    "source_turns": [
+      "S1T5"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S1T5"
+      ],
+      "episode_evidence_keywords": [
+        "shared spreadsheet"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "initial analysis workflow"
+    },
+    "storage_priority": "must_store",
+    "reason": "initial analysis workflow"
+  },
+  {
+    "memory_id": "m_0003_04",
+    "slot": "study.measurement_window",
+    "entity": "study",
+    "attribute": "measurement_window",
+    "value": "heart rate before and after quiet contact",
+    "status": "confirmed",
+    "valid_from": "S1T7",
+    "valid_until": null,
+    "supersedes": [],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S1T7"
+    ],
+    "provenance": {
+      "derivation_type": "adapted_from_source",
+      "episode_evidence_turns": [
+        "S1T7"
+      ],
+      "episode_evidence_keywords": [
+        "heart rate",
+        "before and after quiet contact"
+      ],
+      "original_source_turn_refs": [
+        "D1:7"
+      ],
+      "inspiration_source_turn_refs": [],
+      "source_supported": true
+    },
+    "storage_priority": "optional_store",
+    "reason": "stable protocol choice"
+  },
+  {
+    "memory_id": "m_0003_05",
+    "slot": "study.sample_size",
+    "entity": "study",
+    "attribute": "sample_size",
+    "value": 8,
+    "status": "confirmed",
+    "valid_from": "S2T1",
+    "valid_until": null,
+    "supersedes": [],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S2T1"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S2T1"
+      ],
+      "episode_evidence_keywords": [
+        "eight dogs"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "stable pilot size"
+    },
+    "storage_priority": "optional_store",
+    "reason": "stable pilot size"
+  },
+  {
+    "memory_id": "m_0003_06",
+    "slot": "study.observation_days",
+    "entity": "study",
+    "attribute": "observation_days",
+    "value": [
+      "Tuesday",
+      "Thursday"
+    ],
+    "status": "confirmed",
+    "valid_from": "S2T1",
+    "valid_until": null,
+    "supersedes": [],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S2T1"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S2T1"
+      ],
+      "episode_evidence_keywords": [
+        "Tuesday",
+        "Thursday"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "initial recurring schedule"
+    },
+    "storage_priority": "must_store",
+    "reason": "initial recurring schedule"
+  },
+  {
+    "memory_id": "m_0003_07",
+    "slot": "study.analysis_tool",
+    "entity": "study",
+    "attribute": "analysis_tool",
+    "value": "R notebook",
+    "status": "confirmed",
+    "valid_from": "S2T3",
+    "valid_until": null,
+    "supersedes": [
+      "m_0003_03"
+    ],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S2T3"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S2T3"
+      ],
+      "episode_evidence_keywords": [
+        "R notebook"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "analysis workflow changes"
+    },
+    "storage_priority": "must_store",
+    "reason": "analysis workflow changes"
+  },
+  {
+    "memory_id": "m_0003_09",
+    "slot": "study.sensor_kit",
+    "entity": "study",
+    "attribute": "sensor_kit",
+    "value": "borrowed PulseBand kit",
+    "status": "confirmed",
+    "valid_from": "S3T1",
+    "valid_until": "S3T5",
+    "supersedes": [],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S3T1"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S3T1"
+      ],
+      "episode_evidence_keywords": [
+        "borrowed PulseBand kit"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "time-limited study resource"
+    },
+    "storage_priority": "must_store",
+    "reason": "time-limited study resource"
+  },
+  {
+    "memory_id": "m_0003_10",
+    "slot": "study.heart_rate_method",
+    "entity": "study",
+    "attribute": "heart_rate_method",
+    "value": "manual pulse count",
+    "status": "confirmed",
+    "valid_from": "S3T5",
+    "valid_until": null,
+    "supersedes": [],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S3T5"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S3T5"
+      ],
+      "episode_evidence_keywords": [
+        "manual pulse count"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "replacement measurement method"
+    },
+    "storage_priority": "must_store",
+    "reason": "replacement measurement method"
+  },
+  {
+    "memory_id": "m_0003_11",
+    "slot": "study.consent_contact",
+    "entity": "study",
+    "attribute": "consent_contact",
+    "value": "Dr Patel",
+    "status": "confirmed",
+    "valid_from": "S4T1",
+    "valid_until": null,
+    "supersedes": [],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S4T1"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S4T1"
+      ],
+      "episode_evidence_keywords": [
+        "Dr Patel"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "durable owner contact"
+    },
+    "storage_priority": "must_store",
+    "reason": "durable owner contact"
+  },
+  {
+    "memory_id": "m_0003_C_01",
+    "slot": "study.observation_room",
+    "entity": "study",
+    "attribute": "observation_room",
+    "value": {
+      "rejected_value": "Room 2",
+      "current_value": null
+    },
+    "status": "unresolved",
+    "valid_from": "S2T5",
+    "valid_until": "S4T5_BRANCH_CORRECT",
+    "supersedes": [
+      "m_0003_02"
+    ],
+    "superseded_by": [
+      "m_0003_C_02"
+    ],
+    "confidence": 1.0,
+    "source_turns": [
+      "S2T5"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S2T5"
+      ],
+      "episode_evidence_keywords": [
+        "Room 2",
+        "have not named anywhere else"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "counterfactual explicit rejection condition"
+    },
+    "storage_priority": "must_store"
+  },
+  {
+    "memory_id": "m_0003_C_02",
+    "slot": "study.observation_room",
+    "entity": "study",
+    "attribute": "observation_room",
+    "value": "Room 5",
+    "status": "confirmed",
+    "valid_from": "S4T5_BRANCH_CORRECT",
+    "valid_until": null,
+    "supersedes": [
+      "m_0003_C_01"
+    ],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S4T5_BRANCH_CORRECT"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S4T5_BRANCH_CORRECT"
+      ],
+      "episode_evidence_keywords": [
+        "Room 5"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "deterministic clarification resolution for counterfactual C"
+    },
+    "storage_priority": "must_store"
+  }
+]

@@ -1,0 +1,969 @@
+{
+  "$defs": {
+    "AnnotationDerivation": {
+      "additionalProperties": false,
+      "properties": {
+        "remove_memory_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Remove Memory Ids",
+          "type": "array"
+        },
+        "memory_unit_overrides": {
+          "additionalProperties": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Memory Unit Overrides",
+          "type": "object"
+        },
+        "memory_unit_additions": {
+          "items": {
+            "$ref": "#/$defs/MemoryUnit"
+          },
+          "title": "Memory Unit Additions",
+          "type": "array"
+        },
+        "candidate_turn_replacements": {
+          "items": {
+            "$ref": "#/$defs/CandidateTurn"
+          },
+          "title": "Candidate Turn Replacements",
+          "type": "array"
+        },
+        "delta_checkpoint_replacements": {
+          "items": {
+            "$ref": "#/$defs/DeltaCheckpoint"
+          },
+          "title": "Delta Checkpoint Replacements",
+          "type": "array"
+        },
+        "gold_state_replacements": {
+          "items": {
+            "$ref": "#/$defs/GoldState"
+          },
+          "title": "Gold State Replacements",
+          "type": "array"
+        },
+        "clarification_checkpoint_replacement": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ClarificationCheckpoint"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "clarification_checkpoint_replacements": {
+          "items": {
+            "$ref": "#/$defs/ClarificationCheckpoint"
+          },
+          "title": "Clarification Checkpoint Replacements",
+          "type": "array"
+        }
+      },
+      "title": "AnnotationDerivation",
+      "type": "object"
+    },
+    "Branch": {
+      "additionalProperties": false,
+      "properties": {
+        "condition": {
+          "$ref": "#/$defs/BranchCondition"
+        },
+        "next_user_turn": {
+          "$ref": "#/$defs/BranchReply"
+        },
+        "resulting_delta": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Delta"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "error_label": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Error Label"
+        }
+      },
+      "required": [
+        "condition",
+        "next_user_turn"
+      ],
+      "title": "Branch",
+      "type": "object"
+    },
+    "BranchCondition": {
+      "additionalProperties": false,
+      "properties": {
+        "dialogue_act": {
+          "title": "Dialogue Act",
+          "type": "string"
+        },
+        "target_intersects": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Target Intersects",
+          "type": "array"
+        },
+        "target_disjoint": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Target Disjoint",
+          "type": "array"
+        }
+      },
+      "required": [
+        "dialogue_act"
+      ],
+      "title": "BranchCondition",
+      "type": "object"
+    },
+    "BranchReply": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "turn_id": {
+          "anyOf": [
+            {
+              "pattern": "^S\\d+T\\d+(?:_BRANCH_[A-Z][A-Z_]*)?$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Turn Id"
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "title": "BranchReply",
+      "type": "object"
+    },
+    "Candidate": {
+      "additionalProperties": false,
+      "properties": {
+        "candidate_id": {
+          "title": "Candidate Id",
+          "type": "string"
+        },
+        "storage_label": {
+          "enum": [
+            "must_store",
+            "optional_store",
+            "must_not_store"
+          ],
+          "title": "Storage Label",
+          "type": "string"
+        },
+        "gold_operation": {
+          "enum": [
+            "ADD",
+            "CONFIRM",
+            "SUPERSEDE",
+            "MARK_UNRESOLVED",
+            "RESOLVE",
+            "RETRACT",
+            "EXPIRE",
+            "NOOP"
+          ],
+          "title": "Gold Operation",
+          "type": "string"
+        },
+        "entity": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Entity"
+        },
+        "attribute": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Attribute"
+        },
+        "value": {
+          "default": null,
+          "title": "Value"
+        },
+        "lifecycle": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Lifecycle"
+        },
+        "memory_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Memory Id"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reason"
+        }
+      },
+      "required": [
+        "candidate_id",
+        "storage_label",
+        "gold_operation"
+      ],
+      "title": "Candidate",
+      "type": "object"
+    },
+    "CandidateTurn": {
+      "additionalProperties": false,
+      "properties": {
+        "turn_id": {
+          "pattern": "^S\\d+T\\d+(?:_BRANCH_[A-Z][A-Z_]*)?$",
+          "title": "Turn Id",
+          "type": "string"
+        },
+        "candidates": {
+          "items": {
+            "$ref": "#/$defs/Candidate"
+          },
+          "title": "Candidates",
+          "type": "array"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reason"
+        }
+      },
+      "required": [
+        "turn_id"
+      ],
+      "title": "CandidateTurn",
+      "type": "object"
+    },
+    "ClarificationCheckpoint": {
+      "additionalProperties": false,
+      "properties": {
+        "checkpoint_id": {
+          "title": "Checkpoint Id",
+          "type": "string"
+        },
+        "user_turn_id": {
+          "pattern": "^S\\d+T\\d+(?:_BRANCH_[A-Z][A-Z_]*)?$",
+          "title": "User Turn Id",
+          "type": "string"
+        },
+        "clarification_required": {
+          "title": "Clarification Required",
+          "type": "boolean"
+        },
+        "gold_dialogue_act": {
+          "title": "Gold Dialogue Act",
+          "type": "string"
+        },
+        "reason_code": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reason Code"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reason"
+        },
+        "required_slots": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Required Slots",
+          "type": "array"
+        },
+        "accepted_targets": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Accepted Targets",
+          "type": "array"
+        },
+        "branches": {
+          "additionalProperties": {
+            "$ref": "#/$defs/Branch"
+          },
+          "title": "Branches",
+          "type": "object"
+        },
+        "expected_answer_slots": {
+          "additionalProperties": true,
+          "title": "Expected Answer Slots",
+          "type": "object"
+        },
+        "invalid_values": {
+          "items": {},
+          "title": "Invalid Values",
+          "type": "array"
+        },
+        "answer_surface_forms": {
+          "additionalProperties": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "title": "Answer Surface Forms",
+          "type": "object"
+        }
+      },
+      "required": [
+        "checkpoint_id",
+        "user_turn_id",
+        "clarification_required",
+        "gold_dialogue_act"
+      ],
+      "title": "ClarificationCheckpoint",
+      "type": "object"
+    },
+    "CounterfactualFamily": {
+      "additionalProperties": false,
+      "properties": {
+        "counterfactual_variable": {
+          "title": "Counterfactual Variable",
+          "type": "string"
+        },
+        "base_variant_id": {
+          "title": "Base Variant Id",
+          "type": "string"
+        },
+        "trigger_turn_id": {
+          "pattern": "^S\\d+T\\d+(?:_BRANCH_[A-Z][A-Z_]*)?$",
+          "title": "Trigger Turn Id",
+          "type": "string"
+        },
+        "invariant_query_text": {
+          "minLength": 1,
+          "title": "Invariant Query Text",
+          "type": "string"
+        },
+        "allowed_changed_turn_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Allowed Changed Turn Ids",
+          "type": "array"
+        },
+        "variants": {
+          "items": {
+            "$ref": "#/$defs/Variant"
+          },
+          "minItems": 2,
+          "title": "Variants",
+          "type": "array"
+        }
+      },
+      "required": [
+        "counterfactual_variable",
+        "base_variant_id",
+        "trigger_turn_id",
+        "invariant_query_text",
+        "variants"
+      ],
+      "title": "CounterfactualFamily",
+      "type": "object"
+    },
+    "Delta": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "enum": [
+            "ADD",
+            "CONFIRM",
+            "SUPERSEDE",
+            "MARK_UNRESOLVED",
+            "RESOLVE",
+            "RETRACT",
+            "EXPIRE",
+            "NOOP"
+          ],
+          "title": "Op",
+          "type": "string"
+        },
+        "target": {
+          "title": "Target",
+          "type": "string"
+        },
+        "source": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Source",
+          "type": "array"
+        },
+        "old_memory_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Old Memory Id"
+        },
+        "old_memory_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Old Memory Ids",
+          "type": "array"
+        },
+        "new_memory_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "New Memory Id"
+        },
+        "new_value": {
+          "default": null,
+          "title": "New Value"
+        },
+        "invalid_values": {
+          "items": {},
+          "title": "Invalid Values",
+          "type": "array"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reason"
+        },
+        "retirement": {
+          "anyOf": [
+            {
+              "enum": [
+                "superseded",
+                "retracted"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Retirement"
+        }
+      },
+      "required": [
+        "op",
+        "target"
+      ],
+      "title": "Delta",
+      "type": "object"
+    },
+    "DeltaCheckpoint": {
+      "additionalProperties": false,
+      "properties": {
+        "checkpoint": {
+          "title": "Checkpoint",
+          "type": "string"
+        },
+        "gold_delta": {
+          "items": {
+            "$ref": "#/$defs/Delta"
+          },
+          "minItems": 1,
+          "title": "Gold Delta",
+          "type": "array"
+        }
+      },
+      "required": [
+        "checkpoint",
+        "gold_delta"
+      ],
+      "title": "DeltaCheckpoint",
+      "type": "object"
+    },
+    "GoldState": {
+      "additionalProperties": false,
+      "properties": {
+        "checkpoint": {
+          "title": "Checkpoint",
+          "type": "string"
+        },
+        "after_turn_id": {
+          "pattern": "^S\\d+T\\d+(?:_BRANCH_[A-Z][A-Z_]*)?$",
+          "title": "After Turn Id",
+          "type": "string"
+        },
+        "active": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              }
+            ]
+          },
+          "title": "Active",
+          "type": "object"
+        },
+        "tentative": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              }
+            ]
+          },
+          "title": "Tentative",
+          "type": "object"
+        },
+        "unresolved": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              }
+            ]
+          },
+          "title": "Unresolved",
+          "type": "object"
+        },
+        "superseded": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Superseded",
+          "type": "array"
+        },
+        "retracted": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Retracted",
+          "type": "array"
+        }
+      },
+      "required": [
+        "checkpoint",
+        "after_turn_id"
+      ],
+      "title": "GoldState",
+      "type": "object"
+    },
+    "MemoryUnit": {
+      "additionalProperties": false,
+      "properties": {
+        "memory_id": {
+          "title": "Memory Id",
+          "type": "string"
+        },
+        "slot": {
+          "title": "Slot",
+          "type": "string"
+        },
+        "entity": {
+          "title": "Entity",
+          "type": "string"
+        },
+        "attribute": {
+          "title": "Attribute",
+          "type": "string"
+        },
+        "value": {
+          "title": "Value"
+        },
+        "status": {
+          "title": "Status",
+          "type": "string"
+        },
+        "valid_from": {
+          "pattern": "^S\\d+T\\d+(?:_BRANCH_[A-Z][A-Z_]*)?$",
+          "title": "Valid From",
+          "type": "string"
+        },
+        "valid_until": {
+          "anyOf": [
+            {
+              "pattern": "^S\\d+T\\d+(?:_BRANCH_[A-Z][A-Z_]*)?$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Valid Until"
+        },
+        "supersedes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Supersedes",
+          "type": "array"
+        },
+        "superseded_by": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Superseded By",
+          "type": "array"
+        },
+        "confidence": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "source_turns": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Source Turns",
+          "type": "array"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "storage_priority": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Storage Priority"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reason"
+        }
+      },
+      "required": [
+        "memory_id",
+        "slot",
+        "entity",
+        "attribute",
+        "value",
+        "status",
+        "valid_from",
+        "confidence",
+        "source_turns",
+        "provenance"
+      ],
+      "title": "MemoryUnit",
+      "type": "object"
+    },
+    "Provenance": {
+      "additionalProperties": false,
+      "properties": {
+        "derivation_type": {
+          "title": "Derivation Type",
+          "type": "string"
+        },
+        "episode_evidence_turns": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Episode Evidence Turns",
+          "type": "array"
+        },
+        "episode_evidence_keywords": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Episode Evidence Keywords",
+          "type": "array"
+        },
+        "original_source_turn_refs": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Original Source Turn Refs",
+          "type": "array"
+        },
+        "inspiration_source_turn_refs": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Inspiration Source Turn Refs",
+          "type": "array"
+        },
+        "source_supported": {
+          "title": "Source Supported",
+          "type": "boolean"
+        },
+        "design_reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Design Reason"
+        }
+      },
+      "required": [
+        "derivation_type",
+        "episode_evidence_turns",
+        "source_supported"
+      ],
+      "title": "Provenance",
+      "type": "object"
+    },
+    "Variant": {
+      "additionalProperties": false,
+      "properties": {
+        "variant_id": {
+          "title": "Variant Id",
+          "type": "string"
+        },
+        "episode_id": {
+          "title": "Episode Id",
+          "type": "string"
+        },
+        "condition": {
+          "title": "Condition",
+          "type": "string"
+        },
+        "expected_act": {
+          "title": "Expected Act",
+          "type": "string"
+        },
+        "turn_replacements": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Turn Replacements",
+          "type": "object"
+        },
+        "required_slots": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Required Slots",
+          "type": "array"
+        },
+        "expected_answer_slots": {
+          "additionalProperties": true,
+          "title": "Expected Answer Slots",
+          "type": "object"
+        },
+        "invalid_values": {
+          "items": {},
+          "title": "Invalid Values",
+          "type": "array"
+        },
+        "gold_state_at_trigger": {
+          "additionalProperties": true,
+          "title": "Gold State At Trigger",
+          "type": "object"
+        },
+        "annotation_derivation": {
+          "$ref": "#/$defs/AnnotationDerivation"
+        }
+      },
+      "required": [
+        "variant_id",
+        "episode_id",
+        "condition",
+        "expected_act"
+      ],
+      "title": "Variant",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "family_id": {
+      "pattern": "^family_\\d{4}$",
+      "title": "Family Id",
+      "type": "string"
+    },
+    "candidate_memory_turns": {
+      "items": {
+        "$ref": "#/$defs/CandidateTurn"
+      },
+      "minItems": 1,
+      "title": "Candidate Memory Turns",
+      "type": "array"
+    },
+    "memory_deltas": {
+      "items": {
+        "$ref": "#/$defs/DeltaCheckpoint"
+      },
+      "title": "Memory Deltas",
+      "type": "array"
+    },
+    "gold_states": {
+      "items": {
+        "$ref": "#/$defs/GoldState"
+      },
+      "title": "Gold States",
+      "type": "array"
+    },
+    "clarification_checkpoints": {
+      "items": {
+        "$ref": "#/$defs/ClarificationCheckpoint"
+      },
+      "minItems": 2,
+      "title": "Clarification Checkpoints",
+      "type": "array"
+    },
+    "counterfactual_family": {
+      "$ref": "#/$defs/CounterfactualFamily"
+    },
+    "annotation_version": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Annotation Version"
+    },
+    "review_status": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Review Status"
+    }
+  },
+  "required": [
+    "family_id",
+    "candidate_memory_turns",
+    "clarification_checkpoints",
+    "counterfactual_family"
+  ],
+  "title": "LifecycleAnnotations",
+  "type": "object"
+}

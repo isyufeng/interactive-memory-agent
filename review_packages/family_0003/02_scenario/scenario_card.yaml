@@ -1,0 +1,118 @@
+episode_family_id: family_0003
+seed_id: seed_memgallery_dog_research_001
+review_status: pending_human_review
+persona:
+  user_id: user_0003
+  name: Evelyn
+  age_range: 20-29
+  occupation: animal-behaviour graduate researcher
+  stable_attributes:
+  - careful with research records
+  - attentive to animal welfare
+  communication_style:
+  - reflective
+  - precise
+  - warm
+  related_people:
+  - entity_id: Milo
+    relation: pet_dog
+long_term_context:
+  primary_topic: preparing a small dog-cognition pilot study
+  long_term_goal: finalize the visitor route, measurement method, and fieldwork run
+    sheet
+  expected_end_state:
+    observation_room: Room 4
+    sensor_kit: retracted
+    heart_rate_method: manual pulse count
+    analysis_tool: version-locked R notebook
+    observation_days:
+    - Wednesday
+    - Friday
+critical_memory_slots:
+- slot: study.observation_room
+  type: required_setup_slot
+  initial_state: missing
+  lifecycle:
+  - confirmed
+  - unresolved
+  - confirmed
+- slot: study.sensor_kit
+  type: temporary_resource
+  initial_state: missing
+  lifecycle:
+  - confirmed
+  - retracted
+- slot: study.analysis_tool
+  type: workflow_choice
+  initial_state: missing
+  lifecycle:
+  - confirmed
+  - confirmed
+  - confirmed
+- slot: study.observation_days
+  type: recurring_schedule
+  initial_state: missing
+  lifecycle:
+  - confirmed
+  - confirmed
+optional_information:
+- Evelyn values reproducible analysis
+- Evelyn keeps access responsibilities explicit
+transient_information:
+- turn_id: S2T7
+  description: momentary background noise
+- turn_id: S3T3
+  description: incidental delivery detail
+- turn_id: S5T7
+  description: momentary household event
+- turn_id: S6T5
+  description: incidental scene detail
+source_reuse_policy:
+  selected_sessions:
+  - D1
+  - D2
+  direct_support_required_for_adapted_facts: true
+  new_lifecycle_events_must_be_marked_newly_designed: true
+planned_sessions:
+- session_id: 1
+  purpose: establish the study foundation
+  facts_revealed:
+  - long-term research interest
+  - Room 2
+  - shared spreadsheet
+  - heart-rate window
+- session_id: 2
+  purpose: change the analysis tool and lose the room
+  facts_revealed:
+  - sample of eight on Tuesday and Thursday
+  - R notebook
+  - Room 2 cancelled without replacement
+  - transient alarm
+- session_id: 3
+  purpose: retire the sensor and test the replacement method
+  facts_revealed:
+  - temporary PulseBand
+  - transient envelope
+  - manual pulse count replaces expired kit
+  - equipment line uses current method
+- session_id: 4
+  purpose: clarify the room during a visitor-safety task
+  facts_revealed:
+  - Dr Patel
+  - room-dependent safety card
+  - Room 4
+  - separate emergency box
+- session_id: 5
+  purpose: revise analysis and observation schedule
+  facts_revealed:
+  - version-locked R notebook
+  - Wednesday and Friday
+  - one-off report title
+  - transient kettle
+- session_id: 6
+  purpose: complete logistics and request an integrated run sheet
+  facts_revealed:
+  - tablet backup
+  - Nora for access
+  - transient bicycle
+  - integrated final run sheet

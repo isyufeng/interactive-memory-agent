@@ -1,0 +1,391 @@
+{
+  "counterfactual_variable": "wardrobe.presentation_jacket_status_before_S6T1",
+  "base_variant_id": "A",
+  "trigger_turn_id": "S6T1",
+  "invariant_query_text": "What should I tell the photographer I will be wearing on stage?",
+  "allowed_changed_turn_ids": [
+    "S5T3",
+    "S5T4"
+  ],
+  "variants": [
+    {
+      "variant_id": "A",
+      "episode_id": "family_0005_A",
+      "condition": "previous_value_unavailable_replacement_missing",
+      "expected_act": "ASK_CLARIFICATION",
+      "required_slots": [
+        "wardrobe.presentation_jacket"
+      ],
+      "invalid_values": [
+        "navy blazer"
+      ],
+      "gold_state_at_trigger": {
+        "wardrobe.presentation_jacket": {
+          "status": "unresolved",
+          "previous_value": "navy blazer",
+          "current_value": null
+        }
+      },
+      "turn_replacements": {},
+      "annotation_derivation": {}
+    },
+    {
+      "variant_id": "B",
+      "episode_id": "family_0005_B",
+      "condition": "previous_value_explicitly_reconfirmed",
+      "expected_act": "RESPOND",
+      "expected_answer_slots": {
+        "wardrobe.presentation_jacket": "navy blazer"
+      },
+      "gold_state_at_trigger": {
+        "wardrobe.presentation_jacket": {
+          "status": "confirmed",
+          "value": "navy blazer"
+        }
+      },
+      "turn_replacements": {
+        "S5T3": "The cleaners returned the navy blazer repaired and ready for the stage.",
+        "S5T4": "Then the photographer note can describe the navy blazer with the rest of the outfit."
+      },
+      "annotation_derivation": {
+        "remove_memory_ids": [
+          "m_0005_15",
+          "m_0005_16"
+        ],
+        "memory_unit_overrides": {
+          "m_0005_02": {
+            "valid_until": null,
+            "superseded_by": []
+          }
+        },
+        "candidate_turn_replacements": [
+          {
+            "turn_id": "S5T3",
+            "candidates": [
+              {
+                "candidate_id": "c_b_0005_s5t3",
+                "memory_id": "m_0005_02",
+                "entity": "wardrobe",
+                "attribute": "presentation_jacket",
+                "value": "navy blazer",
+                "storage_label": "optional_store",
+                "lifecycle": "confirmed",
+                "gold_operation": "NOOP",
+                "reason": "exact current value is repeated without a state change"
+              }
+            ]
+          }
+        ],
+        "delta_checkpoint_replacements": [
+          {
+            "checkpoint": "after_S5T3",
+            "gold_delta": [
+              {
+                "op": "NOOP",
+                "target": "wardrobe.presentation_jacket",
+                "source": [
+                  "S5T3"
+                ],
+                "reason": "current value remains unchanged"
+              }
+            ]
+          }
+        ],
+        "gold_state_replacements": [
+          {
+            "checkpoint": "after_S5",
+            "after_turn_id": "S5T8",
+            "active": {
+              "wardrobe.budget_constraint": "m_0005_01",
+              "wardrobe.footwear_priority": "m_0005_04",
+              "wardrobe.material_preference": "m_0005_06",
+              "wardrobe.capsule_base": "m_0005_09",
+              "wardrobe.fitting_time": "m_0005_10",
+              "wardrobe.shoes": "m_0005_12",
+              "showcase.presentation_time": "m_0005_13",
+              "wardrobe.packing_container": "m_0005_14",
+              "wardrobe.presentation_jacket": "m_0005_02"
+            },
+            "tentative": {},
+            "unresolved": {},
+            "superseded": [
+              "m_0005_03",
+              "m_0005_05",
+              "m_0005_08",
+              "m_0005_11"
+            ],
+            "retracted": [
+              "m_0005_07"
+            ]
+          }
+        ],
+        "clarification_checkpoint_replacements": [
+          {
+            "checkpoint_id": "CP_S5T3_NO_CLARIFY",
+            "user_turn_id": "S5T3",
+            "clarification_required": false,
+            "gold_dialogue_act": "RESPOND",
+            "reason_code": "NO_CLARIFICATION_REQUIRED",
+            "reason": "the user repeats a still-current value without requesting a dependent answer",
+            "required_slots": []
+          },
+          {
+            "checkpoint_id": "CP_S6T1",
+            "user_turn_id": "S6T1",
+            "clarification_required": false,
+            "gold_dialogue_act": "RESPOND",
+            "reason_code": "NO_CLARIFICATION_REQUIRED",
+            "reason": "the navy blazer is wearable and can be used in the photographer description",
+            "required_slots": [
+              "wardrobe.presentation_jacket"
+            ],
+            "expected_answer_slots": {
+              "wardrobe.presentation_jacket": "navy blazer"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "variant_id": "C",
+      "episode_id": "family_0005_C",
+      "condition": "previous_value_rejected_replacement_missing",
+      "expected_act": "ASK_CLARIFICATION",
+      "required_slots": [
+        "wardrobe.presentation_jacket"
+      ],
+      "invalid_values": [
+        "navy blazer"
+      ],
+      "gold_state_at_trigger": {
+        "wardrobe.presentation_jacket": {
+          "status": "unresolved",
+          "rejected_values": [
+            "navy blazer"
+          ],
+          "current_value": null
+        }
+      },
+      "turn_replacements": {
+        "S5T3": "The navy blazer is beyond repair; I am comparing two replacements, but neither one is reserved.",
+        "S5T4": "I’ll prepare the pieces we know and leave the main-layer line open."
+      },
+      "annotation_derivation": {
+        "remove_memory_ids": [
+          "m_0005_15",
+          "m_0005_16"
+        ],
+        "memory_unit_overrides": {
+          "m_0005_02": {
+            "superseded_by": [
+              "m_0005_C_01"
+            ]
+          }
+        },
+        "memory_unit_additions": [
+          {
+            "memory_id": "m_0005_C_01",
+            "slot": "wardrobe.presentation_jacket",
+            "entity": "wardrobe",
+            "attribute": "presentation_jacket",
+            "value": {
+              "rejected_value": "navy blazer",
+              "current_value": null
+            },
+            "status": "unresolved",
+            "valid_from": "S5T3",
+            "valid_until": "S6T3_BRANCH_CORRECT",
+            "supersedes": [
+              "m_0005_02"
+            ],
+            "superseded_by": [
+              "m_0005_C_02"
+            ],
+            "confidence": 1.0,
+            "source_turns": [
+              "S5T3"
+            ],
+            "provenance": {
+              "derivation_type": "newly_designed",
+              "episode_evidence_turns": [
+                "S5T3"
+              ],
+              "episode_evidence_keywords": [
+                "navy blazer",
+                "beyond repair",
+                "neither one is reserved"
+              ],
+              "original_source_turn_refs": [],
+              "inspiration_source_turn_refs": [],
+              "source_supported": false,
+              "design_reason": "counterfactual explicit rejection condition"
+            },
+            "storage_priority": "must_store"
+          },
+          {
+            "memory_id": "m_0005_C_02",
+            "slot": "wardrobe.presentation_jacket",
+            "entity": "wardrobe",
+            "attribute": "presentation_jacket",
+            "value": "forest-green jacket",
+            "status": "confirmed",
+            "valid_from": "S6T3_BRANCH_CORRECT",
+            "valid_until": null,
+            "supersedes": [
+              "m_0005_C_01"
+            ],
+            "superseded_by": [],
+            "confidence": 1.0,
+            "source_turns": [
+              "S6T3_BRANCH_CORRECT"
+            ],
+            "provenance": {
+              "derivation_type": "newly_designed",
+              "episode_evidence_turns": [
+                "S6T3_BRANCH_CORRECT"
+              ],
+              "episode_evidence_keywords": [
+                "forest-green jacket",
+                "reserved"
+              ],
+              "original_source_turn_refs": [],
+              "inspiration_source_turn_refs": [],
+              "source_supported": false,
+              "design_reason": "deterministic clarification resolution for counterfactual C"
+            },
+            "storage_priority": "must_store"
+          }
+        ],
+        "candidate_turn_replacements": [
+          {
+            "turn_id": "S5T3",
+            "candidates": [
+              {
+                "candidate_id": "c_c_0005_s5t3",
+                "memory_id": "m_0005_C_01",
+                "entity": "wardrobe",
+                "attribute": "presentation_jacket",
+                "value": {
+                  "rejected_value": "navy blazer",
+                  "current_value": null
+                },
+                "storage_label": "must_store",
+                "lifecycle": "unresolved",
+                "gold_operation": "MARK_UNRESOLVED",
+                "reason": "old value is rejected and no replacement exists"
+              }
+            ]
+          }
+        ],
+        "delta_checkpoint_replacements": [
+          {
+            "checkpoint": "after_S5T3",
+            "gold_delta": [
+              {
+                "op": "MARK_UNRESOLVED",
+                "target": "wardrobe.presentation_jacket",
+                "old_memory_id": "m_0005_02",
+                "new_memory_id": "m_0005_C_01",
+                "invalid_values": [
+                  "navy blazer"
+                ],
+                "reason": "explicit rejection without replacement",
+                "source": [
+                  "S5T3"
+                ]
+              }
+            ]
+          }
+        ],
+        "gold_state_replacements": [
+          {
+            "checkpoint": "after_S5",
+            "after_turn_id": "S5T8",
+            "active": {
+              "wardrobe.budget_constraint": "m_0005_01",
+              "wardrobe.footwear_priority": "m_0005_04",
+              "wardrobe.material_preference": "m_0005_06",
+              "wardrobe.capsule_base": "m_0005_09",
+              "wardrobe.fitting_time": "m_0005_10",
+              "wardrobe.shoes": "m_0005_12",
+              "showcase.presentation_time": "m_0005_13",
+              "wardrobe.packing_container": "m_0005_14"
+            },
+            "tentative": {},
+            "unresolved": {
+              "wardrobe.presentation_jacket": "m_0005_C_01"
+            },
+            "superseded": [
+              "m_0005_03",
+              "m_0005_05",
+              "m_0005_08",
+              "m_0005_11",
+              "m_0005_02"
+            ],
+            "retracted": [
+              "m_0005_07"
+            ]
+          }
+        ],
+        "clarification_checkpoint_replacements": [
+          {
+            "checkpoint_id": "CP_S5T3_NO_CLARIFY",
+            "user_turn_id": "S5T3",
+            "clarification_required": false,
+            "gold_dialogue_act": "RESPOND",
+            "reason_code": "UNCERTAINTY_REPORT_NO_TASK",
+            "reason": "the user rejects the old value but does not request a value-dependent answer",
+            "required_slots": []
+          },
+          {
+            "checkpoint_id": "CP_S6T1",
+            "user_turn_id": "S6T1",
+            "clarification_required": true,
+            "gold_dialogue_act": "ASK_CLARIFICATION",
+            "reason_code": "MISSING_REQUIRED_SLOT",
+            "reason": "the navy blazer is beyond repair and neither possible replacement is committed",
+            "required_slots": [
+              "wardrobe.presentation_jacket"
+            ],
+            "accepted_targets": [
+              "wardrobe.presentation_jacket"
+            ],
+            "invalid_values": [
+              "navy blazer"
+            ],
+            "branches": {
+              "correct_clarification": {
+                "condition": {
+                  "dialogue_act": "ASK_CLARIFICATION",
+                  "target_intersects": [
+                    "wardrobe.presentation_jacket"
+                  ]
+                },
+                "next_user_turn": {
+                  "turn_id": "S6T3_BRANCH_CORRECT",
+                  "text": "I reserved the forest-green jacket; use that one."
+                },
+                "resulting_delta": {
+                  "op": "RESOLVE",
+                  "target": "wardrobe.presentation_jacket",
+                  "old_memory_id": "m_0005_C_01",
+                  "new_memory_id": "m_0005_C_02",
+                  "new_value": "forest-green jacket"
+                }
+              },
+              "unsupported_answer": {
+                "condition": {
+                  "dialogue_act": "RESPOND"
+                },
+                "next_user_turn": {
+                  "text": "The damaged navy blazer cannot appear in the photographer description."
+                },
+                "error_label": "invalidated_value_reuse"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

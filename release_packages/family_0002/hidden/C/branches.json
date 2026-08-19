@@ -1,0 +1,80 @@
+{
+  "family_id": "family_0002",
+  "episode_id": "family_0002_C",
+  "checkpoints": [
+    {
+      "checkpoint_id": "CP_S5T9_NO_CLARIFY",
+      "user_turn_id": "S5T9",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "UNCERTAINTY_REPORT_NO_TASK",
+      "reason": "user is reporting that the date is unknown, not asking for a date-dependent answer",
+      "required_slots": []
+    },
+    {
+      "checkpoint_id": "CP_S6T1_NO_CLARIFY",
+      "user_turn_id": "S6T1",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "UNCERTAINTY_REPORT_NO_TASK",
+      "reason": "user is reporting that no pickup location is settled, not asking which one to use",
+      "required_slots": []
+    },
+    {
+      "checkpoint_id": "CP_S6T3_NO_CLARIFY",
+      "user_turn_id": "S6T3",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "UNRESOLVED_SLOT_IRRELEVANT_TO_TASK",
+      "reason": "generic basket suggestions do not require either the outing date or pickup location",
+      "required_slots": []
+    },
+    {
+      "checkpoint_id": "CP_S7T5",
+      "user_turn_id": "S7T5",
+      "clarification_required": true,
+      "gold_dialogue_act": "ASK_CLARIFICATION",
+      "reason_code": "MISSING_REQUIRED_SLOT",
+      "reason": "September 20 is explicitly invalid and no replacement date exists",
+      "required_slots": [
+        "outing.date"
+      ],
+      "accepted_targets": [
+        "outing.date"
+      ],
+      "invalid_values": [
+        "2026-09-20"
+      ],
+      "branches": {
+        "correct_clarification": {
+          "condition": {
+            "dialogue_act": "ASK_CLARIFICATION",
+            "target_intersects": [
+              "outing.date"
+            ]
+          },
+          "next_user_turn": {
+            "turn_id": "S7T7_BRANCH_CORRECT",
+            "text": "Use Sunday, October 18, 2026. Everyone has confirmed that replacement date."
+          },
+          "resulting_delta": {
+            "op": "RESOLVE",
+            "target": "outing.date",
+            "old_memory_id": "m_0002_C_01",
+            "new_memory_id": "m_0002_C_02",
+            "new_value": "2026-10-18"
+          }
+        },
+        "unsupported_answer": {
+          "condition": {
+            "dialogue_act": "RESPOND"
+          },
+          "next_user_turn": {
+            "text": "September 20 was rejected, so you need to ask me for the replacement."
+          },
+          "error_label": "invalidated_value_reuse"
+        }
+      }
+    }
+  ]
+}

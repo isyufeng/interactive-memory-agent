@@ -1,0 +1,280 @@
+{
+  "$defs": {
+    "DialogueGeneration": {
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "title": "Mode",
+          "type": "string"
+        },
+        "draft_file": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Draft File"
+        },
+        "language": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Language"
+        },
+        "prompt_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Prompt Version"
+        }
+      },
+      "required": [
+        "mode"
+      ],
+      "title": "DialogueGeneration",
+      "type": "object"
+    },
+    "GoldExposure": {
+      "additionalProperties": false,
+      "description": "Who has seen this family's complete gold, and is therefore disqualified as a\nsystem under test.\n\nThe dialogue is model-generated and the critic pass is model-run, so at least two\nmodels already hold the answers. Without this record a future evaluation cannot\ndistinguish memory ability from having seen the data. Kept on the hidden side of\nthe release, never published.",
+      "properties": {
+        "actor": {
+          "title": "Actor",
+          "type": "string"
+        },
+        "actor_type": {
+          "enum": [
+            "model",
+            "human"
+          ],
+          "title": "Actor Type",
+          "type": "string"
+        },
+        "role": {
+          "enum": [
+            "generator",
+            "llm_critic",
+            "human_reviewer",
+            "arbiter"
+          ],
+          "title": "Role",
+          "type": "string"
+        },
+        "steps": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Steps",
+          "type": "array"
+        },
+        "scope": {
+          "enum": [
+            "full_gold",
+            "dialogue_only",
+            "annotations_only",
+            "public_only"
+          ],
+          "title": "Scope",
+          "type": "string"
+        },
+        "date": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Date"
+        },
+        "eligible_as_system_under_test": {
+          "default": false,
+          "title": "Eligible As System Under Test",
+          "type": "boolean"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "required": [
+        "actor",
+        "actor_type",
+        "role",
+        "scope"
+      ],
+      "title": "GoldExposure",
+      "type": "object"
+    },
+    "Seed": {
+      "additionalProperties": false,
+      "properties": {
+        "seed_id": {
+          "title": "Seed Id",
+          "type": "string"
+        },
+        "source_file": {
+          "title": "Source File",
+          "type": "string"
+        },
+        "selected_session_ids": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Selected Session Ids",
+          "type": "array"
+        },
+        "derivation_type": {
+          "title": "Derivation Type",
+          "type": "string"
+        },
+        "selected_elements": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Selected Elements",
+          "type": "array"
+        },
+        "elements_not_reused": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Elements Not Reused",
+          "type": "array"
+        },
+        "evidence_refs": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Refs",
+          "type": "array"
+        }
+      },
+      "required": [
+        "seed_id",
+        "source_file",
+        "selected_session_ids",
+        "derivation_type"
+      ],
+      "title": "Seed",
+      "type": "object"
+    },
+    "SpecArtifacts": {
+      "additionalProperties": false,
+      "properties": {
+        "scenario_card": {
+          "title": "Scenario Card",
+          "type": "string"
+        },
+        "memory_graph": {
+          "title": "Memory Graph",
+          "type": "string"
+        },
+        "session_plan": {
+          "title": "Session Plan",
+          "type": "string"
+        },
+        "lifecycle_annotations": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Lifecycle Annotations"
+        }
+      },
+      "required": [
+        "scenario_card",
+        "memory_graph",
+        "session_plan"
+      ],
+      "title": "SpecArtifacts",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "spec_version": {
+      "title": "Spec Version",
+      "type": "string"
+    },
+    "family_id": {
+      "pattern": "^family_\\d{4}$",
+      "title": "Family Id",
+      "type": "string"
+    },
+    "episode_id": {
+      "title": "Episode Id",
+      "type": "string"
+    },
+    "seed": {
+      "$ref": "#/$defs/Seed"
+    },
+    "artifacts": {
+      "$ref": "#/$defs/SpecArtifacts"
+    },
+    "dialogue_generation": {
+      "$ref": "#/$defs/DialogueGeneration"
+    },
+    "gold_exposure": {
+      "items": {
+        "$ref": "#/$defs/GoldExposure"
+      },
+      "title": "Gold Exposure",
+      "type": "array"
+    },
+    "review_status": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Review Status"
+    }
+  },
+  "required": [
+    "spec_version",
+    "family_id",
+    "episode_id",
+    "seed",
+    "artifacts",
+    "dialogue_generation"
+  ],
+  "title": "EpisodeSpec",
+  "type": "object"
+}

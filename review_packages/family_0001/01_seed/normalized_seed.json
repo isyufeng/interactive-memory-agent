@@ -1,0 +1,767 @@
+{
+  "seed_id": "seed_memgallery_education_001",
+  "persona": {
+    "name": "Lin",
+    "persona_summary": "Lin is an ambitious undergraduate student in China, preparing for a master's degree in Human-Computer Interaction in the US. She is deeply focused on skill development, from programming and research methods to learning ASL for accessibility design.",
+    "traits": [
+      "ambitious",
+      "methodical",
+      "curious",
+      "empathetic"
+    ],
+    "conversation_style": "Inquisitive and goal-oriented, often provides specific context about her learning projects and career goals to seek structured, actionable advice."
+  },
+  "sessions": [
+    {
+      "session_id": 1,
+      "date": "2024-07-21",
+      "source_session_ref": "D1",
+      "turns": [
+        {
+          "turn_id": "S1T1",
+          "speaker": "user",
+          "text": "I’ve been feeling really uninterested in my current major lately. I’m considering switching to something else.",
+          "image_ids": [
+            "D1:IMG_001"
+          ],
+          "source_turn_ref": "D1:1"
+        },
+        {
+          "turn_id": "S1T2",
+          "speaker": "assistant",
+          "text": "It’s important to study something you’re passionate about. Have you thought about which major you’d prefer?",
+          "image_ids": [],
+          "source_turn_ref": "D1:1"
+        },
+        {
+          "turn_id": "S1T3",
+          "speaker": "user",
+          "text": "Yes, I’m interested in psychology, but I’m worried about delaying my graduation if I switch now.",
+          "image_ids": [],
+          "source_turn_ref": "D1:2"
+        },
+        {
+          "turn_id": "S1T4",
+          "speaker": "assistant",
+          "text": "That’s a valid concern. Have you discussed this with your academic advisor to understand the implications?",
+          "image_ids": [],
+          "source_turn_ref": "D1:2"
+        },
+        {
+          "turn_id": "S1T5",
+          "speaker": "user",
+          "text": "Not yet. My family thinks I should stick with my current major for stability.",
+          "image_ids": [],
+          "source_turn_ref": "D1:3"
+        },
+        {
+          "turn_id": "S1T6",
+          "speaker": "assistant",
+          "text": "Family advice is valuable, but it’s also crucial to pursue what aligns with your interests and career goals.",
+          "image_ids": [],
+          "source_turn_ref": "D1:3"
+        },
+        {
+          "turn_id": "S1T7",
+          "speaker": "user",
+          "text": "I guess I’m afraid of making the wrong choice and regretting it later.",
+          "image_ids": [],
+          "source_turn_ref": "D1:4"
+        },
+        {
+          "turn_id": "S1T8",
+          "speaker": "assistant",
+          "text": "It’s natural to feel apprehensive. Perhaps you could explore introductory courses in psychology before making a decision.",
+          "image_ids": [],
+          "source_turn_ref": "D1:4"
+        },
+        {
+          "turn_id": "S1T9",
+          "speaker": "user",
+          "text": "That’s a good idea. I could take a psychology class next semester to see if I like it.",
+          "image_ids": [],
+          "source_turn_ref": "D1:5"
+        },
+        {
+          "turn_id": "S1T10",
+          "speaker": "assistant",
+          "text": "That sounds like a prudent approach. It allows you to gauge your interest without fully committing to a major change.",
+          "image_ids": [],
+          "source_turn_ref": "D1:5"
+        },
+        {
+          "turn_id": "S1T11",
+          "speaker": "user",
+          "text": "I’ll also set up a meeting with my academic advisor to discuss my options.",
+          "image_ids": [
+            "D1:IMG_002"
+          ],
+          "source_turn_ref": "D1:6"
+        },
+        {
+          "turn_id": "S1T12",
+          "speaker": "assistant",
+          "text": "Excellent plan. They can provide insights into how a major change might affect your academic trajectory.",
+          "image_ids": [],
+          "source_turn_ref": "D1:6"
+        },
+        {
+          "turn_id": "S1T13",
+          "speaker": "user",
+          "text": "I spent some time reflecting after the meeting. Part of me still wonders if I’d be missing out by not fully switching majors.",
+          "image_ids": [],
+          "source_turn_ref": "D1:7"
+        },
+        {
+          "turn_id": "S1T14",
+          "speaker": "assistant",
+          "text": "That’s a fair thought. Sometimes keeping your main track while adding a minor lets you explore deeply without giving up the stability you’ve built.",
+          "image_ids": [],
+          "source_turn_ref": "D1:7"
+        },
+        {
+          "turn_id": "S1T15",
+          "speaker": "user",
+          "text": "I spoke with my advisor, and they mentioned the possibility of minoring in psychology instead of switching majors.",
+          "image_ids": [],
+          "source_turn_ref": "D1:8"
+        },
+        {
+          "turn_id": "S1T16",
+          "speaker": "assistant",
+          "text": "Minoring could be a great way to pursue your interest without the potential drawbacks of changing majors.",
+          "image_ids": [],
+          "source_turn_ref": "D1:8"
+        },
+        {
+          "turn_id": "S1T17",
+          "speaker": "user",
+          "text": "That sounds appealing. I can keep my current major and still study psychology.",
+          "image_ids": [],
+          "source_turn_ref": "D1:9"
+        },
+        {
+          "turn_id": "S1T18",
+          "speaker": "assistant",
+          "text": "Indeed, it offers a balanced approach, combining stability with your newfound interest.",
+          "image_ids": [],
+          "source_turn_ref": "D1:9"
+        },
+        {
+          "turn_id": "S1T19",
+          "speaker": "user",
+          "text": "My family was relieved to hear this option. They were worried about the uncertainties of a major change.",
+          "image_ids": [],
+          "source_turn_ref": "D1:10"
+        },
+        {
+          "turn_id": "S1T20",
+          "speaker": "assistant",
+          "text": "It’s understandable. This compromise addresses their concerns while allowing you to explore your passion.",
+          "image_ids": [],
+          "source_turn_ref": "D1:10"
+        },
+        {
+          "turn_id": "S1T21",
+          "speaker": "user",
+          "text": "I’m planning to enroll in a psychology course next semester as part of the minor program.",
+          "image_ids": [],
+          "source_turn_ref": "D1:11"
+        },
+        {
+          "turn_id": "S1T22",
+          "speaker": "assistant",
+          "text": "That’s a positive step forward. Immersing yourself in the subject will help you determine if it’s the right fit.",
+          "image_ids": [],
+          "source_turn_ref": "D1:11"
+        },
+        {
+          "turn_id": "S1T23",
+          "speaker": "user",
+          "text": "I started searching for materials related to psychology in the library to prepare.",
+          "image_ids": [
+            "D1:IMG_003"
+          ],
+          "source_turn_ref": "D1:12"
+        },
+        {
+          "turn_id": "S1T24",
+          "speaker": "assistant",
+          "text": "Proactive learning is commendable. It will give you a head start and deepen your understanding.",
+          "image_ids": [],
+          "source_turn_ref": "D1:12"
+        },
+        {
+          "turn_id": "S1T25",
+          "speaker": "user",
+          "text": "After much consideration, I’ve decided to declare a minor in psychology while keeping my current major.",
+          "image_ids": [],
+          "source_turn_ref": "D1:13"
+        },
+        {
+          "turn_id": "S1T26",
+          "speaker": "assistant",
+          "text": "That sounds like a well-thought-out decision, combining both your interests and practical considerations.",
+          "image_ids": [],
+          "source_turn_ref": "D1:13"
+        },
+        {
+          "turn_id": "S1T27",
+          "speaker": "user",
+          "text": "I feel more confident about my academic path now. This decision feels right.",
+          "image_ids": [],
+          "source_turn_ref": "D1:14"
+        },
+        {
+          "turn_id": "S1T28",
+          "speaker": "assistant",
+          "text": "Confidence in your choices is key to academic success. Wishing you the best in both fields of study.",
+          "image_ids": [],
+          "source_turn_ref": "D1:14"
+        },
+        {
+          "turn_id": "S1T29",
+          "speaker": "user",
+          "text": "My first psychology class was fascinating. I’m glad I chose to pursue this.",
+          "image_ids": [],
+          "source_turn_ref": "D1:15"
+        },
+        {
+          "turn_id": "S1T30",
+          "speaker": "assistant",
+          "text": "It’s wonderful to hear that the class resonated with you. Enjoy the journey of learning.",
+          "image_ids": [],
+          "source_turn_ref": "D1:15"
+        },
+        {
+          "turn_id": "S1T31",
+          "speaker": "user",
+          "text": "We recently covered cognitive psychology — learning about how memory and attention work was fascinating.",
+          "image_ids": [],
+          "source_turn_ref": "D1:16"
+        },
+        {
+          "turn_id": "S1T32",
+          "speaker": "assistant",
+          "text": "That’s one of the core areas of psychology. It also connects nicely with fields like computer science and AI if you ever explore interdisciplinary paths.",
+          "image_ids": [],
+          "source_turn_ref": "D1:16"
+        },
+        {
+          "turn_id": "S1T33",
+          "speaker": "user",
+          "text": "Balancing both my major and minor is challenging but rewarding.",
+          "image_ids": [],
+          "source_turn_ref": "D1:17"
+        },
+        {
+          "turn_id": "S1T34",
+          "speaker": "assistant",
+          "text": "Juggling multiple disciplines can be demanding, but it often leads to a more enriching educational experience.",
+          "image_ids": [],
+          "source_turn_ref": "D1:17"
+        },
+        {
+          "turn_id": "S1T35",
+          "speaker": "user",
+          "text": "I’m considering how to integrate psychology into my future career plans.",
+          "image_ids": [],
+          "source_turn_ref": "D1:18"
+        },
+        {
+          "turn_id": "S1T36",
+          "speaker": "assistant",
+          "text": "Combining insights from both fields could open unique and fulfilling career opportunities.",
+          "image_ids": [],
+          "source_turn_ref": "D1:18"
+        },
+        {
+          "turn_id": "S1T37",
+          "speaker": "user",
+          "text": "My professors have been supportive, offering guidance on managing both areas of study.",
+          "image_ids": [],
+          "source_turn_ref": "D1:19"
+        },
+        {
+          "turn_id": "S1T38",
+          "speaker": "assistant",
+          "text": "Supportive faculty can make a significant difference. Don’t hesitate to seek their advice when needed.",
+          "image_ids": [],
+          "source_turn_ref": "D1:19"
+        },
+        {
+          "turn_id": "S1T39",
+          "speaker": "user",
+          "text": "Overall, I’m satisfied with my decision to minor in psychology. It complements my major well.",
+          "image_ids": [
+            "D1:IMG_004"
+          ],
+          "source_turn_ref": "D1:20"
+        },
+        {
+          "turn_id": "S1T40",
+          "speaker": "assistant",
+          "text": "It’s great to hear that your choice is proving beneficial. Best of luck as you continue your studies.",
+          "image_ids": [],
+          "source_turn_ref": "D1:20"
+        }
+      ]
+    },
+    {
+      "session_id": 2,
+      "date": "2024-07-30",
+      "source_session_ref": "D2",
+      "turns": [
+        {
+          "turn_id": "S2T1",
+          "speaker": "user",
+          "text": "Thanks for the support! Finalizing the psychology minor feels like I've just locked in a key component of my plan. Now I'm shifting my focus to the next big project: the actual application process for a Master's in Human-Computer Interaction in the US. I want to be as organized as possible. Could you help me outline the major steps involved from start to finish?",
+          "image_ids": [],
+          "source_turn_ref": "D2:1"
+        },
+        {
+          "turn_id": "S2T2",
+          "speaker": "assistant",
+          "text": "Of course, Lin. It's wise to map it all out ahead of time. Thinking of it as a project with clear milestones will definitely help manage the complexity. Broadly speaking, the journey involves preparing your academic credentials, researching and selecting programs, compiling your application materials, and finally, handling the visa and pre-departure arrangements. Where would you like to start?",
+          "image_ids": [],
+          "source_turn_ref": "D2:1"
+        },
+        {
+          "turn_id": "S2T3",
+          "speaker": "user",
+          "text": "I'm thinking of studying abroad in the US. What's the general process?",
+          "image_ids": [],
+          "source_turn_ref": "D2:2"
+        },
+        {
+          "turn_id": "S2T4",
+          "speaker": "assistant",
+          "text": "Studying abroad involves choosing a program, preparing application materials, taking standardized tests, applying to universities, getting a student visa, and preparing for departure. It is important to plan ahead.",
+          "image_ids": [],
+          "source_turn_ref": "D2:2"
+        },
+        {
+          "turn_id": "S2T5",
+          "speaker": "user",
+          "text": "I'm aiming for a Master’s in Human-Computer Interaction. Do I need both the GRE and TOEFL?",
+          "image_ids": [],
+          "source_turn_ref": "D2:3"
+        },
+        {
+          "turn_id": "S2T6",
+          "speaker": "assistant",
+          "text": "Most likely, yes. Most US universities require both the GRE and TOEFL for international applicants to Computer Science Master's programs. There may be waivers based on certain conditions.",
+          "image_ids": [],
+          "source_turn_ref": "D2:3"
+        },
+        {
+          "turn_id": "S2T7",
+          "speaker": "user",
+          "text": "Here's a practice TOEFL question. How would you answer it? This question type seems very different.",
+          "image_ids": [
+            "D2:IMG_001"
+          ],
+          "source_turn_ref": "D2:4"
+        },
+        {
+          "turn_id": "S2T8",
+          "speaker": "assistant",
+          "text": "The image shows a sample TOEFL speaking question. It requires you to express an opinion and provide reasons within a limited time. To answer it well, you should speak clearly, organize your thoughts, and provide supporting examples.",
+          "image_ids": [],
+          "source_turn_ref": "D2:4"
+        },
+        {
+          "turn_id": "S2T9",
+          "speaker": "user",
+          "text": "Thanks, that's a helpful framework. It’s a lot to juggle, preparing for all these different application tests. While the TOEFL is about expressing my own ideas, the GRE verbal section feels like a completely different challenge with its vocabulary demands.",
+          "image_ids": [],
+          "source_turn_ref": "D2:5"
+        },
+        {
+          "turn_id": "S2T10",
+          "speaker": "assistant",
+          "text": "That's a very common feeling. They test distinct language skills—one is about communication, the other about comprehension and precision. Mastering the GRE's vocabulary is a unique part of the grad school application journey.",
+          "image_ids": [],
+          "source_turn_ref": "D2:5"
+        },
+        {
+          "turn_id": "S2T11",
+          "speaker": "user",
+          "text": "What are some good resources for improving my GRE vocabulary? It's so hard to memorize all these words.",
+          "image_ids": [],
+          "source_turn_ref": "D2:6"
+        },
+        {
+          "turn_id": "S2T12",
+          "speaker": "assistant",
+          "text": "There are many GRE prep books, apps, and online resources that focus on vocabulary. Popular options include flashcards, vocabulary lists, and practice quizzes.",
+          "image_ids": [],
+          "source_turn_ref": "D2:6"
+        },
+        {
+          "turn_id": "S2T13",
+          "speaker": "user",
+          "text": "Thanks, I'll look into those apps. It helps to have a study plan, but I also need a target. I was looking at sample reports to understand what kind of score range I should be aiming for with my target HCI programs.",
+          "image_ids": [],
+          "source_turn_ref": "D2:7"
+        },
+        {
+          "turn_id": "S2T14",
+          "speaker": "assistant",
+          "text": "That's a very strategic way to approach it. Understanding the end goal is just as important as the daily prep. Did you find an example that you'd like to break down?",
+          "image_ids": [],
+          "source_turn_ref": "D2:7"
+        },
+        {
+          "turn_id": "S2T15",
+          "speaker": "user",
+          "text": "I found this score report online. What does it mean? Is this considered a good score?",
+          "image_ids": [
+            "D2:IMG_002"
+          ],
+          "source_turn_ref": "D2:8"
+        },
+        {
+          "turn_id": "S2T16",
+          "speaker": "assistant",
+          "text": "The image shows a test score report. It likely includes scores for different sections. Whether it's a \"good\" score depends on the specific test and the target universities' requirements. This report reflects a good score, indicating the test taker's ability to take the test.",
+          "image_ids": [],
+          "source_turn_ref": "D2:8"
+        },
+        {
+          "turn_id": "S2T17",
+          "speaker": "user",
+          "text": "How important is the undergraduate GPA when applying to US graduate programs? This is so confusing.",
+          "image_ids": [],
+          "source_turn_ref": "D2:9"
+        },
+        {
+          "turn_id": "S2T18",
+          "speaker": "assistant",
+          "text": "Your undergraduate GPA is a significant factor. It reflects your academic performance. US universities generally consider a GPA of 3.0 or higher to be competitive.",
+          "image_ids": [],
+          "source_turn_ref": "D2:9"
+        },
+        {
+          "turn_id": "S2T19",
+          "speaker": "user",
+          "text": "What if my GPA is not that high? Do I still have a chance? I have done a lot of projects though.",
+          "image_ids": [],
+          "source_turn_ref": "D2:10"
+        },
+        {
+          "turn_id": "S2T20",
+          "speaker": "assistant",
+          "text": "While GPA is important, it's not the only factor. Strong letters of recommendation, a compelling personal statement, and relevant research or work experience can compensate for a lower GPA.",
+          "image_ids": [],
+          "source_turn_ref": "D2:10"
+        },
+        {
+          "turn_id": "S2T21",
+          "speaker": "user",
+          "text": "This is my CV, what do you think? Any suggestions for improvement?",
+          "image_ids": [
+            "D2:IMG_003"
+          ],
+          "source_turn_ref": "D2:11"
+        },
+        {
+          "turn_id": "S2T22",
+          "speaker": "assistant",
+          "text": "The image shows a CV. It should highlight your academic background, research experience, skills, and relevant projects. Ensure it's well-formatted, concise, and tailored to your target programs.",
+          "image_ids": [],
+          "source_turn_ref": "D2:11"
+        },
+        {
+          "turn_id": "S2T23",
+          "speaker": "user",
+          "text": "How long should a personal statement be, typically? I want it to be concise and clear.",
+          "image_ids": [],
+          "source_turn_ref": "D2:12"
+        },
+        {
+          "turn_id": "S2T24",
+          "speaker": "assistant",
+          "text": "A typical personal statement for graduate school is around 500-1000 words. It should clearly articulate your goals, experiences, and reasons for applying to the program.",
+          "image_ids": [],
+          "source_turn_ref": "D2:12"
+        },
+        {
+          "turn_id": "S2T25",
+          "speaker": "user",
+          "text": "I'm also applying to some universities in Canada. Do I need different materials?",
+          "image_ids": [],
+          "source_turn_ref": "D2:13"
+        },
+        {
+          "turn_id": "S2T26",
+          "speaker": "assistant",
+          "text": "While application requirements for Canadian universities are similar to those in the US, there might be slight differences. Check each university's website for specific requirements. Some may have specific requirements, such as scores.",
+          "image_ids": [],
+          "source_turn_ref": "D2:13"
+        },
+        {
+          "turn_id": "S2T27",
+          "speaker": "user",
+          "text": "Here's a picture of a Canadian university I'm considering. What do you think of the campus environment?",
+          "image_ids": [
+            "D2:IMG_004"
+          ],
+          "source_turn_ref": "D2:14"
+        },
+        {
+          "turn_id": "S2T28",
+          "speaker": "assistant",
+          "text": "The image shows a university campus. It appears modern and well-maintained, suggesting a positive learning environment. This campus looks pretty large and seems well-equipped.",
+          "image_ids": [],
+          "source_turn_ref": "D2:14"
+        },
+        {
+          "turn_id": "S2T29",
+          "speaker": "user",
+          "text": "What's the cost of living like in major US or Canadian cities? I need to start planning a budget.",
+          "image_ids": [],
+          "source_turn_ref": "D2:15"
+        },
+        {
+          "turn_id": "S2T30",
+          "speaker": "assistant",
+          "text": "The cost of living varies greatly depending on the city. Major cities like New York, San Francisco, Toronto, and Vancouver are generally more expensive than smaller cities or towns. Budget carefully.",
+          "image_ids": [],
+          "source_turn_ref": "D2:15"
+        },
+        {
+          "turn_id": "S2T31",
+          "speaker": "user",
+          "text": "Thanks, that's helpful for the financial side of things. It seems the cities with the best HCI programs are also the most expensive, which means making my application as strong as possible is even more critical. I'm trying to be strategic about every part of it.",
+          "image_ids": [],
+          "source_turn_ref": "D2:16"
+        },
+        {
+          "turn_id": "S2T32",
+          "speaker": "assistant",
+          "text": "That's a very proactive approach. A strong application can certainly open doors to better funding opportunities, which helps with those costs. What aspect of your application strategy is on your mind?",
+          "image_ids": [],
+          "source_turn_ref": "D2:16"
+        },
+        {
+          "turn_id": "S2T33",
+          "speaker": "user",
+          "text": "Should I contact professors beforehand? I want to show my interest, but afraid of bothering them.",
+          "image_ids": [],
+          "source_turn_ref": "D2:17"
+        },
+        {
+          "turn_id": "S2T34",
+          "speaker": "assistant",
+          "text": "Contacting professors can be beneficial, especially for PhD programs. Express your interest in their research and inquire about potential openings in their lab. This can reflect your passion for this major and your willingness to contribute.",
+          "image_ids": [],
+          "source_turn_ref": "D2:17"
+        },
+        {
+          "turn_id": "S2T35",
+          "speaker": "user",
+          "text": "Okay, that's great advice. I'll start drafting some emails for the professors whose work in accessibility really interests me. Thinking about the whole application timeline, there's another major logistical hurdle I need to plan for as an international student.",
+          "image_ids": [],
+          "source_turn_ref": "D2:18"
+        },
+        {
+          "turn_id": "S2T36",
+          "speaker": "assistant",
+          "text": "That's a very proactive way to approach it. Tackling the process step-by-step is key. What's the next big item on your planning list?",
+          "image_ids": [],
+          "source_turn_ref": "D2:18"
+        },
+        {
+          "turn_id": "S2T37",
+          "speaker": "user",
+          "text": "What's the visa process like for international students? It seems so complicated. Here's some information I found on getting a student visa in Canada, what do you think?",
+          "image_ids": [
+            "D2:IMG_005"
+          ],
+          "source_turn_ref": "D2:19"
+        },
+        {
+          "turn_id": "S2T38",
+          "speaker": "assistant",
+          "text": "The student visa process involves applying to the relevant government agency (e.g., US Citizenship and Immigration Services for the US, IRCC for Canada), providing required documents, paying fees, and attending an interview if necessary. This application in the image includes various essential requirements for applying for a study visa. If you want to study abroad, prepare early, as the process can take time.",
+          "image_ids": [],
+          "source_turn_ref": "D2:19"
+        },
+        {
+          "turn_id": "S2T39",
+          "speaker": "user",
+          "text": "Wow, that's a lot to handle! It is necessary to do some research on my own too. I am feeling a bit overwhelmed, how to handle all these at the same time?",
+          "image_ids": [],
+          "source_turn_ref": "D2:20"
+        },
+        {
+          "turn_id": "S2T40",
+          "speaker": "assistant",
+          "text": "Don't worry, it's normal to feel overwhelmed. Break down the process into smaller, manageable steps and create a timeline. Many online resources and forums can help guide you. This ensures that nothing is left out.",
+          "image_ids": [],
+          "source_turn_ref": "D2:20"
+        },
+        {
+          "turn_id": "S2T41",
+          "speaker": "user",
+          "text": "I saw this online, what is it? It looks so official.",
+          "image_ids": [
+            "D2:IMG_006"
+          ],
+          "source_turn_ref": "D2:21"
+        },
+        {
+          "turn_id": "S2T42",
+          "speaker": "assistant",
+          "text": "This image appears to show a university acceptance letter. It's an official document from a university offering admission to a student. It signifies they have passed the first round of testing.",
+          "image_ids": [],
+          "source_turn_ref": "D2:21"
+        },
+        {
+          "turn_id": "S2T43",
+          "speaker": "user",
+          "text": "This whole process is making me anxious. Any tips for managing application anxiety? There is just too much.",
+          "image_ids": [],
+          "source_turn_ref": "D2:22"
+        },
+        {
+          "turn_id": "S2T44",
+          "speaker": "assistant",
+          "text": "It's normal to feel anxious. Practice relaxation techniques, talk to friends or family, and focus on aspects you can control. Remember that this feeling is normal. Seek help if needed. Stay organized and don't give up.",
+          "image_ids": [],
+          "source_turn_ref": "D2:22"
+        }
+      ]
+    }
+  ],
+  "source_qa": [
+    {
+      "point": "VS",
+      "question": "Which image shown represents Lin's efforts to explore psychology before making the decision?",
+      "answer": "D1:IMG_003",
+      "session_id": [
+        "D1"
+      ],
+      "clue": [
+        "D1:12"
+      ]
+    },
+    {
+      "point": "KR",
+      "question": "Did Lin ultimately switch majors or stay in their current one?",
+      "answer": "Lin stayed in their current major but declared a minor in psychology.",
+      "session_id": [
+        "D1"
+      ],
+      "clue": [
+        "D1:8",
+        "D1:13"
+      ]
+    },
+    {
+      "point": "CD",
+      "question": "Does the statement that Lin’s family encouraged her to switch majors early conflict with the dialogue?",
+      "answer": "Yes.",
+      "session_id": [
+        "D1"
+      ],
+      "clue": [
+        "D1:3"
+      ]
+    },
+    {
+      "point": "TR",
+      "question": "Did Lin explore psychology through a class before officially deciding to declare a psychology minor?",
+      "answer": "Yes.",
+      "session_id": [
+        "D1"
+      ],
+      "clue": [
+        "D1:5",
+        "D1:13"
+      ]
+    },
+    {
+      "point": "FR",
+      "question": "Which countries were discussed for studying abroad?",
+      "answer": "The United States and Canada.",
+      "session_id": [
+        "D2"
+      ],
+      "clue": [
+        "D2:1",
+        "D2:2",
+        "D2:13",
+        "D2:14",
+        "D2:19"
+      ]
+    },
+    {
+      "point": "MR",
+      "question": "What are the common standardized tests for US graduate programs?",
+      "answer": "TOEFL or IELTS for English proficiency, and GRE or GMAT.",
+      "session_id": [
+        "D2"
+      ],
+      "clue": [
+        "D2:3",
+        "D2:4"
+      ]
+    },
+    {
+      "point": "TR",
+      "question": "Did Lin ask about standardized test requirements before asking about the importance of GPA?",
+      "answer": "Yes.",
+      "session_id": [
+        "D2"
+      ],
+      "clue": [
+        "D2:3",
+        "D2:9"
+      ]
+    },
+    {
+      "point": "VS",
+      "question": "Among the images we've looked in late-July, which ones are related to documents required for studying abroad?",
+      "answer": "D2:IMG_002, D2:IMG_003, D2:IMG_005",
+      "session_id": [
+        "D2"
+      ],
+      "clue": [
+        "D2:8",
+        "D2:11",
+        "D2:19"
+      ]
+    }
+  ],
+  "source_evidence": [
+    "D1:12",
+    "D1:13",
+    "D1:3",
+    "D1:5",
+    "D1:8",
+    "D2:1",
+    "D2:11",
+    "D2:13",
+    "D2:14",
+    "D2:19",
+    "D2:2",
+    "D2:3",
+    "D2:4",
+    "D2:8",
+    "D2:9"
+  ],
+  "source_images": [
+    "D1:IMG_001",
+    "D1:IMG_002",
+    "D1:IMG_003",
+    "D1:IMG_004",
+    "D2:IMG_001",
+    "D2:IMG_002",
+    "D2:IMG_003",
+    "D2:IMG_004",
+    "D2:IMG_005",
+    "D2:IMG_006"
+  ]
+}

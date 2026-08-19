@@ -1,0 +1,36 @@
+{
+  "family_id": "family_0005",
+  "release_format_version": "0.1.0",
+  "review_status": "pending_human_review",
+  "whitelist_spec": "specs/benchmark_protocol.md#21",
+  "full_episode": {
+    "item_id": "fb2547019893",
+    "public_file": "episode.json",
+    "hidden_bundle": "base"
+  },
+  "trigger_turn_id": "S6T1",
+  "gold_exposure": "hidden/base/gold_exposure.json",
+  "items": [
+    {
+      "item_id": "47caf70cb7bc",
+      "public_file": "A.json",
+      "variant_id": "A",
+      "expected_act": "ASK_CLARIFICATION",
+      "condition": "previous_value_unavailable_replacement_missing"
+    },
+    {
+      "item_id": "38cd155b0f15",
+      "public_file": "B.json",
+      "variant_id": "B",
+      "expected_act": "RESPOND",
+      "condition": "previous_value_explicitly_reconfirmed"
+    },
+    {
+      "item_id": "270dbb4452d1",
+      "public_file": "C.json",
+      "variant_id": "C",
+      "expected_act": "ASK_CLARIFICATION",
+      "condition": "previous_value_rejected_replacement_missing"
+    }
+  ]
+}

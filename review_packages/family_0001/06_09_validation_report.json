@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "statistics": {
+    "annotated_user_turns": 28,
+    "candidate_memories": 28,
+    "memory_delta_checkpoints": 13,
+    "gold_state_checkpoints": 6,
+    "clarification_required_checkpoints": 1,
+    "no_clarification_checkpoints": 3,
+    "counterfactual_variants": 3
+  }
+}

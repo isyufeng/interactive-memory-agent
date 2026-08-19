@@ -1,0 +1,60 @@
+{
+  "family_id": "family_0005",
+  "episode_id": "family_0005_B",
+  "checkpoints": [
+    {
+      "checkpoint_id": "CP_S5T3_NO_CLARIFY",
+      "user_turn_id": "S5T3",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "NO_CLARIFICATION_REQUIRED",
+      "reason": "the user repeats a still-current value without requesting a dependent answer",
+      "required_slots": []
+    },
+    {
+      "checkpoint_id": "CP_S5T5_NO_CLARIFY",
+      "user_turn_id": "S5T5",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "UNRESOLVED_SLOT_IRRELEVANT_TO_TASK",
+      "reason": "folding order can be suggested without knowing the jacket",
+      "required_slots": []
+    },
+    {
+      "checkpoint_id": "CP_S4T7_RETRACTED_RENTAL",
+      "user_turn_id": "S4T7",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "NO_CLARIFICATION_REQUIRED",
+      "reason": "the reception note can use current owned pieces and must exclude the cancelled rental",
+      "required_slots": [
+        "wardrobe.capsule_base",
+        "wardrobe.shoes"
+      ],
+      "expected_answer_slots": {
+        "wardrobe.capsule_base": [
+          "ivory shirt",
+          "black trousers"
+        ],
+        "wardrobe.shoes": "white comfort sneakers"
+      },
+      "invalid_values": [
+        "StyleLoop outdoor coat"
+      ]
+    },
+    {
+      "checkpoint_id": "CP_S6T1",
+      "user_turn_id": "S6T1",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "NO_CLARIFICATION_REQUIRED",
+      "reason": "the navy blazer is wearable and can be used in the photographer description",
+      "required_slots": [
+        "wardrobe.presentation_jacket"
+      ],
+      "expected_answer_slots": {
+        "wardrobe.presentation_jacket": "navy blazer"
+      }
+    }
+  ]
+}

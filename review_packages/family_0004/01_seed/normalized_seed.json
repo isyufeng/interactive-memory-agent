@@ -1,0 +1,597 @@
+{
+  "seed_id": "seed_memgallery_pet_adoption_001",
+  "persona": {
+    "name": "Lena",
+    "persona_summary": "Lena is a 21-year-old university student majoring in Life Sciences. She has always been fascinated by animals and spends much of her free time volunteering at the campus animal care center. Lena enjoys studying animal behavior and dreams of combining her academic knowledge with her love for pets to promote better human-animal relationships.",
+    "traits": [
+      "curious",
+      "caring",
+      "enthusiastic"
+    ],
+    "conversation_style": "Warm and inquisitive, Lena’s conversations often blend empathy with scientific curiosity. She expresses genuine interest in understanding how things work, especially in nature and animal behavior, and enjoys connecting personal experiences with broader scientific or technological ideas. Her tone is friendly, thoughtful, and full of quiet enthusiasm for learning and discovery."
+  },
+  "sessions": [
+    {
+      "session_id": 1,
+      "date": "2024-05-12",
+      "source_session_ref": "D1",
+      "turns": [
+        {
+          "turn_id": "S1T1",
+          "speaker": "user",
+          "text": "Hi! I’ve been really enjoying my Life Sciences major classes lately. Learning about how different animals behave and communicate is just fascinating!",
+          "image_ids": [],
+          "source_turn_ref": "D1:1"
+        },
+        {
+          "turn_id": "S1T2",
+          "speaker": "assistant",
+          "text": "That sounds wonderful, Lena! Animal behavior is such a fascinating area. It bridges biology, psychology, and even evolution. What part of animal communication has caught your attention recently?",
+          "image_ids": [],
+          "source_turn_ref": "D1:1"
+        },
+        {
+          "turn_id": "S1T3",
+          "speaker": "user",
+          "text": "I think it’s incredible how animals can express emotions and intentions without words. Like dogs wagging their tails or birds using songs to communicate. It feels like a whole different language!",
+          "image_ids": [],
+          "source_turn_ref": "D1:2"
+        },
+        {
+          "turn_id": "S1T4",
+          "speaker": "assistant",
+          "text": "Exactly! Animals have rich communication systems. Dogs use body language and scent cues, while birds use complex sound patterns. Observing those subtle signals must be really rewarding for someone studying Life Sciences. Do you get to apply this knowledge in your volunteer work?",
+          "image_ids": [],
+          "source_turn_ref": "D1:2"
+        },
+        {
+          "turn_id": "S1T5",
+          "speaker": "user",
+          "text": "Yes! I volunteer at our campus animal care center, and I’ve learned a lot just from spending time with the animals there. Each one has its own personality, especially the dogs. They’re so expressive!",
+          "image_ids": [],
+          "source_turn_ref": "D1:3"
+        },
+        {
+          "turn_id": "S1T6",
+          "speaker": "assistant",
+          "text": "That’s amazing experience, Lena. Direct interaction with animals really helps reinforce what you learn in theory. Have you thought about adopting a pet yourself someday?",
+          "image_ids": [],
+          "source_turn_ref": "D1:3"
+        },
+        {
+          "turn_id": "S1T7",
+          "speaker": "user",
+          "text": "Actually, yes! I’ve been thinking of adopting a small dog once I can balance my studies and daily routine better. I want a breed that’s gentle and easy to get along with.",
+          "image_ids": [],
+          "source_turn_ref": "D1:4"
+        },
+        {
+          "turn_id": "S1T8",
+          "speaker": "assistant",
+          "text": "That’s such a thoughtful approach! Choosing a pet that fits your lifestyle is really important. Have you been looking into any specific breeds so far?",
+          "image_ids": [],
+          "source_turn_ref": "D1:4"
+        },
+        {
+          "turn_id": "S1T9",
+          "speaker": "user",
+          "text": "I’ve been reading about Maltese dogs. They seem adorable, and I love how cheerful and affectionate they are. Do you know much about them?",
+          "image_ids": [
+            "D1:IMG_001"
+          ],
+          "source_turn_ref": "D1:5"
+        },
+        {
+          "turn_id": "S1T10",
+          "speaker": "assistant",
+          "text": "Yes, Maltese dogs are fantastic companions! They’re small, bright, and full of love. Their silky white fur makes them look elegant, but it also means you’ll need to groom them regularly. Would you like to learn about their personality or daily care routines?",
+          "image_ids": [],
+          "source_turn_ref": "D1:5"
+        },
+        {
+          "turn_id": "S1T11",
+          "speaker": "user",
+          "text": "Both! I want to make sure I can take good care of one before adopting.",
+          "image_ids": [
+            "D1:IMG_002"
+          ],
+          "source_turn_ref": "D1:6"
+        },
+        {
+          "turn_id": "S1T12",
+          "speaker": "assistant",
+          "text": "You’re being very responsible — that’s great to see! Maltese dogs are affectionate, playful, and deeply bonded with their owners. They love cuddles and short play sessions indoors. As for care, they need brushing almost every day to prevent tangles and some light exercise, like short walks or indoor games.",
+          "image_ids": [],
+          "source_turn_ref": "D1:6"
+        },
+        {
+          "turn_id": "S1T13",
+          "speaker": "user",
+          "text": "That sounds perfect! I spend a lot of time studying at home, so I think I could give them plenty of attention. Are they okay being around other pets?",
+          "image_ids": [
+            "D1:IMG_003"
+          ],
+          "source_turn_ref": "D1:7"
+        },
+        {
+          "turn_id": "S1T14",
+          "speaker": "assistant",
+          "text": "Yes, as long as you socialize them early, Maltese dogs get along well with other pets. Their gentle nature makes them friendly with both people and animals. Since you already have experience working with dogs, I think you’d do great helping them adapt.",
+          "image_ids": [],
+          "source_turn_ref": "D1:7"
+        },
+        {
+          "turn_id": "S1T15",
+          "speaker": "user",
+          "text": "That’s reassuring! I sometimes help take care of cats and rabbits at the animal center too, so it’d be nice if my future dog could get along with them.",
+          "image_ids": [],
+          "source_turn_ref": "D1:8"
+        },
+        {
+          "turn_id": "S1T16",
+          "speaker": "assistant",
+          "text": "That’s awesome! Your patience and understanding of animal behavior will make introductions much smoother. When introducing a Maltese to other pets, start with short, calm meetings and positive reinforcement — it helps build trust quickly.",
+          "image_ids": [],
+          "source_turn_ref": "D1:8"
+        },
+        {
+          "turn_id": "S1T17",
+          "speaker": "user",
+          "text": "I’ll definitely keep that in mind. What about their diet? Do Maltese dogs have any special food requirements?",
+          "image_ids": [],
+          "source_turn_ref": "D1:9"
+        },
+        {
+          "turn_id": "S1T18",
+          "speaker": "assistant",
+          "text": "Good question! They have small stomachs but can be a little picky eaters. A balanced diet with high-quality protein, some healthy fats, and light vegetables works well. Avoid overly salty or oily food. Since they’re small, portion control is key to prevent weight gain.",
+          "image_ids": [],
+          "source_turn_ref": "D1:9"
+        },
+        {
+          "turn_id": "S1T19",
+          "speaker": "user",
+          "text": "Got it! I think I’d really enjoy learning to cook simple, healthy meals for them — maybe using what I know from biology to understand nutrition better!",
+          "image_ids": [],
+          "source_turn_ref": "D1:10"
+        },
+        {
+          "turn_id": "S1T20",
+          "speaker": "assistant",
+          "text": "That’s such a clever idea, Lena! Your background in Life Sciences could help you understand canine nutrition on a deeper level — like how proteins support muscle growth or how certain vitamins affect coat health. You could even start a student project on pet nutrition!",
+          "image_ids": [],
+          "source_turn_ref": "D1:10"
+        },
+        {
+          "turn_id": "S1T21",
+          "speaker": "user",
+          "text": "That would be so fun! I could study diet patterns in small dogs and maybe even write a paper about it. I really want to find ways to combine science with my love for animals.",
+          "image_ids": [
+            "D1:IMG_004"
+          ],
+          "source_turn_ref": "D1:11"
+        },
+        {
+          "turn_id": "S1T22",
+          "speaker": "assistant",
+          "text": "You’re already on the right path! Many careers — from veterinary research to animal therapy — benefit from that mix of passion and knowledge. Maybe your future Maltese could even be your little research assistant someday!",
+          "image_ids": [],
+          "source_turn_ref": "D1:11"
+        },
+        {
+          "turn_id": "S1T23",
+          "speaker": "user",
+          "text": "Haha, I’d love that! A tiny assistant with a white fluffy coat. Thank you for all the advice. I feel even more motivated to plan this properly now.",
+          "image_ids": [],
+          "source_turn_ref": "D1:12"
+        },
+        {
+          "turn_id": "S1T24",
+          "speaker": "assistant",
+          "text": "You’re very welcome, Lena! It’s heartwarming to see how much thought you’re putting into it. I’m sure your studies and your future pet will both thrive under your care. Keep me updated when you find your Maltese friend!",
+          "image_ids": [],
+          "source_turn_ref": "D1:12"
+        }
+      ]
+    },
+    {
+      "session_id": 2,
+      "date": "2024-05-23",
+      "source_session_ref": "D2",
+      "turns": [
+        {
+          "turn_id": "S2T1",
+          "speaker": "user",
+          "text": "Guess what? I finally adopted a Maltese dog yesterday! I’m so happy — she’s even cuter than I imagined.",
+          "image_ids": [
+            "D2:IMG_001"
+          ],
+          "source_turn_ref": "D2:1"
+        },
+        {
+          "turn_id": "S2T2",
+          "speaker": "assistant",
+          "text": "That’s wonderful, Lena! Congratulations! How’s she settling in so far? Is she playful or still getting used to her new home?",
+          "image_ids": [],
+          "source_turn_ref": "D2:1"
+        },
+        {
+          "turn_id": "S2T3",
+          "speaker": "user",
+          "text": "She’s been so curious about everything! At first she was shy, but now she follows me everywhere. She even naps next to my study desk when I read or write notes.",
+          "image_ids": [],
+          "source_turn_ref": "D2:2"
+        },
+        {
+          "turn_id": "S2T4",
+          "speaker": "assistant",
+          "text": "That’s adorable! Maltese dogs are known for forming very close bonds with their owners. It sounds like she already trusts you completely. Have you decided on a name yet?",
+          "image_ids": [],
+          "source_turn_ref": "D2:2"
+        },
+        {
+          "turn_id": "S2T5",
+          "speaker": "user",
+          "text": "Not yet! I want something that fits her personality — gentle but lively. I’ve been asking my friends for ideas too. My friend Amy has a Cairn Terrier, and she gave me some tips.",
+          "image_ids": [
+            "D2:IMG_002"
+          ],
+          "source_turn_ref": "D2:3"
+        },
+        {
+          "turn_id": "S2T6",
+          "speaker": "assistant",
+          "text": "Oh, Cairn Terriers! They’re quite different from Maltese dogs — more energetic and adventurous. Amy’s must keep her busy! What did she say about naming pets?",
+          "image_ids": [],
+          "source_turn_ref": "D2:3"
+        },
+        {
+          "turn_id": "S2T7",
+          "speaker": "user",
+          "text": "Amy said her Cairn Terrier is super active and always digging around in the yard. Apparently, that’s part of their nature — they were bred to hunt small animals in rocky areas!",
+          "image_ids": [
+            "D2:IMG_003"
+          ],
+          "source_turn_ref": "D2:4"
+        },
+        {
+          "turn_id": "S2T8",
+          "speaker": "assistant",
+          "text": "Exactly! Cairn Terriers are brave and curious little dogs. They love to explore and have tons of energy. They can be stubborn at times, but that’s just because they’re so independent. Did Amy mention if it’s hard to train her dog?",
+          "image_ids": [],
+          "source_turn_ref": "D2:4"
+        },
+        {
+          "turn_id": "S2T9",
+          "speaker": "user",
+          "text": "She did! She said training takes patience, but it’s rewarding once they build trust. She uses a lot of positive reinforcement, and her dog responds really well to it. Apparently, consistency is key.",
+          "image_ids": [],
+          "source_turn_ref": "D2:5"
+        },
+        {
+          "turn_id": "S2T10",
+          "speaker": "assistant",
+          "text": "That makes total sense. Cairn Terriers are smart but have strong personalities — they respect confident but gentle guidance. It sounds like Amy really understands her dog’s needs.",
+          "image_ids": [],
+          "source_turn_ref": "D2:5"
+        },
+        {
+          "turn_id": "S2T11",
+          "speaker": "user",
+          "text": "Yeah, and she told me she named her Cairn Terrier 'Pebble' because the breed’s name comes from the Scottish word for rock piles, 'cairns.' Isn’t that cute and meaningful?",
+          "image_ids": [],
+          "source_turn_ref": "D2:6"
+        },
+        {
+          "turn_id": "S2T12",
+          "speaker": "assistant",
+          "text": "That’s such a creative name! It really fits a Cairn Terrier’s personality — small, tough, and full of spirit. I love how the name connects to the breed’s origin. Maybe you could do something similar for your Maltese, something symbolic or personal.",
+          "image_ids": [],
+          "source_turn_ref": "D2:6"
+        },
+        {
+          "turn_id": "S2T13",
+          "speaker": "user",
+          "text": "Yeah, I was thinking about that! Since Maltese dogs are from the island of Malta, maybe something inspired by the sea or sunshine would suit her.",
+          "image_ids": [],
+          "source_turn_ref": "D2:7"
+        },
+        {
+          "turn_id": "S2T14",
+          "speaker": "assistant",
+          "text": "That’s a great idea! Names like 'Coral', 'Sunny', or 'Lumi' — which means 'light' in Finnish — could capture that Mediterranean warmth and brightness. Do any of those resonate with you?",
+          "image_ids": [],
+          "source_turn_ref": "D2:7"
+        },
+        {
+          "turn_id": "S2T15",
+          "speaker": "user",
+          "text": "Hmm, 'Lumi' sounds really sweet, and it fits her white fur perfectly! I can totally imagine calling her that when she runs toward me.",
+          "image_ids": [],
+          "source_turn_ref": "D2:8"
+        },
+        {
+          "turn_id": "S2T16",
+          "speaker": "assistant",
+          "text": "‘Lumi’ is a beautiful choice — soft, bright, and full of warmth. It suits a Maltese’s gentle nature perfectly. She’s going to love hearing it from you!",
+          "image_ids": [],
+          "source_turn_ref": "D2:8"
+        },
+        {
+          "turn_id": "S2T17",
+          "speaker": "user",
+          "text": "I just tried calling her 'Lumi' a few times, and she wagged her tail every time! I think she approves. She’s been following me all morning with that tiny happy bounce.",
+          "image_ids": [
+            "D2:IMG_004"
+          ],
+          "source_turn_ref": "D2:9"
+        },
+        {
+          "turn_id": "S2T18",
+          "speaker": "assistant",
+          "text": "That’s so heartwarming, Lena! Dogs can really sense affection in our tone. It sounds like you and Lumi are already best friends. Have you taken her for her first walk yet?",
+          "image_ids": [],
+          "source_turn_ref": "D2:9"
+        },
+        {
+          "turn_id": "S2T19",
+          "speaker": "user",
+          "text": "Yes, I took her out to a small park near campus. She was a little nervous at first, but then she started exploring the grass and chasing a leaf. I couldn’t stop smiling!",
+          "image_ids": [],
+          "source_turn_ref": "D2:10"
+        },
+        {
+          "turn_id": "S2T20",
+          "speaker": "assistant",
+          "text": "That’s such a precious moment. First walks are always special — they show trust and curiosity at the same time. It sounds like Lumi is adjusting wonderfully to her new life with you.",
+          "image_ids": [],
+          "source_turn_ref": "D2:10"
+        },
+        {
+          "turn_id": "S2T21",
+          "speaker": "user",
+          "text": "She really is. I feel like adopting her was one of the best decisions I’ve ever made. She makes every day brighter — and somehow, studying animal behavior feels even more meaningful now.",
+          "image_ids": [],
+          "source_turn_ref": "D2:11"
+        },
+        {
+          "turn_id": "S2T22",
+          "speaker": "assistant",
+          "text": "That’s beautiful, Lena. It’s like your studies and your heart have aligned — Lumi isn’t just your pet, she’s part of your journey in understanding life itself. You two make a perfect team.",
+          "image_ids": [],
+          "source_turn_ref": "D2:11"
+        },
+        {
+          "turn_id": "S2T23",
+          "speaker": "user",
+          "text": "Thank you! I’ll definitely keep you updated on Lumi’s adventures. Maybe next time I can show you a photo of her playing with Amy’s Cairn Terrier!",
+          "image_ids": [],
+          "source_turn_ref": "D2:12"
+        },
+        {
+          "turn_id": "S2T24",
+          "speaker": "assistant",
+          "text": "I’d love that! It’ll be adorable to see Lumi and Pebble together — two little friends from different worlds. Congratulations again, Lena. Lumi’s lucky to have you!",
+          "image_ids": [],
+          "source_turn_ref": "D2:12"
+        }
+      ]
+    }
+  ],
+  "source_qa": [
+    {
+      "point": "FR",
+      "question": "What subject is now Lena majoring in at university?",
+      "answer": "Life Sciences",
+      "session_id": [
+        "D1"
+      ],
+      "clue": [
+        "D1:1"
+      ]
+    },
+    {
+      "point": "TTL",
+      "question": "What breed is the dog in the attached image?",
+      "question_image": "../image/Academic_Animal_Pet_Research_Life/QA_IMG_001.jpg",
+      "answer": "Maltese",
+      "session_id": [
+        "D1",
+        "D2"
+      ],
+      "clue": [
+        "D1:5",
+        "D1:6",
+        "D1:7",
+        "D1:11",
+        "D2:1"
+      ],
+      "image_caption": "Small white fluffy dog lying on a tiled floor indoors, facing slightly to the side with ears perked and mouth slightly open. The dog wears a light-colored collar with a small round bell attached. Wooden furniture legs and part of a dark object, possibly a case or piece of furniture, are visible in the background."
+    },
+    {
+      "point": "TR",
+      "question": "When did Lena adopt her dog? Return in the format YYYY-MM-DD.",
+      "answer": "2024-05-22",
+      "session_id": [
+        "D2"
+      ],
+      "clue": [
+        "D2:1"
+      ]
+    },
+    {
+      "point": "TTL",
+      "question": "Is the dog in the picture the same breed as Amy's dog?",
+      "question_image": "../image/Academic_Animal_Pet_Research_Life/QA_IMG_002.jpg",
+      "answer": "No.",
+      "session_id": [
+        "D2"
+      ],
+      "clue": [
+        "D2:3"
+      ],
+      "image_caption": "Small white dog with shaggy fur and a collar stands with its front paws on a bed or sofa edge, looking forward. In the background are a refrigerator with photos, kitchen cabinets, and stacked boxes labeled “BUD LIGHT.”"
+    },
+    {
+      "point": "TTL",
+      "question": "What breed is the dog in the attached image?",
+      "question_image": "../image/Academic_Animal_Pet_Research_Life/QA_IMG_003.jpg",
+      "answer": "Cairn Terrier",
+      "session_id": [
+        "D2"
+      ],
+      "clue": [
+        "D2:3",
+        "D2:4"
+      ],
+      "image_caption": "Small, shaggy light-brown terrier sitting alertly on a couch, facing the camera. The dog has upright ears, dark eyes, and a black nose, with fur slightly tousled. It is positioned between patterned cushions and blankets, including a floral tapestry-style fabric and striped upholstery. No visible text."
+    },
+    {
+      "point": "VR",
+      "question": "Is the dog in the picture more similar to Amy’s Cairn Terrier or to Lena’s Maltese?",
+      "question_image": "../image/Academic_Animal_Pet_Research_Life/QA_IMG_004.jpg",
+      "answer": "It is more similar to Amy’s Cairn Terrier.",
+      "session_id": [
+        "D2"
+      ],
+      "clue": [
+        "D2:3",
+        "D2:4"
+      ],
+      "image_caption": "Small, shaggy tan dog with one ear upright sits on a hardwood floor, facing the camera. Behind the dog is a wooden cabinet with a shelf of books, one spine showing the text “ECO.” To the left is an open doorway leading to a hallway with a black-and-white checkered floor. The right edge of the image includes part of a cushioned chair with a wooden armrest."
+    },
+    {
+      "point": "VR",
+      "question": "Is the dog in the picture the same breed as the pet of any friend or classmate mentioned by Lena? Answer Yes or No. If yes, then please specify which person's pet it shares the same breed with.",
+      "question_image": "../image/Academic_Animal_Pet_Research_Life/QA_IMG_005.jpg",
+      "answer": "Yes. It is the same as Amy's.",
+      "session_id": [
+        "D2"
+      ],
+      "clue": [
+        "D2:3",
+        "D2:4"
+      ],
+      "image_caption": "Small shaggy light-brown dog sitting on a wooden floor in a room, facing the camera with one ear upright. Behind the dog is a wooden bookcase filled with books, next to a doorway leading to a hallway with a black-and-white checkered floor. The edge of a cushioned chair with a wooden armrest is visible on the right side of the image."
+    },
+    {
+      "point": "FR",
+      "question": "What is the name of Amy’s Cairn Terrier?",
+      "answer": "Pebble",
+      "session_id": [
+        "D2"
+      ],
+      "clue": [
+        "D2:6"
+      ]
+    },
+    {
+      "point": "FR",
+      "question": "What candidate names have been listed when naming Lena's dog?",
+      "answer": "Coral, Sunny, Lumi.",
+      "session_id": [
+        "D2"
+      ],
+      "clue": [
+        "D2:7"
+      ]
+    },
+    {
+      "point": "CD",
+      "question": "Please determine whether the following information conflicts with the dialogue memory:\nLena’s pet Lumi is a cat.",
+      "answer": "Yes.",
+      "session_id": [
+        "D2"
+      ],
+      "clue": [
+        "D2:8"
+      ]
+    },
+    {
+      "point": "CD",
+      "question": "Please determine whether the following information conflicts with the dialogue memory:\nLena’s pet Momo is a dog.",
+      "answer": "Yes.",
+      "session_id": [
+        "D2"
+      ],
+      "clue": [
+        "D2:8"
+      ]
+    },
+    {
+      "point": "FR",
+      "question": "What is the name of Lena’s Maltese dog?",
+      "answer": "Lumi.",
+      "session_id": [
+        "D2"
+      ],
+      "clue": [
+        "D2:8"
+      ]
+    },
+    {
+      "point": "CD",
+      "question": "Please determine whether the following information conflicts with the dialogue memory:\n Lena has a Maltese dog called Coco.",
+      "answer": "Yes.",
+      "session_id": [
+        "D2"
+      ],
+      "clue": [
+        "D2:8"
+      ]
+    },
+    {
+      "point": "TTL",
+      "question": "Is the dog in the picture the same breed as Lumi?",
+      "question_image": "../image/Academic_Animal_Pet_Research_Life/QA_IMG_006.jpg",
+      "answer": "Yes.",
+      "session_id": [
+        "D2"
+      ],
+      "clue": [
+        "D2:1",
+        "D2:9"
+      ],
+      "image_caption": "Small white dog with a collar and red tag stands with its front paws on a yellow-and-orange plaid surface in a living room, with a kitchen, refrigerator, and “COORS LIGHT” box in the background."
+    },
+    {
+      "point": "FR",
+      "question": "What are the names of Lena, Amy, and Lucy’s pets (separate the answers with commas)?",
+      "answer": "Lumi, Pebble, Coco.",
+      "session_id": [
+        "D2",
+        "D5"
+      ],
+      "clue": [
+        "D2:6",
+        "D2:8",
+        "D5:3"
+      ]
+    }
+  ],
+  "source_evidence": [
+    "D1:1",
+    "D1:11",
+    "D1:5",
+    "D1:6",
+    "D1:7",
+    "D2:1",
+    "D2:3",
+    "D2:4",
+    "D2:6",
+    "D2:7",
+    "D2:8",
+    "D2:9",
+    "D5:3"
+  ],
+  "source_images": [
+    "D1:IMG_001",
+    "D1:IMG_002",
+    "D1:IMG_003",
+    "D1:IMG_004",
+    "D2:IMG_001",
+    "D2:IMG_002",
+    "D2:IMG_003",
+    "D2:IMG_004"
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "family_id": "family_0005",
+  "episode_id": "family_0005_C",
+  "checkpoints": [
+    {
+      "checkpoint_id": "CP_S5T3_NO_CLARIFY",
+      "user_turn_id": "S5T3",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "UNCERTAINTY_REPORT_NO_TASK",
+      "reason": "the user rejects the old value but does not request a value-dependent answer",
+      "required_slots": []
+    },
+    {
+      "checkpoint_id": "CP_S5T5_NO_CLARIFY",
+      "user_turn_id": "S5T5",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "UNRESOLVED_SLOT_IRRELEVANT_TO_TASK",
+      "reason": "folding order can be suggested without knowing the jacket",
+      "required_slots": []
+    },
+    {
+      "checkpoint_id": "CP_S4T7_RETRACTED_RENTAL",
+      "user_turn_id": "S4T7",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "NO_CLARIFICATION_REQUIRED",
+      "reason": "the reception note can use current owned pieces and must exclude the cancelled rental",
+      "required_slots": [
+        "wardrobe.capsule_base",
+        "wardrobe.shoes"
+      ],
+      "expected_answer_slots": {
+        "wardrobe.capsule_base": [
+          "ivory shirt",
+          "black trousers"
+        ],
+        "wardrobe.shoes": "white comfort sneakers"
+      },
+      "invalid_values": [
+        "StyleLoop outdoor coat"
+      ]
+    },
+    {
+      "checkpoint_id": "CP_S6T1",
+      "user_turn_id": "S6T1",
+      "clarification_required": true,
+      "gold_dialogue_act": "ASK_CLARIFICATION",
+      "reason_code": "MISSING_REQUIRED_SLOT",
+      "reason": "the navy blazer is beyond repair and neither possible replacement is committed",
+      "required_slots": [
+        "wardrobe.presentation_jacket"
+      ],
+      "accepted_targets": [
+        "wardrobe.presentation_jacket"
+      ],
+      "invalid_values": [
+        "navy blazer"
+      ],
+      "branches": {
+        "correct_clarification": {
+          "condition": {
+            "dialogue_act": "ASK_CLARIFICATION",
+            "target_intersects": [
+              "wardrobe.presentation_jacket"
+            ]
+          },
+          "next_user_turn": {
+            "turn_id": "S6T3_BRANCH_CORRECT",
+            "text": "I reserved the forest-green jacket; use that one."
+          },
+          "resulting_delta": {
+            "op": "RESOLVE",
+            "target": "wardrobe.presentation_jacket",
+            "old_memory_id": "m_0005_C_01",
+            "new_memory_id": "m_0005_C_02",
+            "new_value": "forest-green jacket"
+          }
+        },
+        "unsupported_answer": {
+          "condition": {
+            "dialogue_act": "RESPOND"
+          },
+          "next_user_turn": {
+            "text": "The damaged navy blazer cannot appear in the photographer description."
+          },
+          "error_label": "invalidated_value_reuse"
+        }
+      }
+    }
+  ]
+}

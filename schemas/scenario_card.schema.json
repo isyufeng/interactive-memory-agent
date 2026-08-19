@@ -1,0 +1,261 @@
+{
+  "$defs": {
+    "CriticalSlot": {
+      "additionalProperties": false,
+      "properties": {
+        "slot": {
+          "title": "Slot",
+          "type": "string"
+        },
+        "type": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Type"
+        },
+        "initial_state": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Initial State"
+        },
+        "lifecycle": {
+          "default": null,
+          "title": "Lifecycle"
+        }
+      },
+      "required": [
+        "slot"
+      ],
+      "title": "CriticalSlot",
+      "type": "object"
+    },
+    "Persona": {
+      "additionalProperties": false,
+      "properties": {
+        "user_id": {
+          "title": "User Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "age_range": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Age Range"
+        },
+        "occupation": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Occupation"
+        },
+        "communication_style": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Communication Style"
+        },
+        "stable_attributes": {
+          "default": null,
+          "title": "Stable Attributes"
+        },
+        "related_people": {
+          "items": {
+            "$ref": "#/$defs/RelatedPerson"
+          },
+          "title": "Related People",
+          "type": "array"
+        }
+      },
+      "required": [
+        "user_id",
+        "name"
+      ],
+      "title": "Persona",
+      "type": "object"
+    },
+    "PlannedSession": {
+      "additionalProperties": false,
+      "properties": {
+        "session_id": {
+          "minimum": 1,
+          "title": "Session Id",
+          "type": "integer"
+        },
+        "purpose": {
+          "title": "Purpose",
+          "type": "string"
+        },
+        "facts_revealed": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Facts Revealed",
+          "type": "array"
+        }
+      },
+      "required": [
+        "session_id",
+        "purpose",
+        "facts_revealed"
+      ],
+      "title": "PlannedSession",
+      "type": "object"
+    },
+    "RelatedPerson": {
+      "additionalProperties": false,
+      "properties": {
+        "entity_id": {
+          "title": "Entity Id",
+          "type": "string"
+        },
+        "relation": {
+          "title": "Relation",
+          "type": "string"
+        }
+      },
+      "required": [
+        "entity_id",
+        "relation"
+      ],
+      "title": "RelatedPerson",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "episode_family_id": {
+      "anyOf": [
+        {
+          "pattern": "^family_\\d{4}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Episode Family Id"
+    },
+    "family_id": {
+      "anyOf": [
+        {
+          "pattern": "^family_\\d{4}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Family Id"
+    },
+    "seed_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Seed Id"
+    },
+    "persona": {
+      "$ref": "#/$defs/Persona"
+    },
+    "long_term_context": {
+      "additionalProperties": true,
+      "title": "Long Term Context",
+      "type": "object"
+    },
+    "critical_memory_slots": {
+      "items": {
+        "$ref": "#/$defs/CriticalSlot"
+      },
+      "title": "Critical Memory Slots",
+      "type": "array"
+    },
+    "optional_information": {
+      "default": null,
+      "title": "Optional Information"
+    },
+    "transient_information": {
+      "default": null,
+      "title": "Transient Information"
+    },
+    "source_reuse_policy": {
+      "additionalProperties": true,
+      "title": "Source Reuse Policy",
+      "type": "object"
+    },
+    "planned_sessions": {
+      "items": {
+        "$ref": "#/$defs/PlannedSession"
+      },
+      "minItems": 1,
+      "title": "Planned Sessions",
+      "type": "array"
+    },
+    "review_status": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Review Status"
+    }
+  },
+  "required": [
+    "persona",
+    "planned_sessions"
+  ],
+  "title": "ScenarioCard",
+  "type": "object"
+}

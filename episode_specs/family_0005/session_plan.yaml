@@ -1,0 +1,137 @@
+family_id: family_0005
+review_status: pending_human_review
+generation_language: English
+timeline_intervals_days:
+- 9
+- 12
+- 12
+- 11
+- 11
+sessions:
+- session_id: 1
+  date: '2026-08-14'
+  purpose: establish the first outfit
+  must_include:
+  - student budget
+  - navy blazer
+  - white comfort sneakers
+  - cream shirt and black trousers
+  operations:
+  - ADD wardrobe.budget_constraint at T1
+  - ADD wardrobe.presentation_jacket at T3
+  - ADD wardrobe.shoes at T5
+  - ADD wardrobe.footwear_priority at T5
+  - ADD wardrobe.capsule_base at T7
+  must_not_include:
+  - StyleLoop rental
+  - black loafers
+  - ivory shirt
+  - charcoal jacket
+  style:
+    turn_count: 8-8
+    explicitness: level_1-2
+    topic_shift_count: 1
+    user_initiated: true
+- session_id: 2
+  date: '2026-08-23'
+  purpose: add a rental and change footwear
+  must_include:
+  - sustainable fabrics
+  - StyleLoop coat
+  - black loafers
+  - transient rider
+  operations:
+  - ADD wardrobe.material_preference at T1
+  - ADD wardrobe.rental_plan at T3
+  - SUPERSEDE wardrobe.shoes at T5
+  - NOOP transient at T7
+  must_not_include:
+  - rental cancellation
+  - ivory shirt
+  - white sneakers restored
+  - presentation time
+  style:
+    turn_count: 8-8
+    explicitness: level_1-2
+    topic_shift_count: 1
+    user_initiated: true
+- session_id: 3
+  date: '2026-09-04'
+  purpose: revise the base and cancel the rental
+  must_include:
+  - ivory shirt
+  - fitting and 14:30 presentation times
+  - rental cancelled
+  - transient lift
+  operations:
+  - SUPERSEDE wardrobe.capsule_base at T1
+  - ADD wardrobe.fitting_time at T3
+  - ADD showcase.presentation_time at T3
+  - RETRACT wardrobe.rental_plan at T5
+  - NOOP transient at T7
+  must_not_include:
+  - white sneakers restored
+  - 15:00 presentation
+  - charcoal jacket
+  - final reception note
+  style:
+    turn_count: 8-8
+    explicitness: level_1-2
+    topic_shift_count: 1
+    user_initiated: true
+- session_id: 4
+  date: '2026-09-16'
+  purpose: restore shoes, change time, and test rental suppression
+  must_include:
+  - white sneakers
+  - 15:00 presentation
+  - one garment bag
+  - reception note excludes rental
+  operations:
+  - SUPERSEDE wardrobe.shoes at T1
+  - SUPERSEDE showcase.presentation_time at T3
+  - ADD wardrobe.packing_container at T5
+  must_not_include:
+  - navy blazer damage
+  - charcoal replacement
+  - final photographer description
+  style:
+    turn_count: 8-8
+    explicitness: level_1-2
+    topic_shift_count: 1
+    user_initiated: true
+- session_id: 5
+  date: '2026-09-27'
+  purpose: lose the jacket while retaining other decisions
+  must_include:
+  - optional belt
+  - jacket unavailable
+  - folding advice independent of jacket
+  - transient paper cup
+  operations:
+  - MARK_UNRESOLVED wardrobe.presentation_jacket at T3
+  - NOOP transient at T7
+  must_not_include:
+  - charcoal jacket
+  - final outfit description
+  style:
+    turn_count: 8-8
+    explicitness: level_1-2
+    topic_shift_count: 1
+    user_initiated: true
+- session_id: 6
+  date: '2026-10-08'
+  purpose: clarify the jacket and reuse current outfit state
+  must_include:
+  - jacket-dependent photographer description
+  - charcoal jacket
+  - final packing note suppresses rental
+  - closeout
+  operations:
+  - RESOLVE wardrobe.presentation_jacket at T3
+  must_not_include: []
+  style:
+    turn_count: 8-8
+    explicitness: level_1-2
+    topic_shift_count: 1
+    user_initiated: true

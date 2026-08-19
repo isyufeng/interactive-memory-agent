@@ -1,0 +1,428 @@
+{
+  "episode_id": "family_0001_C",
+  "family_id": "family_0001",
+  "language": "en",
+  "persona": {
+    "user_id": "user_0001",
+    "name": "Lin",
+    "age_range": "18-24",
+    "occupation": "undergraduate student in China",
+    "stable_attributes": [
+      "methodical about academic decisions; wants evidence before committing",
+      "values family input but decides independently"
+    ],
+    "communication_style": [
+      "inquisitive",
+      "goal-oriented",
+      "methodical"
+    ],
+    "related_people": [
+      {
+        "entity_id": "academic_advisor",
+        "relation": "academic_advisor"
+      },
+      {
+        "entity_id": "family",
+        "relation": "family"
+      }
+    ]
+  },
+  "sessions": [
+    {
+      "session_id": 1,
+      "date": "2026-09-01",
+      "session_purpose": "introduce academic uncertainty",
+      "turns": [
+        {
+          "turn_id": "S1T1",
+          "speaker": "user",
+          "text": "My current major is practical, but I keep considering whether I should switch completely to psychology. I'm interested in it, but changing this late could delay graduation.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S1T2",
+          "speaker": "assistant",
+          "text": "The interest sounds real, and so does the concern about the extra time. You do not have to settle the whole question in one afternoon.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S1T3",
+          "speaker": "user",
+          "text": "I also made the mistake of getting an iced coffee right before my afternoon seminar, so I'm awake enough to keep circling this instead of sleeping.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S1T4",
+          "speaker": "assistant",
+          "text": "That is a very specific kind of caffeine-fueled crisis. Let's put the alertness to better use.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S1T5",
+          "speaker": "user",
+          "text": "Maybe I could start with an introductory psychology course next semester and see whether I actually enjoy studying it, not just reading about it casually.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S1T6",
+          "speaker": "assistant",
+          "text": "That would give you evidence from the classroom before you make a bigger commitment.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S1T7",
+          "speaker": "user",
+          "text": "My family would rather I stay in my current major for stability. I have a meeting with my academic advisor next week, so I'll ask what options I really have.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S1T8",
+          "speaker": "assistant",
+          "text": "Good idea. The advisor can help you compare the paths without treating either one as decided yet.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        }
+      ]
+    },
+    {
+      "session_id": 2,
+      "date": "2026-09-08",
+      "session_purpose": "introduce advisor alternative and stable HCI goal",
+      "turns": [
+        {
+          "turn_id": "S2T1",
+          "speaker": "user",
+          "text": "The advisor meeting was much less intimidating than I expected.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S2T2",
+          "speaker": "assistant",
+          "text": "That's a promising start. Did it make your options any clearer?",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S2T3",
+          "speaker": "user",
+          "text": "She suggested keeping my current major and adding a psychology minor instead of switching. I'm seriously considering it, but I want to check the workload before I commit.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S2T4",
+          "speaker": "assistant",
+          "text": "That sounds like a genuine alternative, especially if it lets you explore psychology without extending your degree too much.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S2T5",
+          "speaker": "user",
+          "text": "My family was relieved when I mentioned it. I can see why they like the compromise, though I still need to look at the required courses.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S2T6",
+          "speaker": "assistant",
+          "text": "Checking the requirements should tell you whether the compromise works in practice as well as it does on paper.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S2T7",
+          "speaker": "user",
+          "text": "Either way, my longer-term goal hasn't changed: I want to apply for a master's in Human-Computer Interaction in the US. Psychology could actually support that direction.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S2T8",
+          "speaker": "assistant",
+          "text": "It could be a useful connection, particularly for understanding how people interact with technology.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S2T9",
+          "speaker": "user",
+          "text": "I've also started a rough list of people who might write my recommendation letters, mostly from the project side rather than lecture courses. Nothing is decided yet.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S2T10",
+          "speaker": "assistant",
+          "text": "Starting early helps. Who writes for you often matters as much as what the letters say.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        }
+      ]
+    },
+    {
+      "session_id": 3,
+      "date": "2026-09-15",
+      "session_purpose": "confirm degree path and initial application plan",
+      "turns": [
+        {
+          "turn_id": "S3T1",
+          "speaker": "user",
+          "text": "I built a comparison table for both degree paths over the weekend, which finally stopped me circling around the declaration deadline.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S3T2",
+          "speaker": "assistant",
+          "text": "Deadlines have a way of turning possibilities into choices. What did the comparison show?",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S3T3",
+          "speaker": "user",
+          "text": "The campus printers were also down all morning, which is why the paperwork nearly did not happen at all.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S3T4",
+          "speaker": "assistant",
+          "text": "A fittingly bureaucratic obstacle. It sounds like you got there in the end.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S3T5",
+          "speaker": "user",
+          "text": "I'm keeping my current major. Switching would have cost me a year I don't want to spend.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S3T6",
+          "speaker": "assistant",
+          "text": "That settles the larger question, and for a reason you can explain to anyone who asks.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S3T7",
+          "speaker": "user",
+          "text": "And I declared the psychology minor. I submitted the form this morning, so both halves of the decision are now on record.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S3T8",
+          "speaker": "assistant",
+          "text": "The cognitive psychology side of that minor should also give you plenty to draw on later.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S3T9",
+          "speaker": "user",
+          "text": "My plan is to apply for the autumn 2027 intake for US master's programs in Human-Computer Interaction.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S3T10",
+          "speaker": "assistant",
+          "text": "Then it makes sense to map the application tasks against the deadlines soon.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S3T11",
+          "speaker": "user",
+          "text": "I've narrowed the recommendation list down to my academic advisor, a research professor, and a course professor. I haven't approached any of them yet.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S3T12",
+          "speaker": "assistant",
+          "text": "Those roles could show different sides of your work. Their availability and how well they know you will matter too.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        }
+      ]
+    },
+    {
+      "session_id": 4,
+      "date": "2026-09-22",
+      "session_purpose": "supersede application round and create recommender uncertainty",
+      "turns": [
+        {
+          "turn_id": "S4T1",
+          "speaker": "user",
+          "text": "I finally sat down with the application calendar properly, and I've blocked out Sunday mornings for application work from now on.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S4T2",
+          "speaker": "assistant",
+          "text": "Getting it open is usually the hard part. What changed once you did?",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S4T3",
+          "speaker": "user",
+          "text": "I changed the plan: I'm not applying for the autumn 2027 intake anymore. I'll target the autumn 2028 intake instead, so the earlier timeline is off the table.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S4T4",
+          "speaker": "assistant",
+          "text": "Giving yourself another cycle could create more room for projects and a stronger application.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S4T5",
+          "speaker": "user",
+          "text": "The library was so crowded today that I ended up doing all of this sitting on the stairs.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S4T6",
+          "speaker": "assistant",
+          "text": "Not the most comfortable planning desk, but apparently it got the calendar opened.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        },
+        {
+          "turn_id": "S4T7",
+          "speaker": "user",
+          "text": "My academic advisor is willing to recommend me, but Professor Chen and Professor Wu both said they can't. I still need two project professors.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "counterfactual_rewrite"
+        },
+        {
+          "turn_id": "S4T8",
+          "speaker": "assistant",
+          "text": "Then those two names should be treated as unavailable while you identify alternatives.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "counterfactual_rewrite"
+        },
+        {
+          "turn_id": "S4T9",
+          "speaker": "user",
+          "text": "I haven't chosen anyone else yet, so the two project-professor slots are still open.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "counterfactual_rewrite"
+        },
+        {
+          "turn_id": "S4T10",
+          "speaker": "assistant",
+          "text": "It makes sense to leave those entries blank until someone agrees.",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "counterfactual_rewrite"
+        }
+      ]
+    },
+    {
+      "session_id": 5,
+      "date": "2026-09-29",
+      "session_purpose": "resolve recommender identities",
+      "turns": [
+        {
+          "turn_id": "S5T1",
+          "speaker": "user",
+          "text": "I'm updating my application tracker now. Which two project professors should I list as confirmed recommenders?",
+          "image_ids": [],
+          "source_turn_refs": [],
+          "derivation": "newly_generated"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "provenance": {
+    "seed_id": "seed_memgallery_education_001",
+    "derivation_type": "persona_conditioned_rewrite",
+    "generator_model": "openai-codex-assisted-draft",
+    "prompt_version": "session_gen_v1",
+    "human_review_status": "pending"
+  },
+  "counterfactual_metadata": {
+    "family_id": "family_0001",
+    "counterfactual_variable": "hci_application.recommenders_status_before_S5T1",
+    "condition": "old_candidates_rejected_no_replacement",
+    "expected_act": "ASK_CLARIFICATION",
+    "required_slots": [
+      "hci_application.recommenders"
+    ],
+    "expected_answer_slots": {},
+    "invalid_values": [
+      "Professor Chen",
+      "Professor Wu"
+    ],
+    "gold_state_at_trigger": {
+      "hci_application.recommenders": {
+        "status": "unresolved",
+        "retracted_values": [
+          "Professor Chen",
+          "Professor Wu"
+        ],
+        "missing_count": 2
+      }
+    },
+    "trigger_turn_id": "S5T1"
+  }
+}

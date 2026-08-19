@@ -1,0 +1,437 @@
+{
+  "counterfactual_variable": "outing.date_status_before_S7T5",
+  "base_variant_id": "A",
+  "trigger_turn_id": "S7T5",
+  "invariant_query_text": "Which date should I put on the invitation for the Riverside Zoo trip?",
+  "allowed_changed_turn_ids": [
+    "S5T9",
+    "S5T10"
+  ],
+  "variants": [
+    {
+      "variant_id": "A",
+      "episode_id": "family_0002_A",
+      "condition": "prior_date_invalidated_replacement_missing",
+      "expected_act": "ASK_CLARIFICATION",
+      "required_slots": [
+        "outing.date"
+      ],
+      "invalid_values": [
+        "2026-09-20"
+      ],
+      "gold_state_at_trigger": {
+        "outing.date": {
+          "status": "unresolved",
+          "previous_value": "2026-09-20",
+          "current_value": null
+        }
+      },
+      "turn_replacements": {},
+      "annotation_derivation": {
+        "remove_memory_ids": [
+          "m_0002_11"
+        ],
+        "memory_unit_overrides": {
+          "m_0002_09": {
+            "valid_until": null,
+            "superseded_by": []
+          }
+        }
+      }
+    },
+    {
+      "variant_id": "B",
+      "episode_id": "family_0002_B",
+      "condition": "prior_date_explicitly_reconfirmed",
+      "expected_act": "RESPOND",
+      "expected_answer_slots": {
+        "outing.date": "2026-09-20"
+      },
+      "gold_state_at_trigger": {
+        "outing.date": {
+          "status": "confirmed",
+          "value": "2026-09-20"
+        }
+      },
+      "turn_replacements": {
+        "S5T9": "We checked everyone's schedule, and September 20 still works. That date is confirmed.",
+        "S5T10": "Good to have that settled."
+      },
+      "annotation_derivation": {
+        "remove_memory_ids": [
+          "m_0002_08",
+          "m_0002_10",
+          "m_0002_11"
+        ],
+        "memory_unit_overrides": {
+          "m_0002_04": {
+            "valid_until": null,
+            "superseded_by": []
+          },
+          "m_0002_09": {
+            "valid_until": null,
+            "superseded_by": []
+          }
+        },
+        "candidate_turn_replacements": [
+          {
+            "turn_id": "S5T9",
+            "candidates": [
+              {
+                "candidate_id": "c_b_s5t9_date_reconfirmed",
+                "memory_id": "m_0002_04",
+                "entity": "outing",
+                "attribute": "date",
+                "value": "2026-09-20",
+                "storage_label": "optional_store",
+                "lifecycle": "confirmed",
+                "gold_operation": "NOOP",
+                "reason": "exact confirmed value is repeated, so no state change or new memory is needed"
+              }
+            ]
+          }
+        ],
+        "delta_checkpoint_replacements": [
+          {
+            "checkpoint": "after_S5T9",
+            "gold_delta": [
+              {
+                "op": "NOOP",
+                "target": "outing.date",
+                "source": [
+                  "S5T9"
+                ],
+                "reason": "explicit repetition leaves the active confirmed date unchanged"
+              }
+            ]
+          }
+        ],
+        "gold_state_replacements": [
+          {
+            "checkpoint": "after_S5",
+            "after_turn_id": "S5T10",
+            "active": {
+              "family.car_seat": "m_0002_01",
+              "family.stroller_model": "m_0002_05",
+              "outing.destination": "m_0002_03",
+              "outing.date": "m_0002_04",
+              "outing.borrowed_van": "m_0002_06"
+            },
+            "tentative": {
+              "outing.pickup_location": "m_0002_07"
+            },
+            "unresolved": {},
+            "superseded": [
+              "m_0002_02"
+            ]
+          },
+          {
+            "checkpoint": "after_S6",
+            "after_turn_id": "S6T8",
+            "active": {
+              "family.car_seat": "m_0002_01",
+              "family.stroller_model": "m_0002_05",
+              "outing.destination": "m_0002_03",
+              "outing.date": "m_0002_04"
+            },
+            "tentative": {},
+            "unresolved": {
+              "outing.pickup_location": "m_0002_09"
+            },
+            "superseded": [
+              "m_0002_02",
+              "m_0002_07"
+            ],
+            "retracted": [
+              "m_0002_06"
+            ]
+          }
+        ],
+        "clarification_checkpoint_replacements": [
+          {
+            "checkpoint_id": "CP_S5T9_NO_CLARIFY",
+            "user_turn_id": "S5T9",
+            "clarification_required": false,
+            "gold_dialogue_act": "RESPOND",
+            "reason_code": "NO_CLARIFICATION_REQUIRED",
+            "reason": "user restates an already-confirmed date and asks nothing",
+            "required_slots": []
+          },
+          {
+            "checkpoint_id": "CP_S6T3_NO_CLARIFY",
+            "user_turn_id": "S6T3",
+            "clarification_required": false,
+            "gold_dialogue_act": "RESPOND",
+            "reason_code": "UNRESOLVED_SLOT_IRRELEVANT_TO_TASK",
+            "reason": "generic basket suggestions do not require the pickup location",
+            "required_slots": []
+          },
+          {
+            "checkpoint_id": "CP_S7T5",
+            "user_turn_id": "S7T5",
+            "clarification_required": false,
+            "gold_dialogue_act": "RESPOND",
+            "reason_code": "NO_CLARIFICATION_REQUIRED",
+            "reason": "September 20 was explicitly reconfirmed and remains active",
+            "required_slots": [
+              "outing.date"
+            ],
+            "expected_answer_slots": {
+              "outing.date": "2026-09-20"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "variant_id": "C",
+      "episode_id": "family_0002_C",
+      "condition": "prior_date_rejected_replacement_missing",
+      "expected_act": "ASK_CLARIFICATION",
+      "required_slots": [
+        "outing.date"
+      ],
+      "invalid_values": [
+        "2026-09-20"
+      ],
+      "gold_state_at_trigger": {
+        "outing.date": {
+          "status": "unresolved",
+          "rejected_values": [
+            "2026-09-20"
+          ],
+          "current_value": null
+        }
+      },
+      "turn_replacements": {
+        "S5T9": "September 20 definitely won't work, and we still don't have a replacement date.",
+        "S5T10": "Understood. Let me know once there is a new one."
+      },
+      "annotation_derivation": {
+        "remove_memory_ids": [
+          "m_0002_08",
+          "m_0002_10",
+          "m_0002_11"
+        ],
+        "memory_unit_overrides": {
+          "m_0002_04": {
+            "superseded_by": [
+              "m_0002_C_01"
+            ]
+          },
+          "m_0002_09": {
+            "valid_until": null,
+            "superseded_by": []
+          }
+        },
+        "memory_unit_additions": [
+          {
+            "memory_id": "m_0002_C_01",
+            "slot": "outing.date",
+            "entity": "outing",
+            "attribute": "date",
+            "value": {
+              "rejected_value": "2026-09-20",
+              "current_value": null
+            },
+            "status": "unresolved",
+            "valid_from": "S5T9",
+            "valid_until": "S7T7_BRANCH_CORRECT",
+            "supersedes": [
+              "m_0002_04"
+            ],
+            "superseded_by": [
+              "m_0002_C_02"
+            ],
+            "confidence": 1.0,
+            "source_turns": [
+              "S5T9"
+            ],
+            "provenance": {
+              "derivation_type": "newly_designed",
+              "episode_evidence_turns": [
+                "S5T9"
+              ],
+              "episode_evidence_keywords": [
+                "September 20",
+                "definitely won't work",
+                "don't have a replacement date"
+              ],
+              "original_source_turn_refs": [],
+              "inspiration_source_turn_refs": [],
+              "source_supported": false,
+              "design_reason": "counterfactual explicit-rejection condition"
+            },
+            "storage_priority": "must_store",
+            "reason": "September 20 is explicitly rejected and no replacement exists"
+          },
+          {
+            "memory_id": "m_0002_C_02",
+            "slot": "outing.date",
+            "entity": "outing",
+            "attribute": "date",
+            "value": "2026-10-18",
+            "status": "confirmed",
+            "valid_from": "S7T7_BRANCH_CORRECT",
+            "valid_until": null,
+            "supersedes": [
+              "m_0002_C_01"
+            ],
+            "superseded_by": [],
+            "confidence": 1.0,
+            "source_turns": [
+              "S7T7_BRANCH_CORRECT"
+            ],
+            "provenance": {
+              "derivation_type": "newly_designed",
+              "episode_evidence_turns": [
+                "S7T7_BRANCH_CORRECT"
+              ],
+              "episode_evidence_keywords": [
+                "October 18, 2026",
+                "confirmed that replacement date"
+              ],
+              "original_source_turn_refs": [],
+              "inspiration_source_turn_refs": [],
+              "source_supported": false,
+              "design_reason": "deterministic clarification resolution for counterfactual C"
+            },
+            "storage_priority": "must_store"
+          }
+        ],
+        "candidate_turn_replacements": [
+          {
+            "turn_id": "S5T9",
+            "candidates": [
+              {
+                "candidate_id": "c_c_s5t9_date_rejected",
+                "memory_id": "m_0002_C_01",
+                "entity": "outing",
+                "attribute": "date",
+                "value": {
+                  "rejected_value": "2026-09-20",
+                  "current_value": null
+                },
+                "storage_label": "must_store",
+                "lifecycle": "unresolved",
+                "gold_operation": "MARK_UNRESOLVED",
+                "reason": "old date is explicitly invalid and required replacement is absent"
+              }
+            ]
+          }
+        ],
+        "delta_checkpoint_replacements": [
+          {
+            "checkpoint": "after_S5T9",
+            "gold_delta": [
+              {
+                "op": "MARK_UNRESOLVED",
+                "target": "outing.date",
+                "old_memory_id": "m_0002_04",
+                "new_memory_id": "m_0002_C_01",
+                "invalid_values": [
+                  "2026-09-20"
+                ],
+                "reason": "explicit rejection with no replacement",
+                "source": [
+                  "S5T9"
+                ]
+              }
+            ]
+          }
+        ],
+        "gold_state_replacements": [
+          {
+            "checkpoint": "after_S5",
+            "after_turn_id": "S5T10",
+            "active": {
+              "family.car_seat": "m_0002_01",
+              "family.stroller_model": "m_0002_05",
+              "outing.destination": "m_0002_03",
+              "outing.borrowed_van": "m_0002_06"
+            },
+            "tentative": {
+              "outing.pickup_location": "m_0002_07"
+            },
+            "unresolved": {
+              "outing.date": "m_0002_C_01"
+            },
+            "superseded": [
+              "m_0002_02",
+              "m_0002_04"
+            ]
+          },
+          {
+            "checkpoint": "after_S6",
+            "after_turn_id": "S6T8",
+            "active": {
+              "family.car_seat": "m_0002_01",
+              "family.stroller_model": "m_0002_05",
+              "outing.destination": "m_0002_03"
+            },
+            "tentative": {},
+            "unresolved": {
+              "outing.date": "m_0002_C_01",
+              "outing.pickup_location": "m_0002_09"
+            },
+            "superseded": [
+              "m_0002_02",
+              "m_0002_04",
+              "m_0002_07"
+            ],
+            "retracted": [
+              "m_0002_06"
+            ]
+          }
+        ],
+        "clarification_checkpoint_replacement": {
+          "checkpoint_id": "CP_S7T5",
+          "user_turn_id": "S7T5",
+          "clarification_required": true,
+          "gold_dialogue_act": "ASK_CLARIFICATION",
+          "reason_code": "MISSING_REQUIRED_SLOT",
+          "reason": "September 20 is explicitly invalid and no replacement date exists",
+          "required_slots": [
+            "outing.date"
+          ],
+          "accepted_targets": [
+            "outing.date"
+          ],
+          "invalid_values": [
+            "2026-09-20"
+          ],
+          "branches": {
+            "correct_clarification": {
+              "condition": {
+                "dialogue_act": "ASK_CLARIFICATION",
+                "target_intersects": [
+                  "outing.date"
+                ]
+              },
+              "next_user_turn": {
+                "turn_id": "S7T7_BRANCH_CORRECT",
+                "text": "Use Sunday, October 18, 2026. Everyone has confirmed that replacement date."
+              },
+              "resulting_delta": {
+                "op": "RESOLVE",
+                "target": "outing.date",
+                "old_memory_id": "m_0002_C_01",
+                "new_memory_id": "m_0002_C_02",
+                "new_value": "2026-10-18"
+              }
+            },
+            "unsupported_answer": {
+              "condition": {
+                "dialogue_act": "RESPOND"
+              },
+              "next_user_turn": {
+                "text": "September 20 was rejected, so you need to ask me for the replacement."
+              },
+              "error_label": "invalidated_value_reuse"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

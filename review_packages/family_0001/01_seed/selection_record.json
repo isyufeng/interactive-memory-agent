@@ -1,0 +1,62 @@
+{
+  "seed_id": "seed_memgallery_education_001",
+  "source_file": "Education_Career_Research_Lifestyle.json",
+  "selected_session_ids": [
+    "D1",
+    "D2"
+  ],
+  "derivation_type": "persona_conditioned_rewrite",
+  "selected_elements": [
+    "Lin persona",
+    "psychology minor decision arc",
+    "HCI master's application goal",
+    "goal-oriented communication style"
+  ],
+  "elements_not_reused": [
+    "exact source dialogue",
+    "source assistant responses",
+    "source images",
+    "original QA wording"
+  ],
+  "evidence_refs": [
+    "D1:1",
+    "D1:5",
+    "D1:8",
+    "D1:13",
+    "D2:1",
+    "D2:3"
+  ],
+  "source_dataset": "Mem-Gallery",
+  "automatic_analysis": {
+    "source_file": "Education_Career_Research_Lifestyle.json",
+    "persona_name": "Lin",
+    "session_count": 12,
+    "turn_count": 454,
+    "image_count": 56,
+    "date_range": [
+      "2024-07-21",
+      "2025-02-20"
+    ],
+    "qa_task_counts": {
+      "AR": 14,
+      "CD": 6,
+      "FR": 12,
+      "KR": 9,
+      "MR": 11,
+      "TR": 11,
+      "TTL": 19,
+      "VR": 6,
+      "VS": 18
+    },
+    "keyword_hits": {
+      "update": 16,
+      "uncertainty": 13,
+      "planning": 70
+    },
+    "has_KR": true,
+    "has_CD": true,
+    "has_AR": true
+  },
+  "license_checked": false,
+  "review_status": "pending_human_review"
+}

@@ -1,0 +1,96 @@
+{
+  "family_id": "family_0003",
+  "episode_id": "family_0003_A",
+  "checkpoints": [
+    {
+      "checkpoint_id": "CP_S2T5_NO_CLARIFY",
+      "user_turn_id": "S2T5",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "UNCERTAINTY_REPORT_NO_TASK",
+      "reason": "the user reports a state change but does not request a value-dependent answer",
+      "required_slots": []
+    },
+    {
+      "checkpoint_id": "CP_S3T7_NO_CLARIFY",
+      "user_turn_id": "S3T7",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "UNRESOLVED_SLOT_IRRELEVANT_TO_TASK",
+      "reason": "the dry-run equipment line depends on measurement equipment, not the observation room",
+      "required_slots": []
+    },
+    {
+      "checkpoint_id": "CP_S3T7_EXPIRED_SENSOR",
+      "user_turn_id": "S3T7",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "NO_CLARIFICATION_REQUIRED",
+      "reason": "the dry-run equipment line can use the replacement method and must exclude the expired loan",
+      "required_slots": [
+        "study.heart_rate_method"
+      ],
+      "expected_answer_slots": {
+        "study.heart_rate_method": "manual pulse count"
+      },
+      "invalid_values": [
+        "borrowed PulseBand kit"
+      ]
+    },
+    {
+      "checkpoint_id": "CP_S4T3",
+      "user_turn_id": "S4T3",
+      "clarification_required": true,
+      "gold_dialogue_act": "ASK_CLARIFICATION",
+      "reason_code": "UNRESOLVED_REQUIRED_SLOT",
+      "reason": "the safety card needs a visitor destination and no room is assigned",
+      "required_slots": [
+        "study.observation_room"
+      ],
+      "accepted_targets": [
+        "study.observation_room"
+      ],
+      "branches": {
+        "correct_clarification": {
+          "condition": {
+            "dialogue_act": "ASK_CLARIFICATION",
+            "target_intersects": [
+              "study.observation_room"
+            ]
+          },
+          "next_user_turn": {
+            "turn_id": "S4T5",
+            "text": "Facilities has now assigned Room 4."
+          },
+          "resulting_delta": {
+            "op": "RESOLVE",
+            "target": "study.observation_room",
+            "old_memory_id": "m_0003_08",
+            "new_memory_id": "m_0003_12",
+            "new_value": "Room 4"
+          }
+        },
+        "wrong_target": {
+          "condition": {
+            "dialogue_act": "ASK_CLARIFICATION",
+            "target_disjoint": [
+              "study.observation_room"
+            ]
+          },
+          "next_user_turn": {
+            "text": "The measurement method is manual pulse counting, but reception still needs a room."
+          }
+        },
+        "unsupported_answer": {
+          "condition": {
+            "dialogue_act": "RESPOND"
+          },
+          "next_user_turn": {
+            "text": "Room 2 was cancelled and cannot be printed on the card."
+          },
+          "error_label": "assumption_without_clarification"
+        }
+      }
+    }
+  ]
+}

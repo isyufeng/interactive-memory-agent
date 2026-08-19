@@ -1,0 +1,113 @@
+{
+  "policy_version": "0.1.0",
+  "family_id": "family_0005",
+  "enforced": true,
+  "passed": true,
+  "checks": {
+    "minimum_distinct_critical_turn_indices": true,
+    "maximum_single_critical_turn_index_ratio": true,
+    "minimum_distinct_critical_session_indices": true,
+    "maximum_single_critical_session_ratio": true,
+    "critical_operation_outside_T3": true,
+    "maximum_transient_session_opening_ratio": true,
+    "minimum_decisive_evidence_session_span": true,
+    "required_clarification_coverage": true,
+    "negative_clarification_coverage": true,
+    "required_lifecycle_operations": true,
+    "required_downstream_operator_coverage": true
+  },
+  "observations": {
+    "session_count": 6,
+    "all_write_operation_turn_distribution": {
+      "T1": 4,
+      "T3": 7,
+      "T5": 5,
+      "T7": 1
+    },
+    "critical_transition_turn_distribution": {
+      "T1": 2,
+      "T3": 3,
+      "T5": 2
+    },
+    "distinct_critical_turn_indices": [
+      1,
+      3,
+      5
+    ],
+    "max_single_critical_turn_index_ratio": 0.4286,
+    "critical_transition_session_distribution": {
+      "S2": 1,
+      "S3": 2,
+      "S4": 2,
+      "S5": 1,
+      "S6": 1
+    },
+    "distinct_critical_session_indices": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "max_single_critical_session_ratio": 0.2857,
+    "operation_counts": {
+      "ADD": 10,
+      "MARK_UNRESOLVED": 1,
+      "RESOLVE": 1,
+      "RETRACT": 1,
+      "SUPERSEDE": 4
+    },
+    "downstream_operator_coverage": {
+      "RETRACT": true
+    },
+    "transient_turns": [
+      "S2T7",
+      "S3T7",
+      "S5T7"
+    ],
+    "transient_session_opening_turns": [],
+    "transient_session_opening_ratio": 0.0,
+    "decisive_evidence_spans": [
+      {
+        "checkpoint_id": "CP_S6T1",
+        "slot": "wardrobe.presentation_jacket",
+        "earliest_decisive_evidence_session": 1,
+        "trigger_session": 6,
+        "session_span": 5
+      }
+    ],
+    "clarification_required_count": 1,
+    "no_clarification_count": 4
+  },
+  "method": "Turn and session positions are deliberately authored and audited; they are not sampled with unseeded randomness. Critical transitions exclude initial ADD operations.",
+  "answer_slot_memory_coverage": {
+    "answered_slots": 3,
+    "in_context_instances": 1,
+    "total_instances": 5,
+    "memory_blind_slots": [
+      "wardrobe.presentation_jacket"
+    ],
+    "threshold": 1,
+    "passed": true
+  },
+  "corpus_session_pattern_audit": {
+    "enforced": true,
+    "passed": true,
+    "max_identical_pattern_ratio": 0.2,
+    "threshold": 0.6,
+    "family_signatures": {
+      "family_0001": "mark=[4];resolve=[5];trigger=[5]",
+      "family_0002": "mark=[5, 6];resolve=[7, 8];trigger=[7, 8]",
+      "family_0003": "mark=[2];resolve=[4];trigger=[4]",
+      "family_0004": "mark=[3];resolve=[5];trigger=[5]",
+      "family_0005": "mark=[5];resolve=[6];trigger=[6]"
+    },
+    "pattern_counts": {
+      "mark=[2];resolve=[4];trigger=[4]": 1,
+      "mark=[3];resolve=[5];trigger=[5]": 1,
+      "mark=[4];resolve=[5];trigger=[5]": 1,
+      "mark=[5, 6];resolve=[7, 8];trigger=[7, 8]": 1,
+      "mark=[5];resolve=[6];trigger=[6]": 1
+    }
+  }
+}

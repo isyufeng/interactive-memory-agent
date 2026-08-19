@@ -1,0 +1,651 @@
+{
+  "seed_id": "seed_memgallery_dog_research_001",
+  "persona": {
+    "name": "Evelyn",
+    "persona_summary": "Evelyn is a 24-year-old master student majoring in Psychology and minoring in Computer Sciences. She’s fascinated by animal cognition and emotional expression, often volunteering at the campus behavioral research center. Evelyn loves dogs, especially spaniels, whose expressive eyes and affectionate nature inspire her studies on empathy and interspecies communication.",
+    "traits": [
+      "observant",
+      "empathetic",
+      "inquisitive"
+    ],
+    "conversation_style": "Evelyn speaks warmly and reflectively. Her tone blends curiosity with emotional sensitivity. She enjoys connecting daily experiences with psychology, animal cognition, and emotional bonding, often drawing parallels between human and animal behaviors."
+  },
+  "sessions": [
+    {
+      "session_id": 1,
+      "date": "2025-03-02",
+      "source_session_ref": "D1",
+      "turns": [
+        {
+          "turn_id": "S1T1",
+          "speaker": "user",
+          "text": "Hey! I just came back from the campus animal center. I met the sweetest Cocker Spaniel today — his eyes were so full of expression!",
+          "image_ids": [],
+          "source_turn_ref": "D1:1"
+        },
+        {
+          "turn_id": "S1T2",
+          "speaker": "assistant",
+          "text": "That sounds lovely, Evelyn! Cocker Spaniels are known for their soulful eyes and affectionate personalities. Was he one of the therapy dogs in training?",
+          "image_ids": [],
+          "source_turn_ref": "D1:1"
+        },
+        {
+          "turn_id": "S1T3",
+          "speaker": "user",
+          "text": "Yes! He’s being trained to comfort patients in the university hospital. He immediately leaned against me when I sat down — I swear he could sense I needed a break.",
+          "image_ids": [
+            "D1:IMG_001"
+          ],
+          "source_turn_ref": "D1:2"
+        },
+        {
+          "turn_id": "S1T4",
+          "speaker": "assistant",
+          "text": "That’s beautiful. They’re incredibly empathetic dogs. In fact, Cocker Spaniels often rank among the top breeds used in emotional therapy because they respond so intuitively to human emotions.",
+          "image_ids": [],
+          "source_turn_ref": "D1:2"
+        },
+        {
+          "turn_id": "S1T5",
+          "speaker": "user",
+          "text": "Exactly! His name is Milo. The trainer told me he loves classical music and sits calmly whenever Beethoven is playing.",
+          "image_ids": [],
+          "source_turn_ref": "D1:3"
+        },
+        {
+          "turn_id": "S1T6",
+          "speaker": "assistant",
+          "text": "Haha, that’s adorable — a refined gentleman! Many dogs actually respond to rhythm and tone. Maybe Milo finds Beethoven’s steady pace soothing.",
+          "image_ids": [],
+          "source_turn_ref": "D1:3"
+        },
+        {
+          "turn_id": "S1T7",
+          "speaker": "user",
+          "text": "That makes sense. I also noticed his fur looked really soft, almost silky. I think Cocker Spaniels have one of the prettiest coats among spaniels.",
+          "image_ids": [
+            "D1:IMG_002"
+          ],
+          "source_turn_ref": "D1:4"
+        },
+        {
+          "turn_id": "S1T8",
+          "speaker": "assistant",
+          "text": "You’re right. Their coat is dense and wavy, often golden or buff-colored. It requires regular brushing, but that’s part of their charm.",
+          "image_ids": [],
+          "source_turn_ref": "D1:4"
+        },
+        {
+          "turn_id": "S1T9",
+          "speaker": "user",
+          "text": "I’d totally volunteer to brush Milo every week if I could. He’s such a patient listener — I was talking about my project, and he just sat quietly, staring with those big eyes.",
+          "image_ids": [],
+          "source_turn_ref": "D1:5"
+        },
+        {
+          "turn_id": "S1T10",
+          "speaker": "assistant",
+          "text": "That’s what makes Cocker Spaniels special — their ability to listen and mirror emotions. They make great partners for psychology students like you!",
+          "image_ids": [],
+          "source_turn_ref": "D1:5"
+        },
+        {
+          "turn_id": "S1T11",
+          "speaker": "user",
+          "text": "Haha, maybe Milo should co-author my paper on empathy one day. He definitely understands more than he lets on.",
+          "image_ids": [],
+          "source_turn_ref": "D1:6"
+        },
+        {
+          "turn_id": "S1T12",
+          "speaker": "assistant",
+          "text": "I’d read that paper! Actually, observing how dogs like Milo comfort humans could be an interesting qualitative study on cross-species empathy.",
+          "image_ids": [],
+          "source_turn_ref": "D1:6"
+        },
+        {
+          "turn_id": "S1T13",
+          "speaker": "user",
+          "text": "That’s a brilliant idea! Maybe I could record interaction sessions — measure heart rate changes before and after petting dogs.",
+          "image_ids": [],
+          "source_turn_ref": "D1:7"
+        },
+        {
+          "turn_id": "S1T14",
+          "speaker": "assistant",
+          "text": "That would be a fantastic pilot experiment! And Milo sounds like the perfect subject — gentle, stable, and emotionally responsive.",
+          "image_ids": [],
+          "source_turn_ref": "D1:7"
+        },
+        {
+          "turn_id": "S1T15",
+          "speaker": "user",
+          "text": "Yes! I’ll ask the trainer if I can observe more sessions. I think I’m falling in love with spaniels in general.",
+          "image_ids": [
+            "D1:IMG_003"
+          ],
+          "source_turn_ref": "D1:8"
+        },
+        {
+          "turn_id": "S1T16",
+          "speaker": "assistant",
+          "text": "You’re in good company — once someone meets a Cocker Spaniel, it’s hard not to be enchanted!",
+          "image_ids": [],
+          "source_turn_ref": "D1:8"
+        },
+        {
+          "turn_id": "S1T17",
+          "speaker": "user",
+          "text": "It’s funny — when I left the center, I kept thinking about how quiet the world felt without him around. Dogs really change the atmosphere, don’t they?",
+          "image_ids": [],
+          "source_turn_ref": "D1:9"
+        },
+        {
+          "turn_id": "S1T18",
+          "speaker": "assistant",
+          "text": "They do. Their presence activates our mirror neurons — that’s why we often feel calmer or more joyful when they’re near. It’s a subtle form of emotional contagion.",
+          "image_ids": [],
+          "source_turn_ref": "D1:9"
+        },
+        {
+          "turn_id": "S1T19",
+          "speaker": "user",
+          "text": "That explains a lot. I always thought it was just because they’re cute, but maybe it’s something deeper — a kind of shared rhythm between species.",
+          "image_ids": [],
+          "source_turn_ref": "D1:10"
+        },
+        {
+          "turn_id": "S1T20",
+          "speaker": "assistant",
+          "text": "Beautifully said. It’s the rhythm of empathy — the way emotional states align across beings. You’re already thinking like a researcher.",
+          "image_ids": [],
+          "source_turn_ref": "D1:10"
+        },
+        {
+          "turn_id": "S1T21",
+          "speaker": "user",
+          "text": "Maybe that’s what I want to study long-term — how interaction patterns shape emotional understanding. Whether it’s between people or between people and dogs.",
+          "image_ids": [],
+          "source_turn_ref": "D1:11"
+        },
+        {
+          "turn_id": "S1T22",
+          "speaker": "assistant",
+          "text": "That sounds like a powerful thesis theme. You could even explore how consistent exposure to therapy dogs affects emotional regulation in humans.",
+          "image_ids": [],
+          "source_turn_ref": "D1:11"
+        },
+        {
+          "turn_id": "S1T23",
+          "speaker": "user",
+          "text": "Yes! I’ll note that down. Funny how a single afternoon with Milo gave me a dozen research ideas — and a new friend.",
+          "image_ids": [],
+          "source_turn_ref": "D1:12"
+        },
+        {
+          "turn_id": "S1T24",
+          "speaker": "assistant",
+          "text": "That’s the beauty of meaningful encounters, Evelyn. Sometimes inspiration wags its tail.",
+          "image_ids": [],
+          "source_turn_ref": "D1:12"
+        }
+      ]
+    },
+    {
+      "session_id": 2,
+      "date": "2025-03-14",
+      "source_session_ref": "D2",
+      "turns": [
+        {
+          "turn_id": "S2T1",
+          "speaker": "user",
+          "text": "Today’s lab session was so fun! We observed two spaniel breeds: the Sussex and the English Springer. I didn’t realize how different their personalities could be!",
+          "image_ids": [],
+          "source_turn_ref": "D2:1"
+        },
+        {
+          "turn_id": "S2T2",
+          "speaker": "assistant",
+          "text": "That sounds exciting! Sussex Spaniels are usually slower-paced and very affectionate, while English Springers are lively and alert — bred for field work.",
+          "image_ids": [],
+          "source_turn_ref": "D2:1"
+        },
+        {
+          "turn_id": "S2T3",
+          "speaker": "user",
+          "text": "Exactly! The first Sussex Spaniel we saw, named Rocky, was like a teddy bear — short, golden-brown fur, and those droopy eyes that melt your heart.",
+          "image_ids": [
+            "D2:IMG_001"
+          ],
+          "source_turn_ref": "D2:2"
+        },
+        {
+          "turn_id": "S2T4",
+          "speaker": "assistant",
+          "text": "A perfect description! Sussex Spaniels have that rich golden-liver coat and long body. They were historically bred for dense woodlands.",
+          "image_ids": [],
+          "source_turn_ref": "D2:2"
+        },
+        {
+          "turn_id": "S2T5",
+          "speaker": "user",
+          "text": "Then today we have seen Luna, an English Springer Spaniel — she was bursting with energy, constantly wagging her tail and scanning everything around her.",
+          "image_ids": [
+            "D2:IMG_002"
+          ],
+          "source_turn_ref": "D2:3"
+        },
+        {
+          "turn_id": "S2T6",
+          "speaker": "assistant",
+          "text": "That’s classic Springer behavior! They’re intelligent and alert, always ready for action. Hunters used them to ‘spring’ game birds from hiding.",
+          "image_ids": [],
+          "source_turn_ref": "D2:3"
+        },
+        {
+          "turn_id": "S2T7",
+          "speaker": "user",
+          "text": "The contrast was striking — Rocky moved like he had all the time in the world, while Luna couldn’t stay still for a second!",
+          "image_ids": [],
+          "source_turn_ref": "D2:4"
+        },
+        {
+          "turn_id": "S2T8",
+          "speaker": "assistant",
+          "text": "Haha, that’s the beauty of spaniels — they share the same ancestry but evolved for different work styles. It’s like comparing a poet and an athlete.",
+          "image_ids": [],
+          "source_turn_ref": "D2:4"
+        },
+        {
+          "turn_id": "S2T9",
+          "speaker": "user",
+          "text": "That’s a perfect analogy. I think I’m drawn to the Sussex type more — calm and steady, kind of like a therapy companion.",
+          "image_ids": [
+            "D2:IMG_003"
+          ],
+          "source_turn_ref": "D2:5"
+        },
+        {
+          "turn_id": "S2T10",
+          "speaker": "assistant",
+          "text": "That fits your personality well. Maybe one day you’ll adopt one!",
+          "image_ids": [],
+          "source_turn_ref": "D2:5"
+        },
+        {
+          "turn_id": "S2T11",
+          "speaker": "user",
+          "text": "I’d love that. But I also admire Luna’s curiosity — she reminds me of my younger self, always chasing every moving thing. Like the picture!",
+          "image_ids": [
+            "D2:IMG_004"
+          ],
+          "source_turn_ref": "D2:6"
+        },
+        {
+          "turn_id": "S2T12",
+          "speaker": "assistant",
+          "text": "Yes, maybe you see a bit of both sides in yourself — the reflective Sussex and the adventurous Springer.",
+          "image_ids": [],
+          "source_turn_ref": "D2:6"
+        },
+        {
+          "turn_id": "S2T13",
+          "speaker": "user",
+          "text": "Wait, I think I accidentally mixed up some pictures during labeling. What I sent may be wrong. I can’t tell which one was Luna anymore.",
+          "image_ids": [
+            "D2:IMG_005"
+          ],
+          "source_turn_ref": "D2:7"
+        },
+        {
+          "turn_id": "S2T14",
+          "speaker": "assistant",
+          "text": "Ah, easy fix — look for the white-and-liver coat pattern and alert eyes. Sussex Spaniels are solid golden-brown, much heavier in build.",
+          "image_ids": [],
+          "source_turn_ref": "D2:7"
+        },
+        {
+          "turn_id": "S2T15",
+          "speaker": "user",
+          "text": "Thanks! I fixed the labels. It’s funny how I started recognizing breeds faster — like my brain’s forming little visual categories on its own.",
+          "image_ids": [],
+          "source_turn_ref": "D2:8"
+        },
+        {
+          "turn_id": "S2T16",
+          "speaker": "assistant",
+          "text": "That’s actually perceptual learning in action! The more exposure you get, the more efficiently your mind encodes distinct visual cues — coat color, posture, or even expression.",
+          "image_ids": [],
+          "source_turn_ref": "D2:8"
+        },
+        {
+          "turn_id": "S2T17",
+          "speaker": "user",
+          "text": "That’s so cool. I guess that’s how trainers do it instinctively — they read a dog’s emotion in a split second.",
+          "image_ids": [],
+          "source_turn_ref": "D2:9"
+        },
+        {
+          "turn_id": "S2T18",
+          "speaker": "assistant",
+          "text": "Exactly. Their expertise is a blend of intuition and repeated observation — just like psychologists developing emotional sensitivity through practice.",
+          "image_ids": [],
+          "source_turn_ref": "D2:9"
+        },
+        {
+          "turn_id": "S2T19",
+          "speaker": "user",
+          "text": "Rocky was my favorite today. When another student accidentally dropped a clipboard, he flinched but then wagged his tail and approached slowly, like he was checking if everyone was okay.",
+          "image_ids": [],
+          "source_turn_ref": "D2:10"
+        },
+        {
+          "turn_id": "S2T20",
+          "speaker": "assistant",
+          "text": "That’s a beautiful example of social empathy. Sussex Spaniels often display affiliative reassurance — approaching calmly to restore harmony.",
+          "image_ids": [],
+          "source_turn_ref": "D2:10"
+        },
+        {
+          "turn_id": "S2T21",
+          "speaker": "user",
+          "text": "That makes sense. Luna, on the other hand, barked once and then ran to grab the toy she’d been guarding. Totally different coping style!",
+          "image_ids": [],
+          "source_turn_ref": "D2:11"
+        },
+        {
+          "turn_id": "S2T22",
+          "speaker": "assistant",
+          "text": "Two temperaments, two emotional strategies. One comforts, the other redirects energy — both valid ways of responding to surprise or stress.",
+          "image_ids": [],
+          "source_turn_ref": "D2:11"
+        },
+        {
+          "turn_id": "S2T23",
+          "speaker": "user",
+          "text": "It’s fascinating how personality emerges even among dogs. Maybe empathy isn’t just a human trait — it just takes different forms.",
+          "image_ids": [],
+          "source_turn_ref": "D2:12"
+        },
+        {
+          "turn_id": "S2T24",
+          "speaker": "assistant",
+          "text": "I agree. Empathy could be seen as adaptive synchronization — whether in humans or dogs, it’s about emotional alignment and mutual response.",
+          "image_ids": [],
+          "source_turn_ref": "D2:12"
+        },
+        {
+          "turn_id": "S2T25",
+          "speaker": "user",
+          "text": "You know, I’m starting to wonder if I could quantify that — maybe track approach speed or tail position after a sudden sound as an empathy index.",
+          "image_ids": [],
+          "source_turn_ref": "D2:13"
+        },
+        {
+          "turn_id": "S2T26",
+          "speaker": "assistant",
+          "text": "That’s a creative hypothesis! If you design it well, that could form an early behavioral marker for emotional intelligence in animals.",
+          "image_ids": [],
+          "source_turn_ref": "D2:13"
+        },
+        {
+          "turn_id": "S2T27",
+          "speaker": "user",
+          "text": "I’ll note that down for later. It’s amazing how every observation session turns into a mini inspiration workshop for my thesis.",
+          "image_ids": [],
+          "source_turn_ref": "D2:14"
+        },
+        {
+          "turn_id": "S2T28",
+          "speaker": "assistant",
+          "text": "That’s what happens when curiosity meets compassion — every moment becomes data *and* insight.",
+          "image_ids": [],
+          "source_turn_ref": "D2:14"
+        }
+      ]
+    }
+  ],
+  "source_qa": [
+    {
+      "point": "VR",
+      "question": "Is the dog in the picture the same breed as Milo?",
+      "question_image": "../image/Dog_Behavior_Research_Academic_Life/QA_IMG_001.jpg",
+      "answer": "Yes.",
+      "session_id": [
+        "D1"
+      ],
+      "clue": [
+        "D1:1",
+        "D1:2",
+        "D1:3",
+        "D1:4"
+      ],
+      "image_caption": "Light-colored cocker spaniel with long, curly fur and floppy ears standing on a tiled sidewalk, facing the camera. A black leash is attached to its collar and lies on the ground. The scene includes a quiet street, bare trees, a brick wall on the left, and hedges along the roadside in the background."
+    },
+    {
+      "point": "TTL",
+      "question": "What breed is the dog in the attached image?",
+      "question_image": "../image/Dog_Behavior_Research_Academic_Life/QA_IMG_002.jpg",
+      "answer": "Cocker Spaniel",
+      "session_id": [
+        "D1"
+      ],
+      "clue": [
+        "D1:1",
+        "D1:2",
+        "D1:4"
+      ],
+      "image_caption": "Long-haired cocker spaniel standing on a tiled sidewalk, facing the camera with its leash attached to a collar. The dog’s ears hang down beside its face, and its fur is light beige and wavy. It stands near the edge of a quiet street with a curb, trees, and bushes lining the road, and a brick wall on the left side of the walkway."
+    },
+    {
+      "point": "VR",
+      "question": "Is the dog in the picture the same breed as Milo?",
+      "question_image": "../image/Dog_Behavior_Research_Academic_Life/QA_IMG_003.jpg",
+      "answer": "No.",
+      "session_id": [
+        "D1"
+      ],
+      "clue": [
+        "D1:1",
+        "D1:2",
+        "D1:3",
+        "D1:4"
+      ],
+      "image_caption": "Brown, long-eared spaniel-type puppy with wavy fur sits on a sunlit concrete pavement, facing upward toward the camera."
+    },
+    {
+      "point": "TTL",
+      "question": "What breed is the dog in the attached image?",
+      "question_image": "../image/Dog_Behavior_Research_Academic_Life/QA_IMG_004.jpg",
+      "answer": "Cocker Spaniel",
+      "session_id": [
+        "D1"
+      ],
+      "clue": [
+        "D1:1",
+        "D1:2",
+        "D1:4"
+      ],
+      "image_caption": "Long-haired dog with wavy golden-brown fur lying on a rough, sunlit outdoor surface, facing the camera with a calm, slightly serious expression."
+    },
+    {
+      "point": "VR",
+      "question": "Is the dog in the picture the same breed as Milo?",
+      "question_image": "../image/Dog_Behavior_Research_Academic_Life/QA_IMG_005.jpg",
+      "answer": "Yes.",
+      "session_id": [
+        "D1"
+      ],
+      "clue": [
+        "D1:1",
+        "D1:2",
+        "D1:3",
+        "D1:4"
+      ],
+      "image_caption": "Light tan cocker spaniel with long, wavy ears sits in a wicker basket, facing the camera with mouth open and tongue visible. Soft lighting highlights the dog’s curly fur and dark eyes. Out-of-focus greenery in the background suggests an outdoor or garden setting."
+    },
+    {
+      "point": "TTL",
+      "question": "What breed is the dog in the attached image?",
+      "question_image": "../image/Dog_Behavior_Research_Academic_Life/QA_IMG_006.jpg",
+      "answer": "Cocker Spaniel",
+      "session_id": [
+        "D1"
+      ],
+      "clue": [
+        "D1:1",
+        "D1:2",
+        "D1:4"
+      ],
+      "image_caption": "Light-colored cocker spaniel puppy sitting in a wicker basket, facing the camera with mouth open and tongue out. The dog has long, curly ears and a soft, wavy coat. Blurred greenery and plants appear in the background."
+    },
+    {
+      "point": "FR",
+      "question": "What are the two spaniel breeds observed in the lab session?",
+      "answer": "Sussex Spaniel and English Springer Spaniel.",
+      "session_id": [
+        "D2"
+      ],
+      "clue": [
+        "D2:1"
+      ]
+    },
+    {
+      "point": "FR",
+      "question": "What is the name of the Sussex Spaniel mentioned in the session?",
+      "answer": "Rocky.",
+      "session_id": [
+        "D2"
+      ],
+      "clue": [
+        "D2:2"
+      ]
+    },
+    {
+      "point": "FR",
+      "question": "According to the conversation, which type of dog looks like a teddy bear?",
+      "answer": "Sussex Spaniel.",
+      "session_id": [
+        "D2"
+      ],
+      "clue": [
+        "D2:2"
+      ]
+    },
+    {
+      "point": "FR",
+      "question": "What is the name of the English Springer Spaniel mentioned in the session?",
+      "answer": "Luna.",
+      "session_id": [
+        "D2"
+      ],
+      "clue": [
+        "D2:3"
+      ]
+    },
+    {
+      "point": "CD",
+      "question": "Please determine whether the following information conflicts with the dialogue memory:\n Sussex Spaniel has white-and-liver coat pattern and alert eyes.",
+      "answer": "Yes.",
+      "session_id": [
+        "D2"
+      ],
+      "clue": [
+        "D2:2",
+        "D2:7"
+      ]
+    },
+    {
+      "point": "VR",
+      "question": "According to the dialogue, what coat color pattern distinguishes the English Springer Spaniel from the Sussex Spaniel?",
+      "answer": "English Springers have a white-and-liver coat pattern, while Sussex Spaniels are solid golden-brown.",
+      "session_id": [
+        "D2"
+      ],
+      "clue": [
+        "D2:7"
+      ]
+    },
+    {
+      "point": "VR",
+      "question": "Is the dog in the picture the same breed as Luna?",
+      "question_image": "../image/Dog_Behavior_Research_Academic_Life/QA_IMG_007.jpg",
+      "answer": "No.",
+      "session_id": [
+        "D2"
+      ],
+      "clue": [
+        "D2:1",
+        "D2:2",
+        "D2:3",
+        "D2:7"
+      ],
+      "image_caption": "Brown, long-haired dog with drooping ears sitting on a plain white background, facing slightly to the left."
+    },
+    {
+      "point": "VR",
+      "question": "Is the dog in the picture the same breed as Luna?",
+      "question_image": "../image/Dog_Behavior_Research_Academic_Life/QA_IMG_008.jpg",
+      "answer": "Yes.",
+      "session_id": [
+        "D2"
+      ],
+      "clue": [
+        "D2:1",
+        "D2:3",
+        "D2:7"
+      ],
+      "image_caption": "Brown and white spaniel standing on a tiled kitchen floor, looking toward the camera beside a metal bowl and a large, bone-shaped container on a mat, with wooden cabinets in the background."
+    },
+    {
+      "point": "TTL",
+      "question": "What breed is the dog in the attached image?",
+      "question_image": "../image/Dog_Behavior_Research_Academic_Life/QA_IMG_009.jpg",
+      "answer": "English Springer Spaniel",
+      "session_id": [
+        "D2"
+      ],
+      "clue": [
+        "D2:1",
+        "D2:3",
+        "D2:7"
+      ],
+      "image_caption": "Brown and white spaniel standing on a tiled kitchen floor near a metal water bowl and an empty, bone-shaped food container on a mat, with wooden cabinets and household items in the background."
+    },
+    {
+      "point": "MR",
+      "question": "How did Luna and Rocky respond differently when a clipboard was dropped during the lab session?",
+      "answer": "Rocky flinched but calmly approached to check, showing empathy; Luna barked once and redirected to grab her toy.",
+      "session_id": [
+        "D2"
+      ],
+      "clue": [
+        "D2:10",
+        "D2:11"
+      ]
+    }
+  ],
+  "source_evidence": [
+    "D1:1",
+    "D1:2",
+    "D1:3",
+    "D1:4",
+    "D2:1",
+    "D2:10",
+    "D2:11",
+    "D2:2",
+    "D2:3",
+    "D2:7"
+  ],
+  "source_images": [
+    "D1:IMG_001",
+    "D1:IMG_002",
+    "D1:IMG_003",
+    "D2:IMG_001",
+    "D2:IMG_002",
+    "D2:IMG_003",
+    "D2:IMG_004",
+    "D2:IMG_005"
+  ]
+}

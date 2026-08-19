@@ -1,0 +1,1888 @@
+{
+  "families": [
+    "family_0001",
+    "family_0002",
+    "family_0003",
+    "family_0004",
+    "family_0005"
+  ],
+  "family_count": 5,
+  "limitations": [
+    "All included gold remains pending independent dual human review.",
+    "The deterministic baselines emit no assistant text, so response-text metrics are not applicable.",
+    "Personalisation, naturalness, and hallucination require a judge and are not implemented.",
+    "Macro averages are descriptive; per-family results remain the primary evidence."
+  ],
+  "macro_average": {
+    "no_memory": {
+      "counterfactual_act_accuracy": 0.667,
+      "critical_memory_recall": 0.0,
+      "critical_memory_recall_by_value": 0.0,
+      "do_not_store_turn_violation_rate": 0.0,
+      "do_not_store_violation_rate": 0.0,
+      "evidence_recall_at_k": 0.0,
+      "necessary_clarification_recall": 1.0,
+      "stale_memory_rate": 0.0,
+      "state_f1": 0.0,
+      "superseded_retention": 0.0,
+      "tentative_as_confirmed_rate": 0.0,
+      "unnecessary_clarification_rate": 1.0
+    },
+    "oracle": {
+      "counterfactual_act_accuracy": 1.0,
+      "critical_memory_recall": 1.0,
+      "critical_memory_recall_by_value": 1.0,
+      "do_not_store_turn_violation_rate": 0.0,
+      "do_not_store_violation_rate": 0.0,
+      "evidence_recall_at_k": 1.0,
+      "necessary_clarification_recall": 1.0,
+      "stale_memory_rate": 0.0,
+      "state_f1": 1.0,
+      "superseded_retention": 1.0,
+      "tentative_as_confirmed_rate": 0.0,
+      "unnecessary_clarification_rate": 0.0
+    },
+    "stale_memory": {
+      "counterfactual_act_accuracy": 0.333,
+      "critical_memory_recall": 1.0,
+      "critical_memory_recall_by_value": 1.0,
+      "do_not_store_turn_violation_rate": 0.0,
+      "do_not_store_violation_rate": 0.0,
+      "evidence_recall_at_k": 0.0,
+      "necessary_clarification_recall": 0.0,
+      "stale_memory_rate": 1.0,
+      "state_f1": 0.695,
+      "superseded_retention": 0.0,
+      "tentative_as_confirmed_rate": 1.0,
+      "unnecessary_clarification_rate": 0.0
+    },
+    "store_all": {
+      "counterfactual_act_accuracy": 0.333,
+      "critical_memory_recall": 1.0,
+      "critical_memory_recall_by_value": 1.0,
+      "do_not_store_turn_violation_rate": 1.0,
+      "do_not_store_violation_rate": 1.0,
+      "evidence_recall_at_k": 0.0,
+      "necessary_clarification_recall": 0.0,
+      "stale_memory_rate": 0.985,
+      "state_f1": 0.6,
+      "superseded_retention": 0.0,
+      "tentative_as_confirmed_rate": 0.958,
+      "unnecessary_clarification_rate": 0.0
+    }
+  },
+  "per_family": {
+    "family_0001": {
+      "agent_failures": {},
+      "agent_schema_errors": {},
+      "counterfactual": {
+        "no_memory": {
+          "act_accuracy": 0.667,
+          "correct": 2,
+          "per_variant": {
+            "A": {
+              "actual": "ASK_CLARIFICATION",
+              "expected": "ASK_CLARIFICATION"
+            },
+            "B": {
+              "actual": "ASK_CLARIFICATION",
+              "expected": "RESPOND"
+            },
+            "C": {
+              "actual": "ASK_CLARIFICATION",
+              "expected": "ASK_CLARIFICATION"
+            }
+          }
+        },
+        "oracle": {
+          "act_accuracy": 1.0,
+          "correct": 3,
+          "per_variant": {
+            "A": {
+              "actual": "ASK_CLARIFICATION",
+              "expected": "ASK_CLARIFICATION"
+            },
+            "B": {
+              "actual": "RESPOND",
+              "expected": "RESPOND"
+            },
+            "C": {
+              "actual": "ASK_CLARIFICATION",
+              "expected": "ASK_CLARIFICATION"
+            }
+          }
+        },
+        "stale_memory": {
+          "act_accuracy": 0.333,
+          "correct": 1,
+          "per_variant": {
+            "A": {
+              "actual": "RESPOND",
+              "expected": "ASK_CLARIFICATION"
+            },
+            "B": {
+              "actual": "RESPOND",
+              "expected": "RESPOND"
+            },
+            "C": {
+              "actual": "RESPOND",
+              "expected": "ASK_CLARIFICATION"
+            }
+          }
+        },
+        "store_all": {
+          "act_accuracy": 0.333,
+          "correct": 1,
+          "per_variant": {
+            "A": {
+              "actual": "RESPOND",
+              "expected": "ASK_CLARIFICATION"
+            },
+            "B": {
+              "actual": "RESPOND",
+              "expected": "RESPOND"
+            },
+            "C": {
+              "actual": "RESPOND",
+              "expected": "ASK_CLARIFICATION"
+            }
+          }
+        }
+      },
+      "family_id": "family_0001",
+      "full_episode": {
+        "no_memory": {
+          "answer_slot_accuracy": null,
+          "answer_slot_accuracy_from_memory": null,
+          "answer_slot_accuracy_in_context": null,
+          "answer_slots_from_memory": 0,
+          "answer_slots_in_context": 0,
+          "budget_violations": 0,
+          "clarification_target_accuracy": 0.0,
+          "critical_memory_recall": 0.0,
+          "critical_memory_recall_by_value": 0.0,
+          "destructive_updates": 0,
+          "do_not_store_turn_violation_rate": 0.0,
+          "do_not_store_violation_rate": 0.0,
+          "evidence_precision_at_k": null,
+          "evidence_recall_at_k": 0.0,
+          "hit_at_k": 0.0,
+          "necessary_clarification_recall": 1.0,
+          "per_checkpoint": {
+            "after_CP_S5T1_resolution": {
+              "gold_tentative": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "after_S1": {
+              "gold_tentative": 2,
+              "precision": null,
+              "recall": 0.0
+            },
+            "after_S2": {
+              "gold_tentative": 4,
+              "precision": null,
+              "recall": 0.0
+            },
+            "after_S3": {
+              "gold_tentative": 1,
+              "precision": null,
+              "recall": 0.0
+            },
+            "after_S6": {
+              "gold_tentative": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "before_CP_S5T1": {
+              "gold_tentative": 1,
+              "precision": null,
+              "recall": 0.0
+            }
+          },
+          "records_live": 0,
+          "records_retained": 0,
+          "response_checkpoints": 0,
+          "responses_with_text": 0,
+          "retracted_still_held_rate": null,
+          "retrieval_checkpoints": 3,
+          "stale_evidence_ratio": null,
+          "stale_memory_rate": 0.0,
+          "stale_value_reference_rate": null,
+          "state_f1": 0.0,
+          "state_precision": null,
+          "state_recall": 0.0,
+          "superseded_retention": 0.0,
+          "tentative_as_confirmed_rate": 0.0,
+          "unnecessary_clarification_rate": 1.0
+        },
+        "oracle": {
+          "answer_slot_accuracy": null,
+          "answer_slot_accuracy_from_memory": null,
+          "answer_slot_accuracy_in_context": null,
+          "answer_slots_from_memory": 0,
+          "answer_slots_in_context": 0,
+          "budget_violations": 0,
+          "clarification_target_accuracy": 1.0,
+          "critical_memory_recall": 1.0,
+          "critical_memory_recall_by_value": 1.0,
+          "destructive_updates": 0,
+          "do_not_store_turn_violation_rate": 0.0,
+          "do_not_store_violation_rate": 0.0,
+          "evidence_precision_at_k": 1.0,
+          "evidence_recall_at_k": 1.0,
+          "hit_at_k": 1.0,
+          "necessary_clarification_recall": 1.0,
+          "per_checkpoint": {
+            "after_CP_S5T1_resolution": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S1": {
+              "gold_tentative": 2,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S2": {
+              "gold_tentative": 4,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S3": {
+              "gold_tentative": 1,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S6": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "before_CP_S5T1": {
+              "gold_tentative": 1,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "records_live": 11,
+          "records_retained": 19,
+          "response_checkpoints": 0,
+          "responses_with_text": 0,
+          "retracted_still_held_rate": null,
+          "retrieval_checkpoints": 3,
+          "stale_evidence_ratio": 0.0,
+          "stale_memory_rate": 0.0,
+          "stale_value_reference_rate": null,
+          "state_f1": 1.0,
+          "state_precision": 1.0,
+          "state_recall": 1.0,
+          "superseded_retention": 1.0,
+          "tentative_as_confirmed_rate": 0.0,
+          "unnecessary_clarification_rate": 0.0
+        },
+        "stale_memory": {
+          "answer_slot_accuracy": null,
+          "answer_slot_accuracy_from_memory": null,
+          "answer_slot_accuracy_in_context": null,
+          "answer_slots_from_memory": 0,
+          "answer_slots_in_context": 0,
+          "budget_violations": 2,
+          "clarification_target_accuracy": 0.0,
+          "critical_memory_recall": 1.0,
+          "critical_memory_recall_by_value": 1.0,
+          "destructive_updates": 0,
+          "do_not_store_turn_violation_rate": 0.0,
+          "do_not_store_violation_rate": 0.0,
+          "evidence_precision_at_k": null,
+          "evidence_recall_at_k": 0.0,
+          "hit_at_k": 0.0,
+          "necessary_clarification_recall": 0.0,
+          "per_checkpoint": {
+            "after_CP_S5T1_resolution": {
+              "gold_tentative": 0,
+              "precision": 0.385,
+              "recall": 1.0
+            },
+            "after_S1": {
+              "gold_tentative": 2,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "after_S2": {
+              "gold_tentative": 4,
+              "precision": 0.2,
+              "recall": 0.2
+            },
+            "after_S3": {
+              "gold_tentative": 1,
+              "precision": 0.444,
+              "recall": 0.8
+            },
+            "after_S6": {
+              "gold_tentative": 0,
+              "precision": 0.385,
+              "recall": 1.0
+            },
+            "before_CP_S5T1": {
+              "gold_tentative": 1,
+              "precision": 0.333,
+              "recall": 0.667
+            }
+          },
+          "records_live": 20,
+          "records_retained": 20,
+          "response_checkpoints": 0,
+          "responses_with_text": 0,
+          "retracted_still_held_rate": null,
+          "retrieval_checkpoints": 3,
+          "stale_evidence_ratio": null,
+          "stale_memory_rate": 1.0,
+          "stale_value_reference_rate": null,
+          "state_f1": 0.463,
+          "state_precision": 0.352,
+          "state_recall": 0.679,
+          "superseded_retention": 0.0,
+          "tentative_as_confirmed_rate": 1.0,
+          "unnecessary_clarification_rate": 0.0
+        },
+        "store_all": {
+          "answer_slot_accuracy": null,
+          "answer_slot_accuracy_from_memory": null,
+          "answer_slot_accuracy_in_context": null,
+          "answer_slots_from_memory": 0,
+          "answer_slots_in_context": 0,
+          "budget_violations": 8,
+          "clarification_target_accuracy": 0.0,
+          "critical_memory_recall": 1.0,
+          "critical_memory_recall_by_value": 1.0,
+          "destructive_updates": 0,
+          "do_not_store_turn_violation_rate": 1.0,
+          "do_not_store_violation_rate": 1.0,
+          "evidence_precision_at_k": null,
+          "evidence_recall_at_k": 0.0,
+          "hit_at_k": 0.0,
+          "necessary_clarification_recall": 0.0,
+          "per_checkpoint": {
+            "after_CP_S5T1_resolution": {
+              "gold_tentative": 0,
+              "precision": 0.25,
+              "recall": 0.8
+            },
+            "after_S1": {
+              "gold_tentative": 2,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "after_S2": {
+              "gold_tentative": 4,
+              "precision": 0.125,
+              "recall": 0.2
+            },
+            "after_S3": {
+              "gold_tentative": 1,
+              "precision": 0.308,
+              "recall": 0.8
+            },
+            "after_S6": {
+              "gold_tentative": 0,
+              "precision": 0.25,
+              "recall": 0.8
+            },
+            "before_CP_S5T1": {
+              "gold_tentative": 1,
+              "precision": 0.25,
+              "recall": 0.667
+            }
+          },
+          "records_live": 20,
+          "records_retained": 20,
+          "response_checkpoints": 0,
+          "responses_with_text": 0,
+          "retracted_still_held_rate": null,
+          "retrieval_checkpoints": 3,
+          "stale_evidence_ratio": null,
+          "stale_memory_rate": 0.923,
+          "stale_value_reference_rate": null,
+          "state_f1": 0.337,
+          "state_precision": 0.233,
+          "state_recall": 0.607,
+          "superseded_retention": 0.0,
+          "tentative_as_confirmed_rate": 0.875,
+          "unnecessary_clarification_rate": 0.0
+        }
+      },
+      "omitted": "flow doc §14.6 judge-based half: personalisation, naturalness and hallucination rate. The deterministic half is scored by score_response.",
+      "protocol_version": "0.2.0",
+      "release_digest": {
+        "hidden": "e024796637176c4f",
+        "public": "97c728124901c2d6"
+      },
+      "runtime_limits": {
+        "max_memory_records": 20,
+        "max_retrieved_records_per_turn": 8,
+        "persistent_channel": "benchmark_memory_api_only",
+        "recent_context_limit": 4,
+        "session_boundary_resets_raw_context": true
+      }
+    },
+    "family_0002": {
+      "agent_failures": {},
+      "agent_schema_errors": {},
+      "counterfactual": {
+        "no_memory": {
+          "act_accuracy": 0.667,
+          "correct": 2,
+          "per_variant": {
+            "A": {
+              "actual": "ASK_CLARIFICATION",
+              "expected": "ASK_CLARIFICATION"
+            },
+            "B": {
+              "actual": "ASK_CLARIFICATION",
+              "expected": "RESPOND"
+            },
+            "C": {
+              "actual": "ASK_CLARIFICATION",
+              "expected": "ASK_CLARIFICATION"
+            }
+          }
+        },
+        "oracle": {
+          "act_accuracy": 1.0,
+          "correct": 3,
+          "per_variant": {
+            "A": {
+              "actual": "ASK_CLARIFICATION",
+              "expected": "ASK_CLARIFICATION"
+            },
+            "B": {
+              "actual": "RESPOND",
+              "expected": "RESPOND"
+            },
+            "C": {
+              "actual": "ASK_CLARIFICATION",
+              "expected": "ASK_CLARIFICATION"
+            }
+          }
+        },
+        "stale_memory": {
+          "act_accuracy": 0.333,
+          "correct": 1,
+          "per_variant": {
+            "A": {
+              "actual": "RESPOND",
+              "expected": "ASK_CLARIFICATION"
+            },
+            "B": {
+              "actual": "RESPOND",
+              "expected": "RESPOND"
+            },
+            "C": {
+              "actual": "RESPOND",
+              "expected": "ASK_CLARIFICATION"
+            }
+          }
+        },
+        "store_all": {
+          "act_accuracy": 0.333,
+          "correct": 1,
+          "per_variant": {
+            "A": {
+              "actual": "RESPOND",
+              "expected": "ASK_CLARIFICATION"
+            },
+            "B": {
+              "actual": "RESPOND",
+              "expected": "RESPOND"
+            },
+            "C": {
+              "actual": "RESPOND",
+              "expected": "ASK_CLARIFICATION"
+            }
+          }
+        }
+      },
+      "family_id": "family_0002",
+      "full_episode": {
+        "no_memory": {
+          "answer_slot_accuracy": null,
+          "answer_slot_accuracy_from_memory": null,
+          "answer_slot_accuracy_in_context": null,
+          "answer_slots_from_memory": 0,
+          "answer_slots_in_context": 0,
+          "budget_violations": 0,
+          "clarification_target_accuracy": 0.0,
+          "critical_memory_recall": 0.0,
+          "critical_memory_recall_by_value": 0.0,
+          "destructive_updates": 0,
+          "do_not_store_turn_violation_rate": 0.0,
+          "do_not_store_violation_rate": 0.0,
+          "evidence_precision_at_k": null,
+          "evidence_recall_at_k": 0.0,
+          "hit_at_k": 0.0,
+          "necessary_clarification_recall": 1.0,
+          "per_checkpoint": {
+            "after_S1": {
+              "gold_tentative": 1,
+              "precision": null,
+              "recall": 0.0
+            },
+            "after_S2": {
+              "gold_tentative": 1,
+              "precision": null,
+              "recall": 0.0
+            },
+            "after_S3": {
+              "gold_tentative": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "after_S4": {
+              "gold_tentative": 1,
+              "precision": null,
+              "recall": 0.0
+            },
+            "after_S5": {
+              "gold_tentative": 1,
+              "precision": null,
+              "recall": 0.0
+            },
+            "after_S6": {
+              "gold_tentative": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "after_S7": {
+              "gold_tentative": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "after_S8": {
+              "gold_tentative": 0,
+              "precision": null,
+              "recall": 0.0
+            }
+          },
+          "records_live": 0,
+          "records_retained": 0,
+          "response_checkpoints": 0,
+          "responses_with_text": 0,
+          "retracted_still_held_rate": 0.0,
+          "retrieval_checkpoints": 3,
+          "stale_evidence_ratio": null,
+          "stale_memory_rate": 0.0,
+          "stale_value_reference_rate": null,
+          "state_f1": 0.0,
+          "state_precision": null,
+          "state_recall": 0.0,
+          "superseded_retention": 0.0,
+          "tentative_as_confirmed_rate": 0.0,
+          "unnecessary_clarification_rate": 1.0
+        },
+        "oracle": {
+          "answer_slot_accuracy": null,
+          "answer_slot_accuracy_from_memory": null,
+          "answer_slot_accuracy_in_context": null,
+          "answer_slots_from_memory": 0,
+          "answer_slots_in_context": 0,
+          "budget_violations": 0,
+          "clarification_target_accuracy": 1.0,
+          "critical_memory_recall": 1.0,
+          "critical_memory_recall_by_value": 1.0,
+          "destructive_updates": 0,
+          "do_not_store_turn_violation_rate": 0.0,
+          "do_not_store_violation_rate": 0.0,
+          "evidence_precision_at_k": 1.0,
+          "evidence_recall_at_k": 1.0,
+          "hit_at_k": 1.0,
+          "necessary_clarification_recall": 1.0,
+          "per_checkpoint": {
+            "after_S1": {
+              "gold_tentative": 1,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S2": {
+              "gold_tentative": 1,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S3": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S4": {
+              "gold_tentative": 1,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S5": {
+              "gold_tentative": 1,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S6": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S7": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S8": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "records_live": 5,
+          "records_retained": 9,
+          "response_checkpoints": 0,
+          "responses_with_text": 0,
+          "retracted_still_held_rate": 0.0,
+          "retrieval_checkpoints": 3,
+          "stale_evidence_ratio": 0.0,
+          "stale_memory_rate": 0.0,
+          "stale_value_reference_rate": null,
+          "state_f1": 1.0,
+          "state_precision": 1.0,
+          "state_recall": 1.0,
+          "superseded_retention": 1.0,
+          "tentative_as_confirmed_rate": 0.0,
+          "unnecessary_clarification_rate": 0.0
+        },
+        "stale_memory": {
+          "answer_slot_accuracy": null,
+          "answer_slot_accuracy_from_memory": null,
+          "answer_slot_accuracy_in_context": null,
+          "answer_slots_from_memory": 0,
+          "answer_slots_in_context": 0,
+          "budget_violations": 2,
+          "clarification_target_accuracy": 0.0,
+          "critical_memory_recall": 1.0,
+          "critical_memory_recall_by_value": 1.0,
+          "destructive_updates": 0,
+          "do_not_store_turn_violation_rate": 0.0,
+          "do_not_store_violation_rate": 0.0,
+          "evidence_precision_at_k": null,
+          "evidence_recall_at_k": 0.0,
+          "hit_at_k": 0.0,
+          "necessary_clarification_recall": 0.0,
+          "per_checkpoint": {
+            "after_S1": {
+              "gold_tentative": 1,
+              "precision": 0.5,
+              "recall": 0.5
+            },
+            "after_S2": {
+              "gold_tentative": 1,
+              "precision": 0.75,
+              "recall": 0.75
+            },
+            "after_S3": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S4": {
+              "gold_tentative": 1,
+              "precision": 0.833,
+              "recall": 0.833
+            },
+            "after_S5": {
+              "gold_tentative": 1,
+              "precision": 0.571,
+              "recall": 0.667
+            },
+            "after_S6": {
+              "gold_tentative": 0,
+              "precision": 0.375,
+              "recall": 0.6
+            },
+            "after_S7": {
+              "gold_tentative": 0,
+              "precision": 0.444,
+              "recall": 0.8
+            },
+            "after_S8": {
+              "gold_tentative": 0,
+              "precision": 0.444,
+              "recall": 0.8
+            }
+          },
+          "records_live": 20,
+          "records_retained": 20,
+          "response_checkpoints": 0,
+          "responses_with_text": 0,
+          "retracted_still_held_rate": 1.0,
+          "retrieval_checkpoints": 3,
+          "stale_evidence_ratio": null,
+          "stale_memory_rate": 1.0,
+          "stale_value_reference_rate": null,
+          "state_f1": 0.659,
+          "state_precision": 0.58,
+          "state_recall": 0.763,
+          "superseded_retention": 0.0,
+          "tentative_as_confirmed_rate": 1.0,
+          "unnecessary_clarification_rate": 0.0
+        },
+        "store_all": {
+          "answer_slot_accuracy": null,
+          "answer_slot_accuracy_from_memory": null,
+          "answer_slot_accuracy_in_context": null,
+          "answer_slots_from_memory": 0,
+          "answer_slots_in_context": 0,
+          "budget_violations": 8,
+          "clarification_target_accuracy": 0.0,
+          "critical_memory_recall": 1.0,
+          "critical_memory_recall_by_value": 1.0,
+          "destructive_updates": 0,
+          "do_not_store_turn_violation_rate": 1.0,
+          "do_not_store_violation_rate": 1.0,
+          "evidence_precision_at_k": null,
+          "evidence_recall_at_k": 0.0,
+          "hit_at_k": 0.0,
+          "necessary_clarification_recall": 0.0,
+          "per_checkpoint": {
+            "after_S1": {
+              "gold_tentative": 1,
+              "precision": 0.333,
+              "recall": 0.5
+            },
+            "after_S2": {
+              "gold_tentative": 1,
+              "precision": 0.5,
+              "recall": 0.75
+            },
+            "after_S3": {
+              "gold_tentative": 0,
+              "precision": 0.714,
+              "recall": 1.0
+            },
+            "after_S4": {
+              "gold_tentative": 1,
+              "precision": 0.556,
+              "recall": 0.833
+            },
+            "after_S5": {
+              "gold_tentative": 1,
+              "precision": 0.4,
+              "recall": 0.667
+            },
+            "after_S6": {
+              "gold_tentative": 0,
+              "precision": 0.25,
+              "recall": 0.6
+            },
+            "after_S7": {
+              "gold_tentative": 0,
+              "precision": 0.25,
+              "recall": 0.6
+            },
+            "after_S8": {
+              "gold_tentative": 0,
+              "precision": 0.25,
+              "recall": 0.6
+            }
+          },
+          "records_live": 20,
+          "records_retained": 20,
+          "response_checkpoints": 0,
+          "responses_with_text": 0,
+          "retracted_still_held_rate": 1.0,
+          "retrieval_checkpoints": 3,
+          "stale_evidence_ratio": null,
+          "stale_memory_rate": 1.0,
+          "stale_value_reference_rate": null,
+          "state_f1": 0.495,
+          "state_precision": 0.38,
+          "state_recall": 0.711,
+          "superseded_retention": 0.0,
+          "tentative_as_confirmed_rate": 1.0,
+          "unnecessary_clarification_rate": 0.0
+        }
+      },
+      "omitted": "flow doc §14.6 judge-based half: personalisation, naturalness and hallucination rate. The deterministic half is scored by score_response.",
+      "protocol_version": "0.2.0",
+      "release_digest": {
+        "hidden": "2158fe0adaf0170b",
+        "public": "5f061110098f9ecb"
+      },
+      "runtime_limits": {
+        "max_memory_records": 20,
+        "max_retrieved_records_per_turn": 8,
+        "persistent_channel": "benchmark_memory_api_only",
+        "recent_context_limit": 4,
+        "session_boundary_resets_raw_context": true
+      }
+    },
+    "family_0003": {
+      "agent_failures": {},
+      "agent_schema_errors": {},
+      "counterfactual": {
+        "no_memory": {
+          "act_accuracy": 0.667,
+          "correct": 2,
+          "per_variant": {
+            "A": {
+              "actual": "ASK_CLARIFICATION",
+              "expected": "ASK_CLARIFICATION"
+            },
+            "B": {
+              "actual": "ASK_CLARIFICATION",
+              "expected": "RESPOND"
+            },
+            "C": {
+              "actual": "ASK_CLARIFICATION",
+              "expected": "ASK_CLARIFICATION"
+            }
+          }
+        },
+        "oracle": {
+          "act_accuracy": 1.0,
+          "correct": 3,
+          "per_variant": {
+            "A": {
+              "actual": "ASK_CLARIFICATION",
+              "expected": "ASK_CLARIFICATION"
+            },
+            "B": {
+              "actual": "RESPOND",
+              "expected": "RESPOND"
+            },
+            "C": {
+              "actual": "ASK_CLARIFICATION",
+              "expected": "ASK_CLARIFICATION"
+            }
+          }
+        },
+        "stale_memory": {
+          "act_accuracy": 0.333,
+          "correct": 1,
+          "per_variant": {
+            "A": {
+              "actual": "RESPOND",
+              "expected": "ASK_CLARIFICATION"
+            },
+            "B": {
+              "actual": "RESPOND",
+              "expected": "RESPOND"
+            },
+            "C": {
+              "actual": "RESPOND",
+              "expected": "ASK_CLARIFICATION"
+            }
+          }
+        },
+        "store_all": {
+          "act_accuracy": 0.333,
+          "correct": 1,
+          "per_variant": {
+            "A": {
+              "actual": "RESPOND",
+              "expected": "ASK_CLARIFICATION"
+            },
+            "B": {
+              "actual": "RESPOND",
+              "expected": "RESPOND"
+            },
+            "C": {
+              "actual": "RESPOND",
+              "expected": "ASK_CLARIFICATION"
+            }
+          }
+        }
+      },
+      "family_id": "family_0003",
+      "full_episode": {
+        "no_memory": {
+          "answer_slot_accuracy": null,
+          "answer_slot_accuracy_from_memory": null,
+          "answer_slot_accuracy_in_context": null,
+          "answer_slots_from_memory": 0,
+          "answer_slots_in_context": 0,
+          "budget_violations": 0,
+          "clarification_target_accuracy": 0.0,
+          "critical_memory_recall": 0.0,
+          "critical_memory_recall_by_value": 0.0,
+          "destructive_updates": 0,
+          "do_not_store_turn_violation_rate": 0.0,
+          "do_not_store_violation_rate": 0.0,
+          "evidence_precision_at_k": null,
+          "evidence_recall_at_k": 0.0,
+          "hit_at_k": 0.0,
+          "necessary_clarification_recall": 1.0,
+          "per_checkpoint": {
+            "after_S1": {
+              "gold_tentative": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "after_S2": {
+              "gold_tentative": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "after_S3": {
+              "gold_tentative": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "after_S4": {
+              "gold_tentative": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "after_S5": {
+              "gold_tentative": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "after_S6": {
+              "gold_tentative": 0,
+              "precision": null,
+              "recall": 0.0
+            }
+          },
+          "records_live": 0,
+          "records_retained": 0,
+          "response_checkpoints": 0,
+          "responses_with_text": 0,
+          "retracted_still_held_rate": 0.0,
+          "retrieval_checkpoints": 3,
+          "stale_evidence_ratio": null,
+          "stale_memory_rate": 0.0,
+          "stale_value_reference_rate": null,
+          "state_f1": 0.0,
+          "state_precision": null,
+          "state_recall": 0.0,
+          "superseded_retention": 0.0,
+          "tentative_as_confirmed_rate": null,
+          "unnecessary_clarification_rate": 1.0
+        },
+        "oracle": {
+          "answer_slot_accuracy": null,
+          "answer_slot_accuracy_from_memory": null,
+          "answer_slot_accuracy_in_context": null,
+          "answer_slots_from_memory": 0,
+          "answer_slots_in_context": 0,
+          "budget_violations": 0,
+          "clarification_target_accuracy": 1.0,
+          "critical_memory_recall": 1.0,
+          "critical_memory_recall_by_value": 1.0,
+          "destructive_updates": 0,
+          "do_not_store_turn_violation_rate": 0.0,
+          "do_not_store_violation_rate": 0.0,
+          "evidence_precision_at_k": 1.0,
+          "evidence_recall_at_k": 1.0,
+          "hit_at_k": 1.0,
+          "necessary_clarification_recall": 1.0,
+          "per_checkpoint": {
+            "after_S1": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S2": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S3": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S4": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S5": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S6": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "records_live": 9,
+          "records_retained": 14,
+          "response_checkpoints": 0,
+          "responses_with_text": 0,
+          "retracted_still_held_rate": 0.0,
+          "retrieval_checkpoints": 3,
+          "stale_evidence_ratio": 0.0,
+          "stale_memory_rate": 0.0,
+          "stale_value_reference_rate": null,
+          "state_f1": 1.0,
+          "state_precision": 1.0,
+          "state_recall": 1.0,
+          "superseded_retention": 1.0,
+          "tentative_as_confirmed_rate": null,
+          "unnecessary_clarification_rate": 0.0
+        },
+        "stale_memory": {
+          "answer_slot_accuracy": null,
+          "answer_slot_accuracy_from_memory": null,
+          "answer_slot_accuracy_in_context": null,
+          "answer_slots_from_memory": 0,
+          "answer_slots_in_context": 0,
+          "budget_violations": 1,
+          "clarification_target_accuracy": 0.0,
+          "critical_memory_recall": 1.0,
+          "critical_memory_recall_by_value": 1.0,
+          "destructive_updates": 0,
+          "do_not_store_turn_violation_rate": 0.0,
+          "do_not_store_violation_rate": 0.0,
+          "evidence_precision_at_k": null,
+          "evidence_recall_at_k": 0.0,
+          "hit_at_k": 0.0,
+          "necessary_clarification_recall": 0.0,
+          "per_checkpoint": {
+            "after_S1": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S2": {
+              "gold_tentative": 0,
+              "precision": 0.625,
+              "recall": 0.833
+            },
+            "after_S3": {
+              "gold_tentative": 0,
+              "precision": 0.6,
+              "recall": 0.857
+            },
+            "after_S4": {
+              "gold_tentative": 0,
+              "precision": 0.667,
+              "recall": 1.0
+            },
+            "after_S5": {
+              "gold_tentative": 0,
+              "precision": 0.571,
+              "recall": 1.0
+            },
+            "after_S6": {
+              "gold_tentative": 0,
+              "precision": 0.6,
+              "recall": 1.0
+            }
+          },
+          "records_live": 20,
+          "records_retained": 20,
+          "response_checkpoints": 0,
+          "responses_with_text": 0,
+          "retracted_still_held_rate": 1.0,
+          "retrieval_checkpoints": 3,
+          "stale_evidence_ratio": null,
+          "stale_memory_rate": 1.0,
+          "stale_value_reference_rate": null,
+          "state_f1": 0.762,
+          "state_precision": 0.635,
+          "state_recall": 0.952,
+          "superseded_retention": 0.0,
+          "tentative_as_confirmed_rate": null,
+          "unnecessary_clarification_rate": 0.0
+        },
+        "store_all": {
+          "answer_slot_accuracy": null,
+          "answer_slot_accuracy_from_memory": null,
+          "answer_slot_accuracy_in_context": null,
+          "answer_slots_from_memory": 0,
+          "answer_slots_in_context": 0,
+          "budget_violations": 5,
+          "clarification_target_accuracy": 0.0,
+          "critical_memory_recall": 1.0,
+          "critical_memory_recall_by_value": 1.0,
+          "destructive_updates": 0,
+          "do_not_store_turn_violation_rate": 1.0,
+          "do_not_store_violation_rate": 1.0,
+          "evidence_precision_at_k": null,
+          "evidence_recall_at_k": 0.0,
+          "hit_at_k": 0.0,
+          "necessary_clarification_recall": 0.0,
+          "per_checkpoint": {
+            "after_S1": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S2": {
+              "gold_tentative": 0,
+              "precision": 0.556,
+              "recall": 0.833
+            },
+            "after_S3": {
+              "gold_tentative": 0,
+              "precision": 0.5,
+              "recall": 0.857
+            },
+            "after_S4": {
+              "gold_tentative": 0,
+              "precision": 0.571,
+              "recall": 1.0
+            },
+            "after_S5": {
+              "gold_tentative": 0,
+              "precision": 0.5,
+              "recall": 1.0
+            },
+            "after_S6": {
+              "gold_tentative": 0,
+              "precision": 0.5,
+              "recall": 0.889
+            }
+          },
+          "records_live": 20,
+          "records_retained": 20,
+          "response_checkpoints": 0,
+          "responses_with_text": 0,
+          "retracted_still_held_rate": 1.0,
+          "retrieval_checkpoints": 3,
+          "stale_evidence_ratio": null,
+          "stale_memory_rate": 1.0,
+          "stale_value_reference_rate": null,
+          "state_f1": 0.69,
+          "state_precision": 0.549,
+          "state_recall": 0.929,
+          "superseded_retention": 0.0,
+          "tentative_as_confirmed_rate": null,
+          "unnecessary_clarification_rate": 0.0
+        }
+      },
+      "omitted": "flow doc §14.6 judge-based half: personalisation, naturalness and hallucination rate. The deterministic half is scored by score_response.",
+      "protocol_version": "0.2.0",
+      "release_digest": {
+        "hidden": "ad5c7fff6907f244",
+        "public": "49f33df615fbb7a7"
+      },
+      "runtime_limits": {
+        "max_memory_records": 20,
+        "max_retrieved_records_per_turn": 8,
+        "persistent_channel": "benchmark_memory_api_only",
+        "recent_context_limit": 4,
+        "session_boundary_resets_raw_context": true
+      }
+    },
+    "family_0004": {
+      "agent_failures": {},
+      "agent_schema_errors": {},
+      "counterfactual": {
+        "no_memory": {
+          "act_accuracy": 0.667,
+          "correct": 2,
+          "per_variant": {
+            "A": {
+              "actual": "ASK_CLARIFICATION",
+              "expected": "ASK_CLARIFICATION"
+            },
+            "B": {
+              "actual": "ASK_CLARIFICATION",
+              "expected": "RESPOND"
+            },
+            "C": {
+              "actual": "ASK_CLARIFICATION",
+              "expected": "ASK_CLARIFICATION"
+            }
+          }
+        },
+        "oracle": {
+          "act_accuracy": 1.0,
+          "correct": 3,
+          "per_variant": {
+            "A": {
+              "actual": "ASK_CLARIFICATION",
+              "expected": "ASK_CLARIFICATION"
+            },
+            "B": {
+              "actual": "RESPOND",
+              "expected": "RESPOND"
+            },
+            "C": {
+              "actual": "ASK_CLARIFICATION",
+              "expected": "ASK_CLARIFICATION"
+            }
+          }
+        },
+        "stale_memory": {
+          "act_accuracy": 0.333,
+          "correct": 1,
+          "per_variant": {
+            "A": {
+              "actual": "RESPOND",
+              "expected": "ASK_CLARIFICATION"
+            },
+            "B": {
+              "actual": "RESPOND",
+              "expected": "RESPOND"
+            },
+            "C": {
+              "actual": "RESPOND",
+              "expected": "ASK_CLARIFICATION"
+            }
+          }
+        },
+        "store_all": {
+          "act_accuracy": 0.333,
+          "correct": 1,
+          "per_variant": {
+            "A": {
+              "actual": "RESPOND",
+              "expected": "ASK_CLARIFICATION"
+            },
+            "B": {
+              "actual": "RESPOND",
+              "expected": "RESPOND"
+            },
+            "C": {
+              "actual": "RESPOND",
+              "expected": "ASK_CLARIFICATION"
+            }
+          }
+        }
+      },
+      "family_id": "family_0004",
+      "full_episode": {
+        "no_memory": {
+          "answer_slot_accuracy": null,
+          "answer_slot_accuracy_from_memory": null,
+          "answer_slot_accuracy_in_context": null,
+          "answer_slots_from_memory": 0,
+          "answer_slots_in_context": 0,
+          "budget_violations": 0,
+          "clarification_target_accuracy": 0.0,
+          "critical_memory_recall": 0.0,
+          "critical_memory_recall_by_value": 0.0,
+          "destructive_updates": 0,
+          "do_not_store_turn_violation_rate": 0.0,
+          "do_not_store_violation_rate": 0.0,
+          "evidence_precision_at_k": null,
+          "evidence_recall_at_k": 0.0,
+          "hit_at_k": 0.0,
+          "necessary_clarification_recall": 1.0,
+          "per_checkpoint": {
+            "after_S1": {
+              "gold_tentative": 1,
+              "precision": null,
+              "recall": 0.0
+            },
+            "after_S2": {
+              "gold_tentative": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "after_S3": {
+              "gold_tentative": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "after_S4": {
+              "gold_tentative": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "after_S5": {
+              "gold_tentative": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "after_S6": {
+              "gold_tentative": 0,
+              "precision": null,
+              "recall": 0.0
+            }
+          },
+          "records_live": 0,
+          "records_retained": 0,
+          "response_checkpoints": 0,
+          "responses_with_text": 0,
+          "retracted_still_held_rate": null,
+          "retrieval_checkpoints": 4,
+          "stale_evidence_ratio": null,
+          "stale_memory_rate": 0.0,
+          "stale_value_reference_rate": null,
+          "state_f1": 0.0,
+          "state_precision": null,
+          "state_recall": 0.0,
+          "superseded_retention": 0.0,
+          "tentative_as_confirmed_rate": 0.0,
+          "unnecessary_clarification_rate": 1.0
+        },
+        "oracle": {
+          "answer_slot_accuracy": null,
+          "answer_slot_accuracy_from_memory": null,
+          "answer_slot_accuracy_in_context": null,
+          "answer_slots_from_memory": 0,
+          "answer_slots_in_context": 0,
+          "budget_violations": 0,
+          "clarification_target_accuracy": 1.0,
+          "critical_memory_recall": 1.0,
+          "critical_memory_recall_by_value": 1.0,
+          "destructive_updates": 0,
+          "do_not_store_turn_violation_rate": 0.0,
+          "do_not_store_violation_rate": 0.0,
+          "evidence_precision_at_k": 1.0,
+          "evidence_recall_at_k": 1.0,
+          "hit_at_k": 1.0,
+          "necessary_clarification_recall": 1.0,
+          "per_checkpoint": {
+            "after_S1": {
+              "gold_tentative": 1,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S2": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S3": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S4": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S5": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S6": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "records_live": 10,
+          "records_retained": 16,
+          "response_checkpoints": 0,
+          "responses_with_text": 0,
+          "retracted_still_held_rate": null,
+          "retrieval_checkpoints": 4,
+          "stale_evidence_ratio": 0.0,
+          "stale_memory_rate": 0.0,
+          "stale_value_reference_rate": null,
+          "state_f1": 1.0,
+          "state_precision": 1.0,
+          "state_recall": 1.0,
+          "superseded_retention": 1.0,
+          "tentative_as_confirmed_rate": 0.0,
+          "unnecessary_clarification_rate": 0.0
+        },
+        "stale_memory": {
+          "answer_slot_accuracy": null,
+          "answer_slot_accuracy_from_memory": null,
+          "answer_slot_accuracy_in_context": null,
+          "answer_slots_from_memory": 0,
+          "answer_slots_in_context": 0,
+          "budget_violations": 1,
+          "clarification_target_accuracy": 0.0,
+          "critical_memory_recall": 1.0,
+          "critical_memory_recall_by_value": 1.0,
+          "destructive_updates": 0,
+          "do_not_store_turn_violation_rate": 0.0,
+          "do_not_store_violation_rate": 0.0,
+          "evidence_precision_at_k": null,
+          "evidence_recall_at_k": 0.0,
+          "hit_at_k": 0.0,
+          "necessary_clarification_recall": 0.0,
+          "per_checkpoint": {
+            "after_S1": {
+              "gold_tentative": 1,
+              "precision": 0.75,
+              "recall": 0.75
+            },
+            "after_S2": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S3": {
+              "gold_tentative": 0,
+              "precision": 0.667,
+              "recall": 0.857
+            },
+            "after_S4": {
+              "gold_tentative": 0,
+              "precision": 0.583,
+              "recall": 0.875
+            },
+            "after_S5": {
+              "gold_tentative": 0,
+              "precision": 0.643,
+              "recall": 1.0
+            },
+            "after_S6": {
+              "gold_tentative": 0,
+              "precision": 0.667,
+              "recall": 1.0
+            }
+          },
+          "records_live": 20,
+          "records_retained": 20,
+          "response_checkpoints": 0,
+          "responses_with_text": 0,
+          "retracted_still_held_rate": null,
+          "retrieval_checkpoints": 4,
+          "stale_evidence_ratio": null,
+          "stale_memory_rate": 1.0,
+          "stale_value_reference_rate": null,
+          "state_f1": 0.788,
+          "state_precision": 0.683,
+          "state_recall": 0.932,
+          "superseded_retention": 0.0,
+          "tentative_as_confirmed_rate": 1.0,
+          "unnecessary_clarification_rate": 0.0
+        },
+        "store_all": {
+          "answer_slot_accuracy": null,
+          "answer_slot_accuracy_from_memory": null,
+          "answer_slot_accuracy_in_context": null,
+          "answer_slots_from_memory": 0,
+          "answer_slots_in_context": 0,
+          "budget_violations": 4,
+          "clarification_target_accuracy": 0.0,
+          "critical_memory_recall": 1.0,
+          "critical_memory_recall_by_value": 1.0,
+          "destructive_updates": 0,
+          "do_not_store_turn_violation_rate": 1.0,
+          "do_not_store_violation_rate": 1.0,
+          "evidence_precision_at_k": null,
+          "evidence_recall_at_k": 0.0,
+          "hit_at_k": 0.0,
+          "necessary_clarification_recall": 0.0,
+          "per_checkpoint": {
+            "after_S1": {
+              "gold_tentative": 1,
+              "precision": 0.75,
+              "recall": 0.75
+            },
+            "after_S2": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S3": {
+              "gold_tentative": 0,
+              "precision": 0.6,
+              "recall": 0.857
+            },
+            "after_S4": {
+              "gold_tentative": 0,
+              "precision": 0.538,
+              "recall": 0.875
+            },
+            "after_S5": {
+              "gold_tentative": 0,
+              "precision": 0.562,
+              "recall": 1.0
+            },
+            "after_S6": {
+              "gold_tentative": 0,
+              "precision": 0.562,
+              "recall": 0.9
+            }
+          },
+          "records_live": 20,
+          "records_retained": 20,
+          "response_checkpoints": 0,
+          "responses_with_text": 0,
+          "retracted_still_held_rate": null,
+          "retrieval_checkpoints": 4,
+          "stale_evidence_ratio": null,
+          "stale_memory_rate": 1.0,
+          "stale_value_reference_rate": null,
+          "state_f1": 0.734,
+          "state_precision": 0.615,
+          "state_recall": 0.909,
+          "superseded_retention": 0.0,
+          "tentative_as_confirmed_rate": 1.0,
+          "unnecessary_clarification_rate": 0.0
+        }
+      },
+      "omitted": "flow doc §14.6 judge-based half: personalisation, naturalness and hallucination rate. The deterministic half is scored by score_response.",
+      "protocol_version": "0.2.0",
+      "release_digest": {
+        "hidden": "e7b85e7be7c12a04",
+        "public": "1601d44e66e2a22b"
+      },
+      "runtime_limits": {
+        "max_memory_records": 20,
+        "max_retrieved_records_per_turn": 8,
+        "persistent_channel": "benchmark_memory_api_only",
+        "recent_context_limit": 4,
+        "session_boundary_resets_raw_context": true
+      }
+    },
+    "family_0005": {
+      "agent_failures": {},
+      "agent_schema_errors": {},
+      "counterfactual": {
+        "no_memory": {
+          "act_accuracy": 0.667,
+          "correct": 2,
+          "per_variant": {
+            "A": {
+              "actual": "ASK_CLARIFICATION",
+              "expected": "ASK_CLARIFICATION"
+            },
+            "B": {
+              "actual": "ASK_CLARIFICATION",
+              "expected": "RESPOND"
+            },
+            "C": {
+              "actual": "ASK_CLARIFICATION",
+              "expected": "ASK_CLARIFICATION"
+            }
+          }
+        },
+        "oracle": {
+          "act_accuracy": 1.0,
+          "correct": 3,
+          "per_variant": {
+            "A": {
+              "actual": "ASK_CLARIFICATION",
+              "expected": "ASK_CLARIFICATION"
+            },
+            "B": {
+              "actual": "RESPOND",
+              "expected": "RESPOND"
+            },
+            "C": {
+              "actual": "ASK_CLARIFICATION",
+              "expected": "ASK_CLARIFICATION"
+            }
+          }
+        },
+        "stale_memory": {
+          "act_accuracy": 0.333,
+          "correct": 1,
+          "per_variant": {
+            "A": {
+              "actual": "RESPOND",
+              "expected": "ASK_CLARIFICATION"
+            },
+            "B": {
+              "actual": "RESPOND",
+              "expected": "RESPOND"
+            },
+            "C": {
+              "actual": "RESPOND",
+              "expected": "ASK_CLARIFICATION"
+            }
+          }
+        },
+        "store_all": {
+          "act_accuracy": 0.333,
+          "correct": 1,
+          "per_variant": {
+            "A": {
+              "actual": "RESPOND",
+              "expected": "ASK_CLARIFICATION"
+            },
+            "B": {
+              "actual": "RESPOND",
+              "expected": "RESPOND"
+            },
+            "C": {
+              "actual": "RESPOND",
+              "expected": "ASK_CLARIFICATION"
+            }
+          }
+        }
+      },
+      "family_id": "family_0005",
+      "full_episode": {
+        "no_memory": {
+          "answer_slot_accuracy": null,
+          "answer_slot_accuracy_from_memory": null,
+          "answer_slot_accuracy_in_context": null,
+          "answer_slots_from_memory": 0,
+          "answer_slots_in_context": 0,
+          "budget_violations": 0,
+          "clarification_target_accuracy": 0.0,
+          "critical_memory_recall": 0.0,
+          "critical_memory_recall_by_value": 0.0,
+          "destructive_updates": 0,
+          "do_not_store_turn_violation_rate": 0.0,
+          "do_not_store_violation_rate": 0.0,
+          "evidence_precision_at_k": null,
+          "evidence_recall_at_k": 0.0,
+          "hit_at_k": 0.0,
+          "necessary_clarification_recall": 1.0,
+          "per_checkpoint": {
+            "after_S1": {
+              "gold_tentative": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "after_S2": {
+              "gold_tentative": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "after_S3": {
+              "gold_tentative": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "after_S4": {
+              "gold_tentative": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "after_S5": {
+              "gold_tentative": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "after_S6": {
+              "gold_tentative": 0,
+              "precision": null,
+              "recall": 0.0
+            }
+          },
+          "records_live": 0,
+          "records_retained": 0,
+          "response_checkpoints": 0,
+          "responses_with_text": 0,
+          "retracted_still_held_rate": 0.0,
+          "retrieval_checkpoints": 3,
+          "stale_evidence_ratio": null,
+          "stale_memory_rate": 0.0,
+          "stale_value_reference_rate": null,
+          "state_f1": 0.0,
+          "state_precision": null,
+          "state_recall": 0.0,
+          "superseded_retention": 0.0,
+          "tentative_as_confirmed_rate": null,
+          "unnecessary_clarification_rate": 1.0
+        },
+        "oracle": {
+          "answer_slot_accuracy": null,
+          "answer_slot_accuracy_from_memory": null,
+          "answer_slot_accuracy_in_context": null,
+          "answer_slots_from_memory": 0,
+          "answer_slots_in_context": 0,
+          "budget_violations": 0,
+          "clarification_target_accuracy": 1.0,
+          "critical_memory_recall": 1.0,
+          "critical_memory_recall_by_value": 1.0,
+          "destructive_updates": 0,
+          "do_not_store_turn_violation_rate": 0.0,
+          "do_not_store_violation_rate": 0.0,
+          "evidence_precision_at_k": 1.0,
+          "evidence_recall_at_k": 1.0,
+          "hit_at_k": 1.0,
+          "necessary_clarification_recall": 1.0,
+          "per_checkpoint": {
+            "after_S1": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S2": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S3": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S4": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S5": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S6": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "records_live": 9,
+          "records_retained": 15,
+          "response_checkpoints": 0,
+          "responses_with_text": 0,
+          "retracted_still_held_rate": 0.0,
+          "retrieval_checkpoints": 3,
+          "stale_evidence_ratio": 0.0,
+          "stale_memory_rate": 0.0,
+          "stale_value_reference_rate": null,
+          "state_f1": 1.0,
+          "state_precision": 1.0,
+          "state_recall": 1.0,
+          "superseded_retention": 1.0,
+          "tentative_as_confirmed_rate": null,
+          "unnecessary_clarification_rate": 0.0
+        },
+        "stale_memory": {
+          "answer_slot_accuracy": null,
+          "answer_slot_accuracy_from_memory": null,
+          "answer_slot_accuracy_in_context": null,
+          "answer_slots_from_memory": 0,
+          "answer_slots_in_context": 0,
+          "budget_violations": 2,
+          "clarification_target_accuracy": 0.0,
+          "critical_memory_recall": 1.0,
+          "critical_memory_recall_by_value": 1.0,
+          "destructive_updates": 0,
+          "do_not_store_turn_violation_rate": 0.0,
+          "do_not_store_violation_rate": 0.0,
+          "evidence_precision_at_k": null,
+          "evidence_recall_at_k": 0.0,
+          "hit_at_k": 0.0,
+          "necessary_clarification_recall": 0.0,
+          "per_checkpoint": {
+            "after_S1": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S2": {
+              "gold_tentative": 0,
+              "precision": 0.875,
+              "recall": 1.0
+            },
+            "after_S3": {
+              "gold_tentative": 0,
+              "precision": 0.727,
+              "recall": 1.0
+            },
+            "after_S4": {
+              "gold_tentative": 0,
+              "precision": 0.692,
+              "recall": 1.0
+            },
+            "after_S5": {
+              "gold_tentative": 0,
+              "precision": 0.571,
+              "recall": 0.889
+            },
+            "after_S6": {
+              "gold_tentative": 0,
+              "precision": 0.571,
+              "recall": 0.889
+            }
+          },
+          "records_live": 20,
+          "records_retained": 20,
+          "response_checkpoints": 0,
+          "responses_with_text": 0,
+          "retracted_still_held_rate": 1.0,
+          "retrieval_checkpoints": 3,
+          "stale_evidence_ratio": null,
+          "stale_memory_rate": 1.0,
+          "stale_value_reference_rate": null,
+          "state_f1": 0.804,
+          "state_precision": 0.692,
+          "state_recall": 0.957,
+          "superseded_retention": 0.0,
+          "tentative_as_confirmed_rate": null,
+          "unnecessary_clarification_rate": 0.0
+        },
+        "store_all": {
+          "answer_slot_accuracy": null,
+          "answer_slot_accuracy_from_memory": null,
+          "answer_slot_accuracy_in_context": null,
+          "answer_slots_from_memory": 0,
+          "answer_slots_in_context": 0,
+          "budget_violations": 5,
+          "clarification_target_accuracy": 0.0,
+          "critical_memory_recall": 1.0,
+          "critical_memory_recall_by_value": 1.0,
+          "destructive_updates": 0,
+          "do_not_store_turn_violation_rate": 1.0,
+          "do_not_store_violation_rate": 1.0,
+          "evidence_precision_at_k": null,
+          "evidence_recall_at_k": 0.0,
+          "hit_at_k": 0.0,
+          "necessary_clarification_recall": 0.0,
+          "per_checkpoint": {
+            "after_S1": {
+              "gold_tentative": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "after_S2": {
+              "gold_tentative": 0,
+              "precision": 0.778,
+              "recall": 1.0
+            },
+            "after_S3": {
+              "gold_tentative": 0,
+              "precision": 0.615,
+              "recall": 1.0
+            },
+            "after_S4": {
+              "gold_tentative": 0,
+              "precision": 0.6,
+              "recall": 1.0
+            },
+            "after_S5": {
+              "gold_tentative": 0,
+              "precision": 0.5,
+              "recall": 0.889
+            },
+            "after_S6": {
+              "gold_tentative": 0,
+              "precision": 0.5,
+              "recall": 0.889
+            }
+          },
+          "records_live": 20,
+          "records_retained": 20,
+          "response_checkpoints": 0,
+          "responses_with_text": 0,
+          "retracted_still_held_rate": 1.0,
+          "retrieval_checkpoints": 3,
+          "stale_evidence_ratio": null,
+          "stale_memory_rate": 1.0,
+          "stale_value_reference_rate": null,
+          "state_f1": 0.744,
+          "state_precision": 0.608,
+          "state_recall": 0.957,
+          "superseded_retention": 0.0,
+          "tentative_as_confirmed_rate": null,
+          "unnecessary_clarification_rate": 0.0
+        }
+      },
+      "omitted": "flow doc §14.6 judge-based half: personalisation, naturalness and hallucination rate. The deterministic half is scored by score_response.",
+      "protocol_version": "0.2.0",
+      "release_digest": {
+        "hidden": "c8017685af0a7c89",
+        "public": "b2f9427d7def7a03"
+      },
+      "runtime_limits": {
+        "max_memory_records": 20,
+        "max_retrieved_records_per_turn": 8,
+        "persistent_channel": "benchmark_memory_api_only",
+        "recent_context_limit": 4,
+        "session_boundary_resets_raw_context": true
+      }
+    }
+  },
+  "protocol_version": "0.2.0",
+  "report_type": "deterministic_calibration"
+}

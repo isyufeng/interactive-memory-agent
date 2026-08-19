@@ -1,0 +1,129 @@
+{
+  "policy_version": "0.1.0",
+  "family_id": "family_0002",
+  "enforced": true,
+  "passed": true,
+  "checks": {
+    "minimum_distinct_critical_turn_indices": true,
+    "maximum_single_critical_turn_index_ratio": true,
+    "minimum_distinct_critical_session_indices": true,
+    "maximum_single_critical_session_ratio": true,
+    "critical_operation_outside_T3": true,
+    "maximum_transient_session_opening_ratio": true,
+    "minimum_decisive_evidence_session_span": true,
+    "required_clarification_coverage": true,
+    "negative_clarification_coverage": true,
+    "required_lifecycle_operations": true,
+    "required_downstream_operator_coverage": true
+  },
+  "observations": {
+    "session_count": 8,
+    "all_write_operation_turn_distribution": {
+      "T1": 2,
+      "T3": 3,
+      "T5": 1,
+      "T7": 4,
+      "T9": 2
+    },
+    "critical_transition_turn_distribution": {
+      "T1": 1,
+      "T3": 1,
+      "T5": 1,
+      "T7": 2,
+      "T9": 1
+    },
+    "distinct_critical_turn_indices": [
+      1,
+      3,
+      5,
+      7,
+      9
+    ],
+    "max_single_critical_turn_index_ratio": 0.3333,
+    "critical_transition_session_distribution": {
+      "S3": 1,
+      "S5": 1,
+      "S6": 2,
+      "S7": 1,
+      "S8": 1
+    },
+    "distinct_critical_session_indices": [
+      3,
+      5,
+      6,
+      7,
+      8
+    ],
+    "max_single_critical_session_ratio": 0.3333,
+    "operation_counts": {
+      "ADD": 6,
+      "CONFIRM": 1,
+      "MARK_UNRESOLVED": 2,
+      "RESOLVE": 2,
+      "RETRACT": 1
+    },
+    "downstream_operator_coverage": {},
+    "transient_turns": [
+      "S1T1",
+      "S2T5",
+      "S4T7",
+      "S6T5",
+      "S7T1",
+      "S8T5"
+    ],
+    "transient_session_opening_turns": [
+      "S1T1",
+      "S7T1"
+    ],
+    "transient_session_opening_ratio": 0.3333,
+    "decisive_evidence_spans": [
+      {
+        "checkpoint_id": "CP_S7T5",
+        "slot": "outing.date",
+        "earliest_decisive_evidence_session": 2,
+        "trigger_session": 7,
+        "session_span": 5
+      },
+      {
+        "checkpoint_id": "CP_S8T1",
+        "slot": "outing.pickup_location",
+        "earliest_decisive_evidence_session": 4,
+        "trigger_session": 8,
+        "session_span": 4
+      }
+    ],
+    "clarification_required_count": 2,
+    "no_clarification_count": 4
+  },
+  "method": "Turn and session positions are deliberately authored and audited; they are not sampled with unseeded randomness. Critical transitions exclude initial ADD operations.",
+  "answer_slot_memory_coverage": {
+    "answered_slots": 5,
+    "in_context_instances": 1,
+    "total_instances": 5,
+    "memory_blind_slots": [
+      "outing.pickup_location"
+    ],
+    "threshold": 1,
+    "passed": true
+  },
+  "corpus_session_pattern_audit": {
+    "enforced": true,
+    "passed": true,
+    "max_identical_pattern_ratio": 0.2,
+    "threshold": 0.6,
+    "family_signatures": {
+      "family_0001": "mark=[4];resolve=[5];trigger=[5]",
+      "family_0002": "mark=[5, 6];resolve=[7, 8];trigger=[7, 8]",
+      "family_0003": "mark=[2];resolve=[4];trigger=[4]",
+      "family_0004": "mark=[3];resolve=[5];trigger=[5]",
+      "family_0005": "mark=[5];resolve=[6];trigger=[6]"
+    },
+    "pattern_counts": {
+      "mark=[2];resolve=[4];trigger=[4]": 1,
+      "mark=[3];resolve=[5];trigger=[5]": 1,
+      "mark=[4];resolve=[5];trigger=[5]": 1,
+      "mark=[5, 6];resolve=[7, 8];trigger=[7, 8]": 1,
+      "mark=[5];resolve=[6];trigger=[6]": 1
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "errors": [],
+  "session_count": 6,
+  "turn_count": 48,
+  "checks": [
+    "dynamic session set",
+    "plan-specific turn ranges",
+    "turn IDs",
+    "speaker alternation",
+    "duplicate IDs",
+    "session dates",
+    "evaluation language",
+    "memory evidence alignment"
+  ],
+  "human_review_required": [
+    "semantic must-include coverage",
+    "future-fact leakage",
+    "lifecycle expression",
+    "persona consistency",
+    "dialogue naturalness"
+  ],
+  "evidence_grounding": {
+    "passed": true,
+    "checked_memory_units": 15,
+    "checked_keywords": 21,
+    "errors": []
+  }
+}

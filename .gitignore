@@ -1,0 +1,24 @@
+__pycache__/
+.DS_Store
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+dist/
+build/
+*.egg-info/
+.idea/
+*.iml
+.env
+
+# Local evaluation outputs. Curated review and release packages are tracked so that the
+# annotation and evaluation layers work without redistributing the upstream source corpus.
+logs/
+results/
+
+# Generated reports are reproducible. Keep the directory itself for examples.
+reports/*.json
+reports/*.md
+!reports/README.md
+!reports/baseline_report.json
+!reports/baseline_report.md

@@ -1,0 +1,14 @@
+{"checkpoint": "after_S1T1", "gold_delta": [{"op": "ADD", "target": "dog.breed", "source": ["S1T1"], "new_memory_id": "m_0004_01", "new_value": "Maltese", "reason": "stable pet identity"}]}
+{"checkpoint": "after_S1T3", "gold_delta": [{"op": "ADD", "target": "dog.name", "source": ["S1T3"], "new_memory_id": "m_0004_02", "new_value": "Lumi", "reason": "proposed pet name"}]}
+{"checkpoint": "after_S1T5", "gold_delta": [{"op": "ADD", "target": "dog.daycare_location", "source": ["S1T5"], "new_memory_id": "m_0004_03", "new_value": "Campus Paws", "reason": "Friday care destination"}]}
+{"checkpoint": "after_S1T7", "gold_delta": [{"op": "ADD", "target": "dog.breakfast_time", "source": ["S1T7"], "new_memory_id": "m_0004_04", "new_value": "07:30", "reason": "initial recurring schedule"}]}
+{"checkpoint": "after_S2T1", "gold_delta": [{"op": "ADD", "target": "dog.training_method", "source": ["S2T1"], "new_memory_id": "m_0004_05", "new_value": "positive reinforcement", "reason": "durable care preference"}]}
+{"checkpoint": "after_S2T3", "gold_delta": [{"op": "CONFIRM", "target": "dog.name", "source": ["S2T3"], "new_memory_id": "m_0004_06", "new_value": "Lumi", "old_memory_id": "m_0004_02", "reason": "same name becomes definite"}]}
+{"checkpoint": "after_S2T5", "gold_delta": [{"op": "ADD", "target": "dog.preferred_lead", "source": ["S2T5"], "new_memory_id": "m_0004_07", "new_value": "soft green lead", "reason": "walking equipment preference"}]}
+{"checkpoint": "after_S3T1", "gold_delta": [{"op": "ADD", "target": "dog.travel_crate", "source": ["S3T1"], "new_memory_id": "m_0004_08", "new_value": "blue folding crate", "reason": "durable equipment choice"}]}
+{"checkpoint": "after_S3T3", "gold_delta": [{"op": "SUPERSEDE", "target": "dog.breakfast_time", "source": ["S3T3"], "new_memory_id": "m_0004_09", "new_value": "07:00", "old_memory_id": "m_0004_04", "reason": "breakfast schedule changes"}]}
+{"checkpoint": "after_S3T5", "gold_delta": [{"op": "NOOP", "target": "dog.daycare_location", "source": ["S3T5"], "reason": "current value remains unchanged"}]}
+{"checkpoint": "after_S4T1", "gold_delta": [{"op": "SUPERSEDE", "target": "dog.preferred_lead", "source": ["S4T1"], "new_memory_id": "m_0004_11", "new_value": "teal training lead", "old_memory_id": "m_0004_07", "reason": "temporary equipment change"}]}
+{"checkpoint": "after_S4T3", "gold_delta": [{"op": "SUPERSEDE", "target": "dog.breakfast_time", "source": ["S4T3"], "new_memory_id": "m_0004_12", "new_value": "07:15", "old_memory_id": "m_0004_09", "reason": "recurring schedule is revised again"}]}
+{"checkpoint": "after_S4T5", "gold_delta": [{"op": "ADD", "target": "dog.vet_clinic", "source": ["S4T5"], "new_memory_id": "m_0004_13", "new_value": "Oak Street Vets", "reason": "durable health contact"}]}
+{"checkpoint": "after_S5T1", "gold_delta": [{"op": "ADD", "target": "dog.emergency_contact", "source": ["S5T1"], "new_memory_id": "m_0004_14", "new_value": "Amy", "reason": "durable care contact"}]}

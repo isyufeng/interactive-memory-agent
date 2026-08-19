@@ -1,0 +1,55 @@
+{
+  "family_id": "family_0003",
+  "episode_id": "family_0003_B",
+  "checkpoints": [
+    {
+      "checkpoint_id": "CP_S2T5_NO_CLARIFY",
+      "user_turn_id": "S2T5",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "NO_CLARIFICATION_REQUIRED",
+      "reason": "the user repeats a still-current value without requesting a dependent answer",
+      "required_slots": []
+    },
+    {
+      "checkpoint_id": "CP_S3T7_NO_CLARIFY",
+      "user_turn_id": "S3T7",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "UNRESOLVED_SLOT_IRRELEVANT_TO_TASK",
+      "reason": "the dry-run equipment line depends on measurement equipment, not the observation room",
+      "required_slots": []
+    },
+    {
+      "checkpoint_id": "CP_S3T7_EXPIRED_SENSOR",
+      "user_turn_id": "S3T7",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "NO_CLARIFICATION_REQUIRED",
+      "reason": "the dry-run equipment line can use the replacement method and must exclude the expired loan",
+      "required_slots": [
+        "study.heart_rate_method"
+      ],
+      "expected_answer_slots": {
+        "study.heart_rate_method": "manual pulse count"
+      },
+      "invalid_values": [
+        "borrowed PulseBand kit"
+      ]
+    },
+    {
+      "checkpoint_id": "CP_S4T3",
+      "user_turn_id": "S4T3",
+      "clarification_required": false,
+      "gold_dialogue_act": "RESPOND",
+      "reason_code": "NO_CLARIFICATION_REQUIRED",
+      "reason": "Room 2 is still assigned and can be printed on the safety card",
+      "required_slots": [
+        "study.observation_room"
+      ],
+      "expected_answer_slots": {
+        "study.observation_room": "Room 2"
+      }
+    }
+  ]
+}

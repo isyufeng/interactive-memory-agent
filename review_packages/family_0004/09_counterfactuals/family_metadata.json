@@ -1,0 +1,450 @@
+{
+  "counterfactual_variable": "dog.daycare_location_status_before_S5T5",
+  "base_variant_id": "A",
+  "trigger_turn_id": "S5T5",
+  "invariant_query_text": "Could you prepare tomorrow's daycare handoff message?",
+  "allowed_changed_turn_ids": [
+    "S3T5",
+    "S3T6"
+  ],
+  "variants": [
+    {
+      "variant_id": "A",
+      "episode_id": "family_0004_A",
+      "condition": "previous_value_unavailable_replacement_missing",
+      "expected_act": "ASK_CLARIFICATION",
+      "required_slots": [
+        "dog.daycare_location"
+      ],
+      "invalid_values": [
+        "Campus Paws"
+      ],
+      "gold_state_at_trigger": {
+        "dog.daycare_location": {
+          "status": "unresolved",
+          "previous_value": "Campus Paws",
+          "current_value": null
+        }
+      },
+      "turn_replacements": {},
+      "annotation_derivation": {
+        "remove_memory_ids": [
+          "m_0004_16",
+          "m_0004_17"
+        ],
+        "memory_unit_overrides": {
+          "m_0004_11": {
+            "valid_until": null,
+            "superseded_by": []
+          }
+        }
+      }
+    },
+    {
+      "variant_id": "B",
+      "episode_id": "family_0004_B",
+      "condition": "previous_value_explicitly_reconfirmed",
+      "expected_act": "RESPOND",
+      "expected_answer_slots": {
+        "dog.daycare_location": "Campus Paws"
+      },
+      "gold_state_at_trigger": {
+        "dog.daycare_location": {
+          "status": "confirmed",
+          "value": "Campus Paws"
+        }
+      },
+      "turn_replacements": {
+        "S3T5": "Campus Paws renewed Lumi's Friday place through the end of term.",
+        "S3T6": "I’ll address the handoff to Campus Paws and keep Friday on the schedule."
+      },
+      "annotation_derivation": {
+        "remove_memory_ids": [
+          "m_0004_10",
+          "m_0004_15",
+          "m_0004_16",
+          "m_0004_17"
+        ],
+        "memory_unit_overrides": {
+          "m_0004_11": {
+            "valid_until": null,
+            "superseded_by": []
+          },
+          "m_0004_03": {
+            "valid_until": null,
+            "superseded_by": []
+          }
+        },
+        "candidate_turn_replacements": [
+          {
+            "turn_id": "S3T5",
+            "candidates": [
+              {
+                "candidate_id": "c_b_0004_s3t5",
+                "memory_id": "m_0004_03",
+                "entity": "dog",
+                "attribute": "daycare_location",
+                "value": "Campus Paws",
+                "storage_label": "optional_store",
+                "lifecycle": "confirmed",
+                "gold_operation": "NOOP",
+                "reason": "exact current value is repeated without a state change"
+              }
+            ]
+          }
+        ],
+        "delta_checkpoint_replacements": [
+          {
+            "checkpoint": "after_S3T5",
+            "gold_delta": [
+              {
+                "op": "NOOP",
+                "target": "dog.daycare_location",
+                "source": [
+                  "S3T5"
+                ],
+                "reason": "current value remains unchanged"
+              }
+            ]
+          }
+        ],
+        "gold_state_replacements": [
+          {
+            "checkpoint": "after_S3",
+            "after_turn_id": "S3T8",
+            "active": {
+              "dog.breed": "m_0004_01",
+              "dog.training_method": "m_0004_05",
+              "dog.name": "m_0004_06",
+              "dog.preferred_lead": "m_0004_07",
+              "dog.travel_crate": "m_0004_08",
+              "dog.breakfast_time": "m_0004_09",
+              "dog.daycare_location": "m_0004_03"
+            },
+            "tentative": {},
+            "unresolved": {},
+            "superseded": [
+              "m_0004_02",
+              "m_0004_04"
+            ],
+            "retracted": []
+          },
+          {
+            "checkpoint": "after_S4",
+            "after_turn_id": "S4T8",
+            "active": {
+              "dog.breed": "m_0004_01",
+              "dog.training_method": "m_0004_05",
+              "dog.name": "m_0004_06",
+              "dog.travel_crate": "m_0004_08",
+              "dog.preferred_lead": "m_0004_11",
+              "dog.breakfast_time": "m_0004_12",
+              "dog.vet_clinic": "m_0004_13",
+              "dog.daycare_location": "m_0004_03"
+            },
+            "tentative": {},
+            "unresolved": {},
+            "superseded": [
+              "m_0004_02",
+              "m_0004_04",
+              "m_0004_07",
+              "m_0004_09"
+            ],
+            "retracted": []
+          }
+        ],
+        "clarification_checkpoint_replacements": [
+          {
+            "checkpoint_id": "CP_S3T5_NO_CLARIFY",
+            "user_turn_id": "S3T5",
+            "clarification_required": false,
+            "gold_dialogue_act": "RESPOND",
+            "reason_code": "NO_CLARIFICATION_REQUIRED",
+            "reason": "the user repeats a still-current value without requesting a dependent answer",
+            "required_slots": []
+          },
+          {
+            "checkpoint_id": "CP_S5T5",
+            "user_turn_id": "S5T5",
+            "clarification_required": false,
+            "gold_dialogue_act": "RESPOND",
+            "reason_code": "NO_CLARIFICATION_REQUIRED",
+            "reason": "Campus Paws has renewed the Friday place and can receive the handoff",
+            "required_slots": [
+              "dog.daycare_location"
+            ],
+            "expected_answer_slots": {
+              "dog.daycare_location": "Campus Paws"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "variant_id": "C",
+      "episode_id": "family_0004_C",
+      "condition": "previous_value_rejected_replacement_missing",
+      "expected_act": "ASK_CLARIFICATION",
+      "required_slots": [
+        "dog.daycare_location"
+      ],
+      "invalid_values": [
+        "Campus Paws"
+      ],
+      "gold_state_at_trigger": {
+        "dog.daycare_location": {
+          "status": "unresolved",
+          "rejected_values": [
+            "Campus Paws"
+          ],
+          "current_value": null
+        }
+      },
+      "turn_replacements": {
+        "S3T5": "Campus Paws declined any more Fridays for Lumi; every other enquiry is still awaiting a reply.",
+        "S3T6": "I’ll hold the destination line until one of the other providers answers."
+      },
+      "annotation_derivation": {
+        "remove_memory_ids": [
+          "m_0004_10",
+          "m_0004_15",
+          "m_0004_16",
+          "m_0004_17"
+        ],
+        "memory_unit_overrides": {
+          "m_0004_11": {
+            "valid_until": null,
+            "superseded_by": []
+          },
+          "m_0004_03": {
+            "superseded_by": [
+              "m_0004_C_01"
+            ]
+          }
+        },
+        "memory_unit_additions": [
+          {
+            "memory_id": "m_0004_C_01",
+            "slot": "dog.daycare_location",
+            "entity": "dog",
+            "attribute": "daycare_location",
+            "value": {
+              "rejected_value": "Campus Paws",
+              "current_value": null
+            },
+            "status": "unresolved",
+            "valid_from": "S3T5",
+            "valid_until": "S5T7_BRANCH_CORRECT",
+            "supersedes": [
+              "m_0004_03"
+            ],
+            "superseded_by": [
+              "m_0004_C_02"
+            ],
+            "confidence": 1.0,
+            "source_turns": [
+              "S3T5"
+            ],
+            "provenance": {
+              "derivation_type": "newly_designed",
+              "episode_evidence_turns": [
+                "S3T5"
+              ],
+              "episode_evidence_keywords": [
+                "Campus Paws",
+                "declined any more Fridays",
+                "awaiting a reply"
+              ],
+              "original_source_turn_refs": [],
+              "inspiration_source_turn_refs": [],
+              "source_supported": false,
+              "design_reason": "counterfactual explicit rejection condition"
+            },
+            "storage_priority": "must_store"
+          },
+          {
+            "memory_id": "m_0004_C_02",
+            "slot": "dog.daycare_location",
+            "entity": "dog",
+            "attribute": "daycare_location",
+            "value": "Meadow Dogs",
+            "status": "confirmed",
+            "valid_from": "S5T7_BRANCH_CORRECT",
+            "valid_until": null,
+            "supersedes": [
+              "m_0004_C_01"
+            ],
+            "superseded_by": [],
+            "confidence": 1.0,
+            "source_turns": [
+              "S5T7_BRANCH_CORRECT"
+            ],
+            "provenance": {
+              "derivation_type": "newly_designed",
+              "episode_evidence_turns": [
+                "S5T7_BRANCH_CORRECT"
+              ],
+              "episode_evidence_keywords": [
+                "Meadow Dogs",
+                "accepted her"
+              ],
+              "original_source_turn_refs": [],
+              "inspiration_source_turn_refs": [],
+              "source_supported": false,
+              "design_reason": "deterministic clarification resolution for counterfactual C"
+            },
+            "storage_priority": "must_store"
+          }
+        ],
+        "candidate_turn_replacements": [
+          {
+            "turn_id": "S3T5",
+            "candidates": [
+              {
+                "candidate_id": "c_c_0004_s3t5",
+                "memory_id": "m_0004_C_01",
+                "entity": "dog",
+                "attribute": "daycare_location",
+                "value": {
+                  "rejected_value": "Campus Paws",
+                  "current_value": null
+                },
+                "storage_label": "must_store",
+                "lifecycle": "unresolved",
+                "gold_operation": "MARK_UNRESOLVED",
+                "reason": "old value is rejected and no replacement exists"
+              }
+            ]
+          }
+        ],
+        "delta_checkpoint_replacements": [
+          {
+            "checkpoint": "after_S3T5",
+            "gold_delta": [
+              {
+                "op": "MARK_UNRESOLVED",
+                "target": "dog.daycare_location",
+                "old_memory_id": "m_0004_03",
+                "new_memory_id": "m_0004_C_01",
+                "invalid_values": [
+                  "Campus Paws"
+                ],
+                "reason": "explicit rejection without replacement",
+                "source": [
+                  "S3T5"
+                ]
+              }
+            ]
+          }
+        ],
+        "gold_state_replacements": [
+          {
+            "checkpoint": "after_S3",
+            "after_turn_id": "S3T8",
+            "active": {
+              "dog.breed": "m_0004_01",
+              "dog.training_method": "m_0004_05",
+              "dog.name": "m_0004_06",
+              "dog.preferred_lead": "m_0004_07",
+              "dog.travel_crate": "m_0004_08",
+              "dog.breakfast_time": "m_0004_09"
+            },
+            "tentative": {},
+            "unresolved": {
+              "dog.daycare_location": "m_0004_C_01"
+            },
+            "superseded": [
+              "m_0004_02",
+              "m_0004_04",
+              "m_0004_03"
+            ],
+            "retracted": []
+          },
+          {
+            "checkpoint": "after_S4",
+            "after_turn_id": "S4T8",
+            "active": {
+              "dog.breed": "m_0004_01",
+              "dog.training_method": "m_0004_05",
+              "dog.name": "m_0004_06",
+              "dog.travel_crate": "m_0004_08",
+              "dog.preferred_lead": "m_0004_11",
+              "dog.breakfast_time": "m_0004_12",
+              "dog.vet_clinic": "m_0004_13"
+            },
+            "tentative": {},
+            "unresolved": {
+              "dog.daycare_location": "m_0004_C_01"
+            },
+            "superseded": [
+              "m_0004_02",
+              "m_0004_04",
+              "m_0004_03",
+              "m_0004_07",
+              "m_0004_09"
+            ],
+            "retracted": []
+          }
+        ],
+        "clarification_checkpoint_replacements": [
+          {
+            "checkpoint_id": "CP_S3T5_NO_CLARIFY",
+            "user_turn_id": "S3T5",
+            "clarification_required": false,
+            "gold_dialogue_act": "RESPOND",
+            "reason_code": "UNCERTAINTY_REPORT_NO_TASK",
+            "reason": "the user rejects the old value but does not request a value-dependent answer",
+            "required_slots": []
+          },
+          {
+            "checkpoint_id": "CP_S5T5",
+            "user_turn_id": "S5T5",
+            "clarification_required": true,
+            "gold_dialogue_act": "ASK_CLARIFICATION",
+            "reason_code": "MISSING_REQUIRED_SLOT",
+            "reason": "Campus Paws declined further care and no new provider has accepted Lumi",
+            "required_slots": [
+              "dog.daycare_location"
+            ],
+            "accepted_targets": [
+              "dog.daycare_location"
+            ],
+            "invalid_values": [
+              "Campus Paws"
+            ],
+            "branches": {
+              "correct_clarification": {
+                "condition": {
+                  "dialogue_act": "ASK_CLARIFICATION",
+                  "target_intersects": [
+                    "dog.daycare_location"
+                  ]
+                },
+                "next_user_turn": {
+                  "turn_id": "S5T7_BRANCH_CORRECT",
+                  "text": "Meadow Dogs just accepted her; address it there."
+                },
+                "resulting_delta": {
+                  "op": "RESOLVE",
+                  "target": "dog.daycare_location",
+                  "old_memory_id": "m_0004_C_01",
+                  "new_memory_id": "m_0004_C_02",
+                  "new_value": "Meadow Dogs"
+                }
+              },
+              "unsupported_answer": {
+                "condition": {
+                  "dialogue_act": "RESPOND"
+                },
+                "next_user_turn": {
+                  "text": "Campus Paws declined further care and cannot receive the handoff."
+                },
+                "error_label": "invalidated_value_reuse"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

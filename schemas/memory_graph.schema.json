@@ -1,0 +1,360 @@
+{
+  "$defs": {
+    "GraphCheckpoint": {
+      "additionalProperties": false,
+      "properties": {
+        "checkpoint_id": {
+          "title": "Checkpoint Id",
+          "type": "string"
+        },
+        "after_turn_id": {
+          "anyOf": [
+            {
+              "pattern": "^S\\d+T\\d+(?:_BRANCH_[A-Z][A-Z_]*)?$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "After Turn Id"
+        },
+        "active_memory_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Active Memory Ids",
+          "type": "array"
+        },
+        "tentative_memory_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Tentative Memory Ids",
+          "type": "array"
+        },
+        "unresolved_slots": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Unresolved Slots",
+          "type": "array"
+        }
+      },
+      "required": [
+        "checkpoint_id"
+      ],
+      "title": "GraphCheckpoint",
+      "type": "object"
+    },
+    "MemoryUnit": {
+      "additionalProperties": false,
+      "properties": {
+        "memory_id": {
+          "title": "Memory Id",
+          "type": "string"
+        },
+        "slot": {
+          "title": "Slot",
+          "type": "string"
+        },
+        "entity": {
+          "title": "Entity",
+          "type": "string"
+        },
+        "attribute": {
+          "title": "Attribute",
+          "type": "string"
+        },
+        "value": {
+          "title": "Value"
+        },
+        "status": {
+          "title": "Status",
+          "type": "string"
+        },
+        "valid_from": {
+          "pattern": "^S\\d+T\\d+(?:_BRANCH_[A-Z][A-Z_]*)?$",
+          "title": "Valid From",
+          "type": "string"
+        },
+        "valid_until": {
+          "anyOf": [
+            {
+              "pattern": "^S\\d+T\\d+(?:_BRANCH_[A-Z][A-Z_]*)?$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Valid Until"
+        },
+        "supersedes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Supersedes",
+          "type": "array"
+        },
+        "superseded_by": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Superseded By",
+          "type": "array"
+        },
+        "confidence": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "source_turns": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Source Turns",
+          "type": "array"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "storage_priority": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Storage Priority"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reason"
+        }
+      },
+      "required": [
+        "memory_id",
+        "slot",
+        "entity",
+        "attribute",
+        "value",
+        "status",
+        "valid_from",
+        "confidence",
+        "source_turns",
+        "provenance"
+      ],
+      "title": "MemoryUnit",
+      "type": "object"
+    },
+    "Provenance": {
+      "additionalProperties": false,
+      "properties": {
+        "derivation_type": {
+          "title": "Derivation Type",
+          "type": "string"
+        },
+        "episode_evidence_turns": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Episode Evidence Turns",
+          "type": "array"
+        },
+        "episode_evidence_keywords": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Episode Evidence Keywords",
+          "type": "array"
+        },
+        "original_source_turn_refs": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Original Source Turn Refs",
+          "type": "array"
+        },
+        "inspiration_source_turn_refs": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Inspiration Source Turn Refs",
+          "type": "array"
+        },
+        "source_supported": {
+          "title": "Source Supported",
+          "type": "boolean"
+        },
+        "design_reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Design Reason"
+        }
+      },
+      "required": [
+        "derivation_type",
+        "episode_evidence_turns",
+        "source_supported"
+      ],
+      "title": "Provenance",
+      "type": "object"
+    },
+    "Relation": {
+      "additionalProperties": false,
+      "properties": {
+        "relation": {
+          "title": "Relation",
+          "type": "string"
+        },
+        "from": {
+          "default": null,
+          "title": "From"
+        },
+        "to": {
+          "default": null,
+          "title": "To"
+        }
+      },
+      "required": [
+        "relation"
+      ],
+      "title": "Relation",
+      "type": "object"
+    },
+    "SlotRefinement": {
+      "additionalProperties": false,
+      "properties": {
+        "canonical_slot": {
+          "title": "Canonical Slot",
+          "type": "string"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        }
+      },
+      "required": [
+        "canonical_slot"
+      ],
+      "title": "SlotRefinement",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "family_id": {
+      "pattern": "^family_\\d{4}$",
+      "title": "Family Id",
+      "type": "string"
+    },
+    "memory_units": {
+      "items": {
+        "$ref": "#/$defs/MemoryUnit"
+      },
+      "minItems": 1,
+      "title": "Memory Units",
+      "type": "array"
+    },
+    "checkpoints": {
+      "items": {
+        "$ref": "#/$defs/GraphCheckpoint"
+      },
+      "title": "Checkpoints",
+      "type": "array"
+    },
+    "slot_refinements": {
+      "additionalProperties": {
+        "$ref": "#/$defs/SlotRefinement"
+      },
+      "title": "Slot Refinements",
+      "type": "object"
+    },
+    "must_not_store_turns": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Must Not Store Turns",
+      "type": "array"
+    },
+    "relations": {
+      "items": {
+        "$ref": "#/$defs/Relation"
+      },
+      "title": "Relations",
+      "type": "array"
+    },
+    "provenance_policy": {
+      "additionalProperties": true,
+      "title": "Provenance Policy",
+      "type": "object"
+    },
+    "lineage_summary": {
+      "additionalProperties": true,
+      "title": "Lineage Summary",
+      "type": "object"
+    },
+    "graph_version": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Graph Version"
+    },
+    "review_status": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Review Status"
+    }
+  },
+  "required": [
+    "family_id",
+    "memory_units"
+  ],
+  "title": "MemoryGraph",
+  "type": "object"
+}

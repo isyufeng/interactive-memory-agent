@@ -1,0 +1,348 @@
+[
+  {
+    "memory_id": "m_0002_01",
+    "slot": "family.car_seat",
+    "entity": "family",
+    "attribute": "car_seat",
+    "value": "Graco",
+    "status": "confirmed",
+    "valid_from": "S1T3",
+    "valid_until": null,
+    "supersedes": [],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S1T3"
+    ],
+    "provenance": {
+      "derivation_type": "adapted_from_source",
+      "episode_evidence_turns": [
+        "S1T3"
+      ],
+      "episode_evidence_keywords": [
+        "Graco"
+      ],
+      "original_source_turn_refs": [
+        "D1:8"
+      ],
+      "inspiration_source_turn_refs": [],
+      "source_supported": true
+    },
+    "storage_priority": "must_store"
+  },
+  {
+    "memory_id": "m_0002_02",
+    "slot": "family.stroller_model",
+    "entity": "family",
+    "attribute": "stroller_model",
+    "value": "MetroFold Compact",
+    "status": "tentative",
+    "valid_from": "S1T7",
+    "valid_until": "S3T5",
+    "supersedes": [],
+    "superseded_by": [
+      "m_0002_05"
+    ],
+    "confidence": 0.7,
+    "source_turns": [
+      "S1T7"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S1T7"
+      ],
+      "episode_evidence_keywords": [
+        "MetroFold Compact"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [
+        "D1:2",
+        "D1:3"
+      ],
+      "source_supported": false,
+      "design_reason": "introduce a tentative product value for a later pure CONFIRM transition"
+    },
+    "storage_priority": "must_store"
+  },
+  {
+    "memory_id": "m_0002_03",
+    "slot": "outing.destination",
+    "entity": "outing",
+    "attribute": "destination",
+    "value": "Riverside Zoo",
+    "status": "confirmed",
+    "valid_from": "S2T1",
+    "valid_until": null,
+    "supersedes": [],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S2T1"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S2T1"
+      ],
+      "episode_evidence_keywords": [
+        "Riverside Zoo"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "provide a stable long-term destination for the outing plan"
+    },
+    "storage_priority": "must_store"
+  },
+  {
+    "memory_id": "m_0002_04",
+    "slot": "outing.date",
+    "entity": "outing",
+    "attribute": "date",
+    "value": "2026-09-20",
+    "status": "confirmed",
+    "valid_from": "S2T7",
+    "valid_until": "S5T9",
+    "supersedes": [],
+    "superseded_by": [
+      "m_0002_08"
+    ],
+    "confidence": 1.0,
+    "source_turns": [
+      "S2T7"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S2T7"
+      ],
+      "episode_evidence_keywords": [
+        "September 20, 2026"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "create an initial confirmed date that later becomes unresolved"
+    },
+    "storage_priority": "must_store"
+  },
+  {
+    "memory_id": "m_0002_05",
+    "slot": "family.stroller_model",
+    "entity": "family",
+    "attribute": "stroller_model",
+    "value": "MetroFold Compact",
+    "status": "confirmed",
+    "valid_from": "S3T5",
+    "valid_until": null,
+    "supersedes": [
+      "m_0002_02"
+    ],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S3T5"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S3T5"
+      ],
+      "episode_evidence_keywords": [
+        "MetroFold Compact"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [
+        "D1:2",
+        "D1:3"
+      ],
+      "source_supported": false,
+      "design_reason": "cover pure CONFIRM: the value is identical while status changes"
+    },
+    "storage_priority": "must_store"
+  },
+  {
+    "memory_id": "m_0002_06",
+    "slot": "outing.borrowed_van",
+    "entity": "outing",
+    "attribute": "borrowed_van",
+    "value": "cousin's van",
+    "status": "confirmed",
+    "valid_from": "S3T9",
+    "valid_until": "S6T7",
+    "supersedes": [],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S3T9"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S3T9"
+      ],
+      "episode_evidence_keywords": [
+        "cousin",
+        "van"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [
+        "D2:1",
+        "D2:12"
+      ],
+      "source_supported": false,
+      "design_reason": "introduce a temporary transport resource for later RETRACT coverage"
+    },
+    "storage_priority": "must_store"
+  },
+  {
+    "memory_id": "m_0002_07",
+    "slot": "outing.pickup_location",
+    "entity": "outing",
+    "attribute": "pickup_location",
+    "value": [
+      "BabyHub store",
+      "Central Station parcel locker"
+    ],
+    "status": "tentative",
+    "valid_from": "S4T3",
+    "valid_until": "S6T1",
+    "supersedes": [],
+    "superseded_by": [
+      "m_0002_09"
+    ],
+    "confidence": 0.7,
+    "source_turns": [
+      "S4T3"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S4T3"
+      ],
+      "episode_evidence_keywords": [
+        "BabyHub store",
+        "Central Station parcel locker"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [
+        "D1:7"
+      ],
+      "source_supported": false,
+      "design_reason": "introduce two pickup candidates before availability changes"
+    },
+    "storage_priority": "must_store"
+  },
+  {
+    "memory_id": "m_0002_08",
+    "slot": "outing.date",
+    "entity": "outing",
+    "attribute": "date",
+    "value": {
+      "previous_value": "2026-09-20",
+      "current_value": null
+    },
+    "status": "unresolved",
+    "valid_from": "S5T9",
+    "valid_until": "S7T7",
+    "supersedes": [
+      "m_0002_04"
+    ],
+    "superseded_by": [
+      "m_0002_10"
+    ],
+    "confidence": 1.0,
+    "source_turns": [
+      "S5T9"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S5T9"
+      ],
+      "episode_evidence_keywords": [
+        "September 20",
+        "no longer works",
+        "haven't agreed on a replacement date"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "make the old date unsafe to use until clarification"
+    },
+    "storage_priority": "must_store",
+    "reason": "September 20 no longer works and no replacement date is confirmed"
+  },
+  {
+    "memory_id": "m_0002_09",
+    "slot": "outing.pickup_location",
+    "entity": "outing",
+    "attribute": "pickup_location",
+    "value": {
+      "unavailable": "BabyHub store",
+      "unconfirmed": "Central Station parcel locker"
+    },
+    "status": "unresolved",
+    "valid_from": "S6T1",
+    "valid_until": null,
+    "supersedes": [
+      "m_0002_07"
+    ],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S6T1"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S6T1"
+      ],
+      "episode_evidence_keywords": [
+        "BabyHub store",
+        "can't hold the stroller",
+        "Central Station parcel locker",
+        "don't have a pickup location"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "create a second unresolved required slot for clarification coverage"
+    },
+    "storage_priority": "must_store",
+    "reason": "the store option failed and the locker has not been selected"
+  },
+  {
+    "memory_id": "m_0002_10",
+    "slot": "outing.date",
+    "entity": "outing",
+    "attribute": "date",
+    "value": "2026-10-11",
+    "status": "confirmed",
+    "valid_from": "S7T7",
+    "valid_until": null,
+    "supersedes": [
+      "m_0002_08"
+    ],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S7T7"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S7T7"
+      ],
+      "episode_evidence_keywords": [
+        "October 11, 2026"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "deterministic resolution of the first clarification checkpoint"
+    },
+    "storage_priority": "must_store"
+  }
+]

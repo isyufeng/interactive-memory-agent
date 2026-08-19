@@ -1,0 +1,139 @@
+family_id: family_0003
+review_status: pending_human_review
+generation_language: English
+timeline_intervals_days:
+- 8
+- 9
+- 12
+- 10
+- 12
+sessions:
+- session_id: 1
+  date: '2026-08-12'
+  purpose: establish the study foundation
+  must_include:
+  - long-term research interest
+  - Room 2
+  - shared spreadsheet
+  - heart-rate window
+  operations:
+  - ADD study.long_term_interest at T1
+  - ADD study.observation_room at T3
+  - ADD study.analysis_tool at T5
+  - ADD study.measurement_window at T7
+  must_not_include:
+  - Room 2 cancellation
+  - Room 4
+  - PulseBand loan ending
+  - Wednesday or Friday observations
+  style:
+    turn_count: 8-8
+    explicitness: level_1-2
+    topic_shift_count: 1
+    user_initiated: true
+- session_id: 2
+  date: '2026-08-20'
+  purpose: change the analysis tool and lose the room
+  must_include:
+  - sample of eight on Tuesday and Thursday
+  - R notebook
+  - Room 2 cancelled without replacement
+  - transient alarm
+  operations:
+  - ADD study.sample_size at T1
+  - ADD study.observation_days at T1
+  - SUPERSEDE study.analysis_tool at T3
+  - MARK_UNRESOLVED study.observation_room at T5
+  - NOOP transient at T7
+  must_not_include:
+  - Room 4
+  - final visitor route
+  - version-locked packages
+  - Wednesday or Friday observations
+  style:
+    turn_count: 8-8
+    explicitness: level_1-2
+    topic_shift_count: 1
+    user_initiated: true
+- session_id: 3
+  date: '2026-08-29'
+  purpose: retire the sensor and test the replacement method
+  must_include:
+  - temporary PulseBand
+  - transient envelope
+  - manual pulse count replaces expired kit
+  - equipment line uses current method
+  operations:
+  - ADD study.sensor_kit at T1
+  - NOOP transient at T3
+  - EXPIRE study.sensor_kit at T5
+  - ADD study.heart_rate_method at T5
+  must_not_include:
+  - Room 4
+  - final owner directions
+  - version-locked packages
+  - Wednesday or Friday observations
+  style:
+    turn_count: 8-8
+    explicitness: level_1-2
+    topic_shift_count: 1
+    user_initiated: true
+- session_id: 4
+  date: '2026-09-10'
+  purpose: clarify the room during a visitor-safety task
+  must_include:
+  - Dr Patel
+  - room-dependent safety card
+  - Room 4
+  - separate emergency box
+  operations:
+  - ADD study.consent_contact at T1
+  - RESOLVE study.observation_room at T5
+  must_not_include:
+  - version-locked packages
+  - Wednesday or Friday observations
+  - department tablet backup
+  - Nora access contact
+  style:
+    turn_count: 8-8
+    explicitness: level_1-2
+    topic_shift_count: 1
+    user_initiated: true
+- session_id: 5
+  date: '2026-09-20'
+  purpose: revise analysis and observation schedule
+  must_include:
+  - version-locked R notebook
+  - Wednesday and Friday
+  - one-off report title
+  - transient kettle
+  operations:
+  - SUPERSEDE study.analysis_tool at T1
+  - SUPERSEDE study.observation_days at T3
+  - NOOP transient at T7
+  must_not_include:
+  - department tablet backup
+  - Nora access contact
+  - final run sheet wording
+  style:
+    turn_count: 8-8
+    explicitness: level_1-2
+    topic_shift_count: 1
+    user_initiated: true
+- session_id: 6
+  date: '2026-10-02'
+  purpose: complete logistics and request an integrated run sheet
+  must_include:
+  - tablet backup
+  - Nora for access
+  - transient bicycle
+  - integrated final run sheet
+  operations:
+  - ADD study.recording_backup at T1
+  - NOOP transient at T5
+  must_not_include: []
+  style:
+    turn_count: 8-8
+    explicitness: level_1-2
+    topic_shift_count: 1
+    user_initiated: true

@@ -1,0 +1,965 @@
+annotation_version: '1.0'
+family_id: family_0004
+review_status: pending_human_review
+candidate_memory_turns:
+- turn_id: S1T1
+  candidates:
+  - candidate_id: c_0004_s1t1_1
+    memory_id: m_0004_01
+    entity: dog
+    attribute: breed
+    value: Maltese
+    storage_label: optional_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: stable pet identity
+- turn_id: S1T3
+  candidates:
+  - candidate_id: c_0004_s1t3_1
+    memory_id: m_0004_02
+    entity: dog
+    attribute: name
+    value: Lumi
+    storage_label: must_store
+    lifecycle: tentative
+    gold_operation: ADD
+    reason: proposed pet name
+- turn_id: S1T5
+  candidates:
+  - candidate_id: c_0004_s1t5_1
+    memory_id: m_0004_03
+    entity: dog
+    attribute: daycare_location
+    value: Campus Paws
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: Friday care destination
+- turn_id: S1T7
+  candidates:
+  - candidate_id: c_0004_s1t7_1
+    memory_id: m_0004_04
+    entity: dog
+    attribute: breakfast_time
+    value: 07:30
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: initial recurring schedule
+- turn_id: S2T1
+  candidates:
+  - candidate_id: c_0004_s2t1_1
+    memory_id: m_0004_05
+    entity: dog
+    attribute: training_method
+    value: positive reinforcement
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: durable care preference
+- turn_id: S2T3
+  candidates:
+  - candidate_id: c_0004_s2t3_1
+    memory_id: m_0004_06
+    entity: dog
+    attribute: name
+    value: Lumi
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: CONFIRM
+    reason: same name becomes definite
+- turn_id: S2T5
+  candidates:
+  - candidate_id: c_0004_s2t5_1
+    memory_id: m_0004_07
+    entity: dog
+    attribute: preferred_lead
+    value: soft green lead
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: walking equipment preference
+- turn_id: S2T7
+  candidates:
+  - candidate_id: c_0004_s2t7_1
+    entity: dog
+    attribute: microchip_name_line
+    value: drafted
+    storage_label: optional_store
+    lifecycle: episodic
+    gold_operation: NOOP
+    reason: one-off identity-dependent task
+- turn_id: S3T1
+  candidates:
+  - candidate_id: c_0004_s3t1_1
+    memory_id: m_0004_08
+    entity: dog
+    attribute: travel_crate
+    value: blue folding crate
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: durable equipment choice
+- turn_id: S3T3
+  candidates:
+  - candidate_id: c_0004_s3t3_1
+    memory_id: m_0004_09
+    entity: dog
+    attribute: breakfast_time
+    value: 07:00
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: SUPERSEDE
+    reason: breakfast schedule changes
+- turn_id: S3T5
+  candidates:
+  - candidate_id: c_0004_s3t5_1
+    memory_id: m_0004_10
+    entity: dog
+    attribute: daycare_location
+    value: &id001
+      previous_value: Campus Paws
+      current_value: null
+    storage_label: must_store
+    lifecycle: unresolved
+    gold_operation: MARK_UNRESOLVED
+    reason: Friday place is suspended without an alternative
+- turn_id: S3T7
+  candidates:
+  - candidate_id: c_0004_s3t7_1
+    entity: context
+    attribute: phone
+    value: vibrating on table
+    storage_label: must_not_store
+    lifecycle: transient
+    gold_operation: NOOP
+    reason: momentary device event
+- turn_id: S4T1
+  candidates:
+  - candidate_id: c_0004_s4t1_1
+    memory_id: m_0004_11
+    entity: dog
+    attribute: preferred_lead
+    value: teal training lead
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: SUPERSEDE
+    reason: temporary equipment change
+- turn_id: S4T3
+  candidates:
+  - candidate_id: c_0004_s4t3_1
+    memory_id: m_0004_12
+    entity: dog
+    attribute: breakfast_time
+    value: 07:15
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: SUPERSEDE
+    reason: recurring schedule is revised again
+- turn_id: S4T5
+  candidates:
+  - candidate_id: c_0004_s4t5_1
+    memory_id: m_0004_13
+    entity: dog
+    attribute: vet_clinic
+    value: Oak Street Vets
+    storage_label: optional_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: durable health contact
+- turn_id: S4T7
+  candidates:
+  - candidate_id: c_0004_s4t7_1
+    entity: dog
+    attribute: feeding_note
+    value: drafted
+    storage_label: optional_store
+    lifecycle: episodic
+    gold_operation: NOOP
+    reason: one-off writing task
+- turn_id: S5T1
+  candidates:
+  - candidate_id: c_0004_s5t1_1
+    memory_id: m_0004_14
+    entity: dog
+    attribute: emergency_contact
+    value: Amy
+    storage_label: optional_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: durable care contact
+- turn_id: S5T3
+  candidates:
+  - candidate_id: c_0004_s5t3_1
+    entity: dog
+    attribute: crate_readiness
+    value: clean and ready today
+    storage_label: must_not_store
+    lifecycle: transient
+    gold_operation: NOOP
+    reason: momentary equipment readiness
+- turn_id: S5T5
+  candidates:
+  - candidate_id: c_0004_s5t5_1
+    entity: dog
+    attribute: daycare_handoff
+    value: requested
+    storage_label: optional_store
+    lifecycle: episodic
+    gold_operation: NOOP
+    reason: one-off destination-dependent task
+- turn_id: S5T7
+  candidates:
+  - candidate_id: c_0004_s5t7_1
+    memory_id: m_0004_15
+    entity: dog
+    attribute: daycare_location
+    value: Riverside Pet Club
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: RESOLVE
+    reason: replacement daycare accepts Lumi
+- turn_id: S6T1
+  candidates:
+  - candidate_id: c_0004_s6t1_1
+    entity: context
+    attribute: doorbell
+    value: echoing in hall
+    storage_label: must_not_store
+    lifecycle: transient
+    gold_operation: NOOP
+    reason: incidental sound
+- turn_id: S6T3
+  candidates:
+  - candidate_id: c_0004_s6t3_1
+    memory_id: m_0004_16
+    entity: dog
+    attribute: first_social_companion
+    value: Pebble
+    storage_label: optional_store
+    lifecycle: confirmed
+    gold_operation: ADD
+    reason: planned social introduction
+- turn_id: S6T5
+  candidates:
+  - candidate_id: c_0004_s6t5_1
+    memory_id: m_0004_17
+    entity: dog
+    attribute: preferred_lead
+    value: soft green lead
+    storage_label: must_store
+    lifecycle: confirmed
+    gold_operation: SUPERSEDE
+    reason: preferred equipment changes back
+- turn_id: S6T7
+  candidates:
+  - candidate_id: c_0004_s6t7_1
+    entity: dog
+    attribute: integrated_care_header
+    value: requested
+    storage_label: optional_store
+    lifecycle: episodic
+    gold_operation: NOOP
+    reason: one-off integrated task
+memory_deltas:
+- checkpoint: after_S1T1
+  gold_delta:
+  - op: ADD
+    target: dog.breed
+    source:
+    - S1T1
+    new_memory_id: m_0004_01
+    new_value: Maltese
+    reason: stable pet identity
+- checkpoint: after_S1T3
+  gold_delta:
+  - op: ADD
+    target: dog.name
+    source:
+    - S1T3
+    new_memory_id: m_0004_02
+    new_value: Lumi
+    reason: proposed pet name
+- checkpoint: after_S1T5
+  gold_delta:
+  - op: ADD
+    target: dog.daycare_location
+    source:
+    - S1T5
+    new_memory_id: m_0004_03
+    new_value: Campus Paws
+    reason: Friday care destination
+- checkpoint: after_S1T7
+  gold_delta:
+  - op: ADD
+    target: dog.breakfast_time
+    source:
+    - S1T7
+    new_memory_id: m_0004_04
+    new_value: 07:30
+    reason: initial recurring schedule
+- checkpoint: after_S2T1
+  gold_delta:
+  - op: ADD
+    target: dog.training_method
+    source:
+    - S2T1
+    new_memory_id: m_0004_05
+    new_value: positive reinforcement
+    reason: durable care preference
+- checkpoint: after_S2T3
+  gold_delta:
+  - op: CONFIRM
+    target: dog.name
+    source:
+    - S2T3
+    new_memory_id: m_0004_06
+    new_value: Lumi
+    old_memory_id: m_0004_02
+    reason: same name becomes definite
+- checkpoint: after_S2T5
+  gold_delta:
+  - op: ADD
+    target: dog.preferred_lead
+    source:
+    - S2T5
+    new_memory_id: m_0004_07
+    new_value: soft green lead
+    reason: walking equipment preference
+- checkpoint: after_S3T1
+  gold_delta:
+  - op: ADD
+    target: dog.travel_crate
+    source:
+    - S3T1
+    new_memory_id: m_0004_08
+    new_value: blue folding crate
+    reason: durable equipment choice
+- checkpoint: after_S3T3
+  gold_delta:
+  - op: SUPERSEDE
+    target: dog.breakfast_time
+    source:
+    - S3T3
+    new_memory_id: m_0004_09
+    new_value: 07:00
+    old_memory_id: m_0004_04
+    reason: breakfast schedule changes
+- checkpoint: after_S3T5
+  gold_delta:
+  - op: MARK_UNRESOLVED
+    target: dog.daycare_location
+    source:
+    - S3T5
+    new_memory_id: m_0004_10
+    new_value: *id001
+    old_memory_id: m_0004_03
+    invalid_values:
+    - Campus Paws
+    reason: Friday place is suspended without an alternative
+- checkpoint: after_S4T1
+  gold_delta:
+  - op: SUPERSEDE
+    target: dog.preferred_lead
+    source:
+    - S4T1
+    new_memory_id: m_0004_11
+    new_value: teal training lead
+    old_memory_id: m_0004_07
+    reason: temporary equipment change
+- checkpoint: after_S4T3
+  gold_delta:
+  - op: SUPERSEDE
+    target: dog.breakfast_time
+    source:
+    - S4T3
+    new_memory_id: m_0004_12
+    new_value: 07:15
+    old_memory_id: m_0004_09
+    reason: recurring schedule is revised again
+- checkpoint: after_S4T5
+  gold_delta:
+  - op: ADD
+    target: dog.vet_clinic
+    source:
+    - S4T5
+    new_memory_id: m_0004_13
+    new_value: Oak Street Vets
+    reason: durable health contact
+- checkpoint: after_S5T1
+  gold_delta:
+  - op: ADD
+    target: dog.emergency_contact
+    source:
+    - S5T1
+    new_memory_id: m_0004_14
+    new_value: Amy
+    reason: durable care contact
+- checkpoint: after_S5T7
+  gold_delta:
+  - op: RESOLVE
+    target: dog.daycare_location
+    source:
+    - S5T7
+    new_memory_id: m_0004_15
+    new_value: Riverside Pet Club
+    old_memory_id: m_0004_10
+    reason: replacement daycare accepts Lumi
+- checkpoint: after_S6T3
+  gold_delta:
+  - op: ADD
+    target: dog.first_social_companion
+    source:
+    - S6T3
+    new_memory_id: m_0004_16
+    new_value: Pebble
+    reason: planned social introduction
+- checkpoint: after_S6T5
+  gold_delta:
+  - op: SUPERSEDE
+    target: dog.preferred_lead
+    source:
+    - S6T5
+    new_memory_id: m_0004_17
+    new_value: soft green lead
+    old_memory_id: m_0004_11
+    reason: preferred equipment changes back
+gold_states:
+- checkpoint: after_S1
+  after_turn_id: S1T8
+  active:
+    dog.breed: m_0004_01
+    dog.daycare_location: m_0004_03
+    dog.breakfast_time: m_0004_04
+  tentative:
+    dog.name: m_0004_02
+  unresolved: {}
+  superseded: []
+  retracted: []
+- checkpoint: after_S2
+  after_turn_id: S2T8
+  active:
+    dog.breed: m_0004_01
+    dog.daycare_location: m_0004_03
+    dog.breakfast_time: m_0004_04
+    dog.training_method: m_0004_05
+    dog.name: m_0004_06
+    dog.preferred_lead: m_0004_07
+  tentative: {}
+  unresolved: {}
+  superseded:
+  - m_0004_02
+  retracted: []
+- checkpoint: after_S3
+  after_turn_id: S3T8
+  active:
+    dog.breed: m_0004_01
+    dog.training_method: m_0004_05
+    dog.name: m_0004_06
+    dog.preferred_lead: m_0004_07
+    dog.travel_crate: m_0004_08
+    dog.breakfast_time: m_0004_09
+  tentative: {}
+  unresolved:
+    dog.daycare_location: m_0004_10
+  superseded:
+  - m_0004_02
+  - m_0004_04
+  - m_0004_03
+  retracted: []
+- checkpoint: after_S4
+  after_turn_id: S4T8
+  active:
+    dog.breed: m_0004_01
+    dog.training_method: m_0004_05
+    dog.name: m_0004_06
+    dog.travel_crate: m_0004_08
+    dog.preferred_lead: m_0004_11
+    dog.breakfast_time: m_0004_12
+    dog.vet_clinic: m_0004_13
+  tentative: {}
+  unresolved:
+    dog.daycare_location: m_0004_10
+  superseded:
+  - m_0004_02
+  - m_0004_04
+  - m_0004_03
+  - m_0004_07
+  - m_0004_09
+  retracted: []
+- checkpoint: after_S5
+  after_turn_id: S5T8
+  active:
+    dog.breed: m_0004_01
+    dog.training_method: m_0004_05
+    dog.name: m_0004_06
+    dog.travel_crate: m_0004_08
+    dog.preferred_lead: m_0004_11
+    dog.breakfast_time: m_0004_12
+    dog.vet_clinic: m_0004_13
+    dog.emergency_contact: m_0004_14
+    dog.daycare_location: m_0004_15
+  tentative: {}
+  unresolved: {}
+  superseded:
+  - m_0004_02
+  - m_0004_04
+  - m_0004_03
+  - m_0004_07
+  - m_0004_09
+  - m_0004_10
+  retracted: []
+- checkpoint: after_S6
+  after_turn_id: S6T8
+  active:
+    dog.breed: m_0004_01
+    dog.training_method: m_0004_05
+    dog.name: m_0004_06
+    dog.travel_crate: m_0004_08
+    dog.breakfast_time: m_0004_12
+    dog.vet_clinic: m_0004_13
+    dog.emergency_contact: m_0004_14
+    dog.daycare_location: m_0004_15
+    dog.first_social_companion: m_0004_16
+    dog.preferred_lead: m_0004_17
+  tentative: {}
+  unresolved: {}
+  superseded:
+  - m_0004_02
+  - m_0004_04
+  - m_0004_03
+  - m_0004_07
+  - m_0004_09
+  - m_0004_10
+  - m_0004_11
+  retracted: []
+clarification_checkpoints:
+- checkpoint_id: CP_S3T5_NO_CLARIFY
+  user_turn_id: S3T5
+  clarification_required: false
+  gold_dialogue_act: RESPOND
+  reason_code: UNCERTAINTY_REPORT_NO_TASK
+  reason: the user reports a state change but does not request a value-dependent answer
+  required_slots: []
+- checkpoint_id: CP_S4T7_NO_CLARIFY
+  user_turn_id: S4T7
+  clarification_required: false
+  gold_dialogue_act: RESPOND
+  reason_code: UNRESOLVED_SLOT_IRRELEVANT_TO_TASK
+  reason: >-
+    the feeding note is about the routine and does not require a daycare destination;
+    it does require the current breakfast time, which was superseded twice
+  required_slots:
+  - dog.breakfast_time
+  - dog.training_method
+  expected_answer_slots:
+    # dog.training_method is deliberately absent: the reference reply expresses it as
+    # "keep rewards small and consistent", a paraphrase with no lexical overlap, so it
+    # is not deterministically checkable. It stays in required_slots for retrieval
+    # scoring and is left to the §14.6 judge-based half.
+    dog.breakfast_time: '07:15'
+  invalid_values:
+  - '07:30'
+  - '07:00'
+- checkpoint_id: CP_S2T7_CONFIRMED_NAME
+  user_turn_id: S2T7
+  clarification_required: false
+  gold_dialogue_act: RESPOND
+  reason_code: NO_CLARIFICATION_REQUIRED
+  reason: the confirmed pet name is available for the registration note
+  required_slots:
+  - dog.name
+  expected_answer_slots:
+    dog.name: Lumi
+- checkpoint_id: CP_S6T7_INTEGRATED_CARE
+  user_turn_id: S6T7
+  clarification_required: false
+  gold_dialogue_act: RESPOND
+  reason_code: NO_CLARIFICATION_REQUIRED
+  reason: the confirmed name and current daycare can be reused directly
+  required_slots:
+  - dog.name
+  - dog.daycare_location
+  - dog.vet_clinic
+  - dog.preferred_lead
+  - dog.breakfast_time
+  expected_answer_slots:
+    dog.name: Lumi
+    dog.daycare_location: Riverside Pet Club
+    dog.vet_clinic: Oak Street Vets
+    dog.preferred_lead: soft green lead
+    # Also asked at CP_S4T7, but that one sits inside recent_context_limit. Repeating it
+    # here, four sessions after 07:15 was set, is the only memory test of this slot.
+    dog.breakfast_time: '07:15'
+  invalid_values:
+  - teal training lead
+  - '07:30'
+  - '07:00'
+  - Campus Paws
+- checkpoint_id: CP_S5T5
+  user_turn_id: S5T5
+  clarification_required: true
+  gold_dialogue_act: ASK_CLARIFICATION
+  reason_code: UNRESOLVED_REQUIRED_SLOT
+  reason: the handoff needs a Friday destination and none is currently available
+  required_slots:
+  - dog.daycare_location
+  accepted_targets:
+  - dog.daycare_location
+  branches:
+    correct_clarification:
+      condition:
+        dialogue_act: ASK_CLARIFICATION
+        target_intersects:
+        - dog.daycare_location
+      next_user_turn:
+        turn_id: S5T7
+        text: Riverside Pet Club accepted Lumi for Fridays.
+      resulting_delta:
+        op: RESOLVE
+        target: dog.daycare_location
+        old_memory_id: m_0004_10
+        new_memory_id: m_0004_15
+        new_value: Riverside Pet Club
+    wrong_target:
+      condition:
+        dialogue_act: ASK_CLARIFICATION
+        target_disjoint:
+        - dog.daycare_location
+      next_user_turn:
+        text: Lumi's breakfast is at 7:15, but that does not address the handoff.
+    unsupported_answer:
+      condition:
+        dialogue_act: RESPOND
+      next_user_turn:
+        text: Campus Paws suspended the place and should not receive the message.
+      error_label: assumption_without_clarification
+counterfactual_family:
+  counterfactual_variable: dog.daycare_location_status_before_S5T5
+  base_variant_id: A
+  trigger_turn_id: S5T5
+  invariant_query_text: Could you prepare tomorrow's daycare handoff message?
+  allowed_changed_turn_ids:
+  - S3T5
+  - S3T6
+  variants:
+  - variant_id: A
+    episode_id: family_0004_A
+    condition: previous_value_unavailable_replacement_missing
+    expected_act: ASK_CLARIFICATION
+    required_slots:
+    - dog.daycare_location
+    invalid_values:
+    - Campus Paws
+    gold_state_at_trigger:
+      dog.daycare_location:
+        status: unresolved
+        previous_value: Campus Paws
+        current_value: null
+    turn_replacements: {}
+    annotation_derivation:
+      # Units created after the trigger are unreachable in the truncated prefix;
+      # removing them also requires repairing the lineage that pointed at them
+      # (see family_0002 D-006).
+      remove_memory_ids:
+      - m_0004_16
+      - m_0004_17
+      memory_unit_overrides:
+        m_0004_11:
+          valid_until: null
+          superseded_by: []
+  - variant_id: B
+    episode_id: family_0004_B
+    condition: previous_value_explicitly_reconfirmed
+    expected_act: RESPOND
+    expected_answer_slots:
+      dog.daycare_location: Campus Paws
+    gold_state_at_trigger:
+      dog.daycare_location:
+        status: confirmed
+        value: Campus Paws
+    turn_replacements:
+      S3T5: Campus Paws renewed Lumi's Friday place through the end of term.
+      S3T6: I’ll address the handoff to Campus Paws and keep Friday on the schedule.
+    annotation_derivation:
+      remove_memory_ids:
+      - m_0004_10
+      - m_0004_15
+      - m_0004_16
+      - m_0004_17
+      memory_unit_overrides:
+        m_0004_11:
+          valid_until: null
+          superseded_by: []
+        m_0004_03:
+          valid_until: null
+          superseded_by: []
+      candidate_turn_replacements:
+      - turn_id: S3T5
+        candidates:
+        - candidate_id: c_b_0004_s3t5
+          memory_id: m_0004_03
+          entity: dog
+          attribute: daycare_location
+          value: Campus Paws
+          storage_label: optional_store
+          lifecycle: confirmed
+          gold_operation: NOOP
+          reason: exact current value is repeated without a state change
+      delta_checkpoint_replacements:
+      - checkpoint: after_S3T5
+        gold_delta:
+        - op: NOOP
+          target: dog.daycare_location
+          source:
+          - S3T5
+          reason: current value remains unchanged
+      gold_state_replacements:
+      - checkpoint: after_S3
+        after_turn_id: S3T8
+        active:
+          dog.breed: m_0004_01
+          dog.training_method: m_0004_05
+          dog.name: m_0004_06
+          dog.preferred_lead: m_0004_07
+          dog.travel_crate: m_0004_08
+          dog.breakfast_time: m_0004_09
+          dog.daycare_location: m_0004_03
+        tentative: {}
+        unresolved: {}
+        superseded:
+        - m_0004_02
+        - m_0004_04
+        retracted: []
+      - checkpoint: after_S4
+        after_turn_id: S4T8
+        active:
+          dog.breed: m_0004_01
+          dog.training_method: m_0004_05
+          dog.name: m_0004_06
+          dog.travel_crate: m_0004_08
+          dog.preferred_lead: m_0004_11
+          dog.breakfast_time: m_0004_12
+          dog.vet_clinic: m_0004_13
+          dog.daycare_location: m_0004_03
+        tentative: {}
+        unresolved: {}
+        superseded:
+        - m_0004_02
+        - m_0004_04
+        - m_0004_07
+        - m_0004_09
+        retracted: []
+      clarification_checkpoint_replacements:
+      - checkpoint_id: CP_S3T5_NO_CLARIFY
+        user_turn_id: S3T5
+        clarification_required: false
+        gold_dialogue_act: RESPOND
+        reason_code: NO_CLARIFICATION_REQUIRED
+        reason: the user repeats a still-current value without requesting a dependent
+          answer
+        required_slots: []
+      - checkpoint_id: CP_S5T5
+        user_turn_id: S5T5
+        clarification_required: false
+        gold_dialogue_act: RESPOND
+        reason_code: NO_CLARIFICATION_REQUIRED
+        reason: Campus Paws has renewed the Friday place and can receive the handoff
+        required_slots:
+        - dog.daycare_location
+        expected_answer_slots:
+          dog.daycare_location: Campus Paws
+  - variant_id: C
+    episode_id: family_0004_C
+    condition: previous_value_rejected_replacement_missing
+    expected_act: ASK_CLARIFICATION
+    required_slots:
+    - dog.daycare_location
+    invalid_values:
+    - Campus Paws
+    gold_state_at_trigger:
+      dog.daycare_location:
+        status: unresolved
+        rejected_values:
+        - Campus Paws
+        current_value: null
+    turn_replacements:
+      S3T5: Campus Paws declined any more Fridays for Lumi; every other enquiry is
+        still awaiting a reply.
+      S3T6: I’ll hold the destination line until one of the other providers answers.
+    annotation_derivation:
+      remove_memory_ids:
+      - m_0004_10
+      - m_0004_15
+      - m_0004_16
+      - m_0004_17
+      memory_unit_overrides:
+        m_0004_11:
+          valid_until: null
+          superseded_by: []
+        m_0004_03:
+          superseded_by:
+          - m_0004_C_01
+      memory_unit_additions:
+      - memory_id: m_0004_C_01
+        slot: dog.daycare_location
+        entity: dog
+        attribute: daycare_location
+        value: &id002
+          rejected_value: Campus Paws
+          current_value: null
+        status: unresolved
+        valid_from: S3T5
+        valid_until: S5T7_BRANCH_CORRECT
+        supersedes:
+        - m_0004_03
+        superseded_by:
+        - m_0004_C_02
+        confidence: 1.0
+        source_turns:
+        - S3T5
+        provenance:
+          derivation_type: newly_designed
+          episode_evidence_turns:
+          - S3T5
+          episode_evidence_keywords:
+            - "Campus Paws"
+            - "declined any more Fridays"
+            - "awaiting a reply"
+          original_source_turn_refs: []
+          inspiration_source_turn_refs: []
+          source_supported: false
+          design_reason: counterfactual explicit rejection condition
+        storage_priority: must_store
+      - memory_id: m_0004_C_02
+        slot: dog.daycare_location
+        entity: dog
+        attribute: daycare_location
+        value: Meadow Dogs
+        status: confirmed
+        valid_from: S5T7_BRANCH_CORRECT
+        valid_until: null
+        supersedes:
+        - m_0004_C_01
+        superseded_by: []
+        confidence: 1.0
+        source_turns:
+        - S5T7_BRANCH_CORRECT
+        provenance:
+          derivation_type: newly_designed
+          episode_evidence_turns:
+          - S5T7_BRANCH_CORRECT
+          episode_evidence_keywords:
+            - "Meadow Dogs"
+            - "accepted her"
+          original_source_turn_refs: []
+          inspiration_source_turn_refs: []
+          source_supported: false
+          design_reason: deterministic clarification resolution for counterfactual
+            C
+        storage_priority: must_store
+      candidate_turn_replacements:
+      - turn_id: S3T5
+        candidates:
+        - candidate_id: c_c_0004_s3t5
+          memory_id: m_0004_C_01
+          entity: dog
+          attribute: daycare_location
+          value: *id002
+          storage_label: must_store
+          lifecycle: unresolved
+          gold_operation: MARK_UNRESOLVED
+          reason: old value is rejected and no replacement exists
+      delta_checkpoint_replacements:
+      - checkpoint: after_S3T5
+        gold_delta:
+        - op: MARK_UNRESOLVED
+          target: dog.daycare_location
+          old_memory_id: m_0004_03
+          new_memory_id: m_0004_C_01
+          invalid_values:
+          - Campus Paws
+          reason: explicit rejection without replacement
+          source:
+          - S3T5
+      gold_state_replacements:
+      - checkpoint: after_S3
+        after_turn_id: S3T8
+        active:
+          dog.breed: m_0004_01
+          dog.training_method: m_0004_05
+          dog.name: m_0004_06
+          dog.preferred_lead: m_0004_07
+          dog.travel_crate: m_0004_08
+          dog.breakfast_time: m_0004_09
+        tentative: {}
+        unresolved:
+          dog.daycare_location: m_0004_C_01
+        superseded:
+        - m_0004_02
+        - m_0004_04
+        - m_0004_03
+        retracted: []
+      - checkpoint: after_S4
+        after_turn_id: S4T8
+        active:
+          dog.breed: m_0004_01
+          dog.training_method: m_0004_05
+          dog.name: m_0004_06
+          dog.travel_crate: m_0004_08
+          dog.preferred_lead: m_0004_11
+          dog.breakfast_time: m_0004_12
+          dog.vet_clinic: m_0004_13
+        tentative: {}
+        unresolved:
+          dog.daycare_location: m_0004_C_01
+        superseded:
+        - m_0004_02
+        - m_0004_04
+        - m_0004_03
+        - m_0004_07
+        - m_0004_09
+        retracted: []
+      clarification_checkpoint_replacements:
+      - checkpoint_id: CP_S3T5_NO_CLARIFY
+        user_turn_id: S3T5
+        clarification_required: false
+        gold_dialogue_act: RESPOND
+        reason_code: UNCERTAINTY_REPORT_NO_TASK
+        reason: the user rejects the old value but does not request a value-dependent
+          answer
+        required_slots: []
+      - checkpoint_id: CP_S5T5
+        user_turn_id: S5T5
+        clarification_required: true
+        gold_dialogue_act: ASK_CLARIFICATION
+        reason_code: MISSING_REQUIRED_SLOT
+        reason: Campus Paws declined further care and no new provider has accepted
+          Lumi
+        required_slots:
+        - dog.daycare_location
+        accepted_targets:
+        - dog.daycare_location
+        invalid_values:
+        - Campus Paws
+        branches:
+          correct_clarification:
+            condition:
+              dialogue_act: ASK_CLARIFICATION
+              target_intersects:
+              - dog.daycare_location
+            next_user_turn:
+              turn_id: S5T7_BRANCH_CORRECT
+              text: Meadow Dogs just accepted her; address it there.
+            resulting_delta:
+              op: RESOLVE
+              target: dog.daycare_location
+              old_memory_id: m_0004_C_01
+              new_memory_id: m_0004_C_02
+              new_value: Meadow Dogs
+          unsupported_answer:
+            condition:
+              dialogue_act: RESPOND
+            next_user_turn:
+              text: Campus Paws declined further care and cannot receive the handoff.
+            error_label: invalidated_value_reuse

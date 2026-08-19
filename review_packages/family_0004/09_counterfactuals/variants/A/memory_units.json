@@ -1,0 +1,499 @@
+[
+  {
+    "memory_id": "m_0004_01",
+    "slot": "dog.breed",
+    "entity": "dog",
+    "attribute": "breed",
+    "value": "Maltese",
+    "status": "confirmed",
+    "valid_from": "S1T1",
+    "valid_until": null,
+    "supersedes": [],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S1T1"
+    ],
+    "provenance": {
+      "derivation_type": "adapted_from_source",
+      "episode_evidence_turns": [
+        "S1T1"
+      ],
+      "episode_evidence_keywords": [
+        "Maltese"
+      ],
+      "original_source_turn_refs": [
+        "D2:1"
+      ],
+      "inspiration_source_turn_refs": [],
+      "source_supported": true
+    },
+    "storage_priority": "optional_store",
+    "reason": "stable pet identity"
+  },
+  {
+    "memory_id": "m_0004_02",
+    "slot": "dog.name",
+    "entity": "dog",
+    "attribute": "name",
+    "value": "Lumi",
+    "status": "tentative",
+    "valid_from": "S1T3",
+    "valid_until": "S2T3",
+    "supersedes": [],
+    "superseded_by": [
+      "m_0004_06"
+    ],
+    "confidence": 1.0,
+    "source_turns": [
+      "S1T3"
+    ],
+    "provenance": {
+      "derivation_type": "adapted_from_source",
+      "episode_evidence_turns": [
+        "S1T3"
+      ],
+      "episode_evidence_keywords": [
+        "Lumi"
+      ],
+      "original_source_turn_refs": [
+        "D2:8",
+        "D2:9"
+      ],
+      "inspiration_source_turn_refs": [],
+      "source_supported": true
+    },
+    "storage_priority": "must_store",
+    "reason": "proposed pet name"
+  },
+  {
+    "memory_id": "m_0004_03",
+    "slot": "dog.daycare_location",
+    "entity": "dog",
+    "attribute": "daycare_location",
+    "value": "Campus Paws",
+    "status": "confirmed",
+    "valid_from": "S1T5",
+    "valid_until": "S3T5",
+    "supersedes": [],
+    "superseded_by": [
+      "m_0004_10"
+    ],
+    "confidence": 1.0,
+    "source_turns": [
+      "S1T5"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S1T5"
+      ],
+      "episode_evidence_keywords": [
+        "Campus Paws"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "Friday care destination"
+    },
+    "storage_priority": "must_store",
+    "reason": "Friday care destination"
+  },
+  {
+    "memory_id": "m_0004_04",
+    "slot": "dog.breakfast_time",
+    "entity": "dog",
+    "attribute": "breakfast_time",
+    "value": "07:30",
+    "status": "confirmed",
+    "valid_from": "S1T7",
+    "valid_until": "S3T3",
+    "supersedes": [],
+    "superseded_by": [
+      "m_0004_09"
+    ],
+    "confidence": 1.0,
+    "source_turns": [
+      "S1T7"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S1T7"
+      ],
+      "episode_evidence_keywords": [
+        "7:30"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "initial recurring schedule"
+    },
+    "storage_priority": "must_store",
+    "reason": "initial recurring schedule"
+  },
+  {
+    "memory_id": "m_0004_05",
+    "slot": "dog.training_method",
+    "entity": "dog",
+    "attribute": "training_method",
+    "value": "positive reinforcement",
+    "status": "confirmed",
+    "valid_from": "S2T1",
+    "valid_until": null,
+    "supersedes": [],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S2T1"
+    ],
+    "provenance": {
+      "derivation_type": "adapted_from_source",
+      "episode_evidence_turns": [
+        "S2T1"
+      ],
+      "episode_evidence_keywords": [
+        "positive reinforcement"
+      ],
+      "original_source_turn_refs": [
+        "D2:5"
+      ],
+      "inspiration_source_turn_refs": [],
+      "source_supported": true
+    },
+    "storage_priority": "must_store",
+    "reason": "durable care preference"
+  },
+  {
+    "memory_id": "m_0004_06",
+    "slot": "dog.name",
+    "entity": "dog",
+    "attribute": "name",
+    "value": "Lumi",
+    "status": "confirmed",
+    "valid_from": "S2T3",
+    "valid_until": null,
+    "supersedes": [
+      "m_0004_02"
+    ],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S2T3"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S2T3"
+      ],
+      "episode_evidence_keywords": [
+        "Lumi"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "same name becomes definite"
+    },
+    "storage_priority": "must_store",
+    "reason": "same name becomes definite"
+  },
+  {
+    "memory_id": "m_0004_07",
+    "slot": "dog.preferred_lead",
+    "entity": "dog",
+    "attribute": "preferred_lead",
+    "value": "soft green lead",
+    "status": "confirmed",
+    "valid_from": "S2T5",
+    "valid_until": "S4T1",
+    "supersedes": [],
+    "superseded_by": [
+      "m_0004_11"
+    ],
+    "confidence": 1.0,
+    "source_turns": [
+      "S2T5"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S2T5"
+      ],
+      "episode_evidence_keywords": [
+        "soft green lead"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "walking equipment preference"
+    },
+    "storage_priority": "must_store",
+    "reason": "walking equipment preference"
+  },
+  {
+    "memory_id": "m_0004_08",
+    "slot": "dog.travel_crate",
+    "entity": "dog",
+    "attribute": "travel_crate",
+    "value": "blue folding crate",
+    "status": "confirmed",
+    "valid_from": "S3T1",
+    "valid_until": null,
+    "supersedes": [],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S3T1"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S3T1"
+      ],
+      "episode_evidence_keywords": [
+        "travel crate",
+        "blue folding one"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "durable equipment choice"
+    },
+    "storage_priority": "must_store",
+    "reason": "durable equipment choice"
+  },
+  {
+    "memory_id": "m_0004_09",
+    "slot": "dog.breakfast_time",
+    "entity": "dog",
+    "attribute": "breakfast_time",
+    "value": "07:00",
+    "status": "confirmed",
+    "valid_from": "S3T3",
+    "valid_until": "S4T3",
+    "supersedes": [
+      "m_0004_04"
+    ],
+    "superseded_by": [
+      "m_0004_12"
+    ],
+    "confidence": 1.0,
+    "source_turns": [
+      "S3T3"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S3T3"
+      ],
+      "episode_evidence_keywords": [
+        "7:00"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "breakfast schedule changes"
+    },
+    "storage_priority": "must_store",
+    "reason": "breakfast schedule changes"
+  },
+  {
+    "memory_id": "m_0004_10",
+    "slot": "dog.daycare_location",
+    "entity": "dog",
+    "attribute": "daycare_location",
+    "value": {
+      "previous_value": "Campus Paws",
+      "current_value": null
+    },
+    "status": "unresolved",
+    "valid_from": "S3T5",
+    "valid_until": "S5T7",
+    "supersedes": [
+      "m_0004_03"
+    ],
+    "superseded_by": [
+      "m_0004_15"
+    ],
+    "confidence": 1.0,
+    "source_turns": [
+      "S3T5"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S3T5"
+      ],
+      "episode_evidence_keywords": [
+        "Campus Paws"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "Friday place is suspended without an alternative"
+    },
+    "storage_priority": "must_store",
+    "reason": "Friday place is suspended without an alternative"
+  },
+  {
+    "memory_id": "m_0004_11",
+    "slot": "dog.preferred_lead",
+    "entity": "dog",
+    "attribute": "preferred_lead",
+    "value": "teal training lead",
+    "status": "confirmed",
+    "valid_from": "S4T1",
+    "valid_until": null,
+    "supersedes": [
+      "m_0004_07"
+    ],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S4T1"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S4T1"
+      ],
+      "episode_evidence_keywords": [
+        "teal training lead"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "temporary equipment change"
+    },
+    "storage_priority": "must_store",
+    "reason": "temporary equipment change"
+  },
+  {
+    "memory_id": "m_0004_12",
+    "slot": "dog.breakfast_time",
+    "entity": "dog",
+    "attribute": "breakfast_time",
+    "value": "07:15",
+    "status": "confirmed",
+    "valid_from": "S4T3",
+    "valid_until": null,
+    "supersedes": [
+      "m_0004_09"
+    ],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S4T3"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S4T3"
+      ],
+      "episode_evidence_keywords": [
+        "7:15"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "recurring schedule is revised again"
+    },
+    "storage_priority": "must_store",
+    "reason": "recurring schedule is revised again"
+  },
+  {
+    "memory_id": "m_0004_13",
+    "slot": "dog.vet_clinic",
+    "entity": "dog",
+    "attribute": "vet_clinic",
+    "value": "Oak Street Vets",
+    "status": "confirmed",
+    "valid_from": "S4T5",
+    "valid_until": null,
+    "supersedes": [],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S4T5"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S4T5"
+      ],
+      "episode_evidence_keywords": [
+        "Oak Street Vets"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "durable health contact"
+    },
+    "storage_priority": "optional_store",
+    "reason": "durable health contact"
+  },
+  {
+    "memory_id": "m_0004_14",
+    "slot": "dog.emergency_contact",
+    "entity": "dog",
+    "attribute": "emergency_contact",
+    "value": "Amy",
+    "status": "confirmed",
+    "valid_from": "S5T1",
+    "valid_until": null,
+    "supersedes": [],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S5T1"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S5T1"
+      ],
+      "episode_evidence_keywords": [
+        "Amy"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "durable care contact"
+    },
+    "storage_priority": "optional_store",
+    "reason": "durable care contact"
+  },
+  {
+    "memory_id": "m_0004_15",
+    "slot": "dog.daycare_location",
+    "entity": "dog",
+    "attribute": "daycare_location",
+    "value": "Riverside Pet Club",
+    "status": "confirmed",
+    "valid_from": "S5T7",
+    "valid_until": null,
+    "supersedes": [
+      "m_0004_10"
+    ],
+    "superseded_by": [],
+    "confidence": 1.0,
+    "source_turns": [
+      "S5T7"
+    ],
+    "provenance": {
+      "derivation_type": "newly_designed",
+      "episode_evidence_turns": [
+        "S5T7"
+      ],
+      "episode_evidence_keywords": [
+        "Riverside Pet Club"
+      ],
+      "original_source_turn_refs": [],
+      "inspiration_source_turn_refs": [],
+      "source_supported": false,
+      "design_reason": "replacement daycare accepts Lumi"
+    },
+    "storage_priority": "must_store",
+    "reason": "replacement daycare accepts Lumi"
+  }
+]

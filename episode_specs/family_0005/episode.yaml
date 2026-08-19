@@ -1,0 +1,86 @@
+spec_version: '1.0'
+family_id: family_0005
+episode_id: family_0005_A
+seed:
+  seed_id: seed_memgallery_fashion_001
+  source_file: Fashion_Personal_Care_Lifestyle_Shopping.json
+  selected_session_ids:
+  - D1
+  - D2
+  derivation_type: persona_conditioned_rewrite
+  selected_elements:
+  - Chloe persona
+  - student budget
+  - sustainable materials
+  - capsule layering
+  - comfortable sneakers
+  elements_not_reused:
+  - exact source dialogue
+  - source assistant responses
+  - source images
+  - original QA wording
+  evidence_refs:
+  - D1:16
+  - D1:3
+  - D1:6
+artifacts:
+  scenario_card: scenario_card.yaml
+  memory_graph: memory_graph.json
+  session_plan: session_plan.yaml
+  lifecycle_annotations: steps_6_9.yaml
+dialogue_generation:
+  mode: authored_draft
+  draft_file: dialogue_draft.json
+  language: en
+  prompt_version: runbook_v1
+gold_exposure:
+- actor: openai-codex-batch-author
+  actor_type: model
+  role: generator
+  steps:
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '10'
+  scope: full_gold
+  date: '2026-08-08'
+  eligible_as_system_under_test: false
+  note: Designed and authored this family, so this actor is ineligible as a system
+    under test.
+- actor: claude-opus-5
+  actor_type: model
+  role: llm_critic
+  steps:
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '10'
+  - '12'
+  - '13'
+  - '14'
+  scope: full_gold
+  date: '2026-08-08'
+  eligible_as_system_under_test: false
+  note: Reviewed the complete family gold in LLM_REVIEW_0003_0010.md and is ineligible
+    as a system under test.
+- actor: human_reviewer_01
+  actor_type: human
+  role: human_reviewer
+  steps: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10']
+  scope: full_gold
+  date: '2026-08-08'
+  eligible_as_system_under_test: false
+  note: Directed and accepted the first single-reviewer revision; identity remains to be filled.
+review_status: pending_human_review

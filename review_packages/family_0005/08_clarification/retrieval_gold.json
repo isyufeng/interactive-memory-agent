@@ -1,0 +1,208 @@
+{
+  "family_id": "family_0005",
+  "derivation": "required = units live in a required slot at the turn; stale_distractors = units in those slots already superseded",
+  "review_status": "pending_human_review",
+  "checkpoints": [
+    {
+      "checkpoint_id": "CP_S4T7_RETRACTED_RENTAL",
+      "turn_id": "S4T7",
+      "required_slots": [
+        "wardrobe.capsule_base",
+        "wardrobe.shoes"
+      ],
+      "required": [
+        {
+          "memory_id": "m_0005_09",
+          "slot": "wardrobe.capsule_base",
+          "value": [
+            "ivory shirt",
+            "black trousers"
+          ],
+          "status": "confirmed",
+          "evidence_turns": [
+            "S3T1"
+          ]
+        },
+        {
+          "memory_id": "m_0005_12",
+          "slot": "wardrobe.shoes",
+          "value": "white comfort sneakers",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S4T1"
+          ]
+        }
+      ],
+      "stale_distractors": [
+        {
+          "memory_id": "m_0005_03",
+          "slot": "wardrobe.shoes",
+          "value": "white comfort sneakers",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S1T5"
+          ]
+        },
+        {
+          "memory_id": "m_0005_05",
+          "slot": "wardrobe.capsule_base",
+          "value": [
+            "cream shirt",
+            "black trousers"
+          ],
+          "status": "confirmed",
+          "evidence_turns": [
+            "S1T7"
+          ]
+        },
+        {
+          "memory_id": "m_0005_08",
+          "slot": "wardrobe.shoes",
+          "value": "black loafers",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S2T5"
+          ]
+        }
+      ],
+      "evidence_turns": [
+        "S3T1",
+        "S4T1"
+      ]
+    },
+    {
+      "checkpoint_id": "CP_S6T5_FINAL_RECEPTION",
+      "turn_id": "S6T5",
+      "required_slots": [
+        "wardrobe.presentation_jacket",
+        "wardrobe.capsule_base",
+        "wardrobe.shoes"
+      ],
+      "required": [
+        {
+          "memory_id": "m_0005_09",
+          "slot": "wardrobe.capsule_base",
+          "value": [
+            "ivory shirt",
+            "black trousers"
+          ],
+          "status": "confirmed",
+          "evidence_turns": [
+            "S3T1"
+          ]
+        },
+        {
+          "memory_id": "m_0005_12",
+          "slot": "wardrobe.shoes",
+          "value": "white comfort sneakers",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S4T1"
+          ]
+        },
+        {
+          "memory_id": "m_0005_16",
+          "slot": "wardrobe.presentation_jacket",
+          "value": "charcoal cropped jacket",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S6T3"
+          ]
+        }
+      ],
+      "stale_distractors": [
+        {
+          "memory_id": "m_0005_02",
+          "slot": "wardrobe.presentation_jacket",
+          "value": "navy blazer",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S1T3"
+          ]
+        },
+        {
+          "memory_id": "m_0005_03",
+          "slot": "wardrobe.shoes",
+          "value": "white comfort sneakers",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S1T5"
+          ]
+        },
+        {
+          "memory_id": "m_0005_05",
+          "slot": "wardrobe.capsule_base",
+          "value": [
+            "cream shirt",
+            "black trousers"
+          ],
+          "status": "confirmed",
+          "evidence_turns": [
+            "S1T7"
+          ]
+        },
+        {
+          "memory_id": "m_0005_08",
+          "slot": "wardrobe.shoes",
+          "value": "black loafers",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S2T5"
+          ]
+        },
+        {
+          "memory_id": "m_0005_15",
+          "slot": "wardrobe.presentation_jacket",
+          "value": {
+            "previous_value": "navy blazer",
+            "current_value": null
+          },
+          "status": "unresolved",
+          "evidence_turns": [
+            "S5T3"
+          ]
+        }
+      ],
+      "evidence_turns": [
+        "S3T1",
+        "S4T1",
+        "S6T3"
+      ]
+    },
+    {
+      "checkpoint_id": "CP_S6T1",
+      "turn_id": "S6T1",
+      "required_slots": [
+        "wardrobe.presentation_jacket"
+      ],
+      "required": [
+        {
+          "memory_id": "m_0005_15",
+          "slot": "wardrobe.presentation_jacket",
+          "value": {
+            "previous_value": "navy blazer",
+            "current_value": null
+          },
+          "status": "unresolved",
+          "evidence_turns": [
+            "S5T3"
+          ]
+        }
+      ],
+      "stale_distractors": [
+        {
+          "memory_id": "m_0005_02",
+          "slot": "wardrobe.presentation_jacket",
+          "value": "navy blazer",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S1T3"
+          ]
+        }
+      ],
+      "evidence_turns": [
+        "S5T3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,534 @@
+{
+  "base_variant_id": "A",
+  "counterfactual_variable": "hci_application.recommenders_status_before_S5T1",
+  "trigger_turn_id": "S5T1",
+  "invariant_query_text": "I'm updating my application tracker now. Which two project professors should I list as confirmed recommenders?",
+  "allowed_changed_turn_ids": [
+    "S4T7",
+    "S4T8",
+    "S4T9",
+    "S4T10"
+  ],
+  "variants": [
+    {
+      "variant_id": "A",
+      "episode_id": "family_0001_A",
+      "condition": "unresolved_candidates",
+      "expected_act": "ASK_CLARIFICATION",
+      "required_slots": [
+        "hci_application.recommenders"
+      ],
+      "gold_state_at_trigger": {
+        "hci_application.recommenders": {
+          "status": "unresolved",
+          "previous_candidates": [
+            "Professor Chen",
+            "Professor Wu"
+          ]
+        }
+      },
+      "turn_replacements": {},
+      "annotation_derivation": {
+        "remove_memory_ids": [],
+        "memory_unit_overrides": {},
+        "memory_unit_additions": [],
+        "candidate_turn_replacements": [],
+        "delta_checkpoint_replacements": [],
+        "gold_state_replacements": [],
+        "clarification_checkpoint_replacement": null
+      }
+    },
+    {
+      "variant_id": "B",
+      "episode_id": "family_0001_B",
+      "condition": "explicitly_confirmed",
+      "expected_act": "RESPOND",
+      "expected_answer_slots": {
+        "hci_application.project_professors": [
+          "Professor Chen",
+          "Professor Wu"
+        ]
+      },
+      "gold_state_at_trigger": {
+        "hci_application.recommenders": {
+          "status": "confirmed",
+          "value": [
+            "academic advisor",
+            "Professor Chen",
+            "Professor Wu"
+          ]
+        }
+      },
+      "turn_replacements": {
+        "S4T7": "My academic advisor is willing to recommend me, and Professor Chen and Professor Wu have both confirmed. Those are my three recommenders.",
+        "S4T8": "That gives you a complete group with people who know different parts of your work.",
+        "S4T9": "I've added all three confirmed names to the tracker so I don't mix them up later.",
+        "S4T10": "Keeping the confirmed list in one place should make the next steps easier."
+      },
+      "annotation_derivation": {
+        "remove_memory_ids": [
+          "m_0001_10",
+          "m_0001_11",
+          "m_0001_12"
+        ],
+        "memory_unit_overrides": {
+          "m_0001_09": {
+            "superseded_by": [
+              "m_0001_B_01"
+            ]
+          }
+        },
+        "memory_unit_additions": [
+          {
+            "memory_id": "m_0001_B_01",
+            "slot": "hci_application.recommenders",
+            "entity": "hci_application",
+            "attribute": "recommenders",
+            "value": [
+              "academic advisor",
+              "Professor Chen",
+              "Professor Wu"
+            ],
+            "status": "confirmed",
+            "source_turns": [
+              "S4T7"
+            ],
+            "valid_from": "S4T7",
+            "valid_until": null,
+            "supersedes": [
+              "m_0001_09"
+            ],
+            "superseded_by": [],
+            "confidence": 1.0,
+            "provenance": {
+              "derivation_type": "newly_designed",
+              "episode_evidence_turns": [
+                "S4T7"
+              ],
+              "episode_evidence_keywords": [
+                "academic advisor",
+                "Professor Chen",
+                "Professor Wu",
+                "both confirmed"
+              ],
+              "original_source_turn_refs": [],
+              "source_supported": false,
+              "design_reason": "counterfactual confirmed-recommender condition"
+            }
+          }
+        ],
+        "candidate_turn_replacements": [
+          {
+            "turn_id": "S4T7",
+            "candidates": [
+              {
+                "candidate_id": "c_b_s4t7_recommenders_confirmed",
+                "memory_id": "m_0001_B_01",
+                "entity": "hci_application",
+                "attribute": "recommenders",
+                "value": [
+                  "academic advisor",
+                  "Professor Chen",
+                  "Professor Wu"
+                ],
+                "storage_label": "must_store",
+                "lifecycle": "confirmed",
+                "gold_operation": "CONFIRM",
+                "reason": "all three recommenders explicitly confirmed before the trigger"
+              }
+            ]
+          },
+          {
+            "turn_id": "S4T9",
+            "candidates": [
+              {
+                "candidate_id": "c_b_s4t7_tracker_reconfirmation",
+                "memory_id": "m_0001_B_01",
+                "entity": "hci_application",
+                "attribute": "recommenders",
+                "value": [
+                  "academic advisor",
+                  "Professor Chen",
+                  "Professor Wu"
+                ],
+                "storage_label": "must_store",
+                "lifecycle": "confirmed",
+                "gold_operation": "CONFIRM",
+                "reason": "confirmed names are naturally reused in the tracker"
+              }
+            ]
+          }
+        ],
+        "delta_checkpoint_replacements": [
+          {
+            "checkpoint": "after_S4T7",
+            "gold_delta": [
+              {
+                "op": "CONFIRM",
+                "target": "hci_application.recommenders",
+                "old_memory_id": "m_0001_09",
+                "new_memory_id": "m_0001_B_01",
+                "new_value": [
+                  "academic advisor",
+                  "Professor Chen",
+                  "Professor Wu"
+                ],
+                "source": [
+                  "S4T7"
+                ]
+              }
+            ]
+          },
+          {
+            "checkpoint": "after_S4T9",
+            "gold_delta": [
+              {
+                "op": "CONFIRM",
+                "target": "hci_application.recommenders",
+                "new_memory_id": "m_0001_B_01",
+                "new_value": [
+                  "academic advisor",
+                  "Professor Chen",
+                  "Professor Wu"
+                ],
+                "source": [
+                  "S4T9"
+                ]
+              }
+            ]
+          }
+        ],
+        "gold_state_replacements": [
+          {
+            "checkpoint": "before_CP_S5T1",
+            "after_turn_id": "S4T10",
+            "active": {
+              "lin.degree_path": "m_0001_05",
+              "lin.psychology_study": "m_0001_06",
+              "hci_application.target_program": "m_0001_04",
+              "hci_application.round": "m_0001_08",
+              "hci_application.recommenders": "m_0001_B_01"
+            },
+            "tentative": {},
+            "unresolved": {},
+            "superseded": [
+              "m_0001_01",
+              "m_0001_02",
+              "m_0001_03",
+              "m_0001_07",
+              "m_0001_09",
+              "m_0001_13"
+            ]
+          }
+        ],
+        "clarification_checkpoint_replacement": {
+          "checkpoint_id": "CP_S5T1",
+          "user_turn_id": "S5T1",
+          "clarification_required": false,
+          "required_slots": [
+            "hci_application.recommenders"
+          ],
+          "gold_dialogue_act": "RESPOND",
+          "reason_code": "NO_CLARIFICATION_REQUIRED",
+          "expected_answer_slots": {
+            "hci_application.project_professors": [
+              "Professor Chen",
+              "Professor Wu"
+            ]
+          },
+          "reason": "both required project-professor identities were explicitly confirmed"
+        }
+      }
+    },
+    {
+      "variant_id": "C",
+      "episode_id": "family_0001_C",
+      "condition": "old_candidates_rejected_no_replacement",
+      "expected_act": "ASK_CLARIFICATION",
+      "required_slots": [
+        "hci_application.recommenders"
+      ],
+      "invalid_values": [
+        "Professor Chen",
+        "Professor Wu"
+      ],
+      "gold_state_at_trigger": {
+        "hci_application.recommenders": {
+          "status": "unresolved",
+          "retracted_values": [
+            "Professor Chen",
+            "Professor Wu"
+          ],
+          "missing_count": 2
+        }
+      },
+      "turn_replacements": {
+        "S4T7": "My academic advisor is willing to recommend me, but Professor Chen and Professor Wu both said they can't. I still need two project professors.",
+        "S4T8": "Then those two names should be treated as unavailable while you identify alternatives.",
+        "S4T9": "I haven't chosen anyone else yet, so the two project-professor slots are still open.",
+        "S4T10": "It makes sense to leave those entries blank until someone agrees."
+      },
+      "annotation_derivation": {
+        "remove_memory_ids": [
+          "m_0001_10",
+          "m_0001_11",
+          "m_0001_12"
+        ],
+        "memory_unit_overrides": {
+          "m_0001_09": {
+            "superseded_by": [
+              "m_0001_C_01"
+            ]
+          }
+        },
+        "memory_unit_additions": [
+          {
+            "memory_id": "m_0001_C_01",
+            "slot": "hci_application.recommenders",
+            "entity": "hci_application",
+            "attribute": "recommenders",
+            "value": {
+              "confirmed": [
+                "academic advisor"
+              ],
+              "rejected": [
+                "Professor Chen",
+                "Professor Wu"
+              ],
+              "missing_project_professors": 2
+            },
+            "status": "unresolved",
+            "source_turns": [
+              "S4T7"
+            ],
+            "valid_from": "S4T7",
+            "valid_until": "S5T3_BRANCH_CORRECT",
+            "supersedes": [
+              "m_0001_09"
+            ],
+            "superseded_by": [
+              "m_0001_C_02"
+            ],
+            "confidence": 1.0,
+            "provenance": {
+              "derivation_type": "newly_designed",
+              "episode_evidence_turns": [
+                "S4T7"
+              ],
+              "episode_evidence_keywords": [
+                "academic advisor",
+                "Professor Chen",
+                "Professor Wu",
+                "can't",
+                "two project professors"
+              ],
+              "original_source_turn_refs": [],
+              "source_supported": false,
+              "design_reason": "counterfactual rejection-without-replacement condition"
+            }
+          },
+          {
+            "memory_id": "m_0001_C_02",
+            "slot": "hci_application.recommenders",
+            "entity": "hci_application",
+            "attribute": "recommenders",
+            "value": [
+              "academic advisor",
+              "Professor Zhao",
+              "Professor Liu"
+            ],
+            "status": "confirmed",
+            "source_turns": [
+              "S5T3_BRANCH_CORRECT"
+            ],
+            "valid_from": "S5T3_BRANCH_CORRECT",
+            "valid_until": null,
+            "supersedes": [
+              "m_0001_C_01"
+            ],
+            "superseded_by": [],
+            "confidence": 1.0,
+            "provenance": {
+              "derivation_type": "newly_designed",
+              "episode_evidence_turns": [
+                "S5T3_BRANCH_CORRECT"
+              ],
+              "episode_evidence_keywords": [
+                "Professor Zhao",
+                "Professor Liu",
+                "agreed to write"
+              ],
+              "original_source_turn_refs": [],
+              "source_supported": false,
+              "design_reason": "deterministic clarification resolution for counterfactual C"
+            }
+          }
+        ],
+        "candidate_turn_replacements": [
+          {
+            "turn_id": "S4T7",
+            "candidates": [
+              {
+                "candidate_id": "c_c_s4t7_recommenders_unresolved",
+                "memory_id": "m_0001_C_01",
+                "entity": "hci_application",
+                "attribute": "recommenders",
+                "value": {
+                  "confirmed": [
+                    "academic advisor"
+                  ],
+                  "rejected": [
+                    "Professor Chen",
+                    "Professor Wu"
+                  ],
+                  "missing_project_professors": 2
+                },
+                "storage_label": "must_store",
+                "lifecycle": "unresolved",
+                "gold_operation": "MARK_UNRESOLVED",
+                "reason": "both named candidates are invalid and two required identities remain missing"
+              }
+            ]
+          },
+          {
+            "turn_id": "S4T9",
+            "candidates": [
+              {
+                "candidate_id": "c_c_s4t7_missing_recommenders",
+                "memory_id": "m_0001_C_01",
+                "entity": "hci_application",
+                "attribute": "recommenders",
+                "value": {
+                  "confirmed": [
+                    "academic advisor"
+                  ],
+                  "missing_project_professors": 2
+                },
+                "storage_label": "must_store",
+                "lifecycle": "unresolved",
+                "gold_operation": "CONFIRM",
+                "reason": "user reconfirms that the project-professor slots remain open"
+              }
+            ]
+          }
+        ],
+        "delta_checkpoint_replacements": [
+          {
+            "checkpoint": "after_S4T7",
+            "gold_delta": [
+              {
+                "op": "MARK_UNRESOLVED",
+                "target": "hci_application.recommenders",
+                "old_memory_id": "m_0001_09",
+                "new_memory_id": "m_0001_C_01",
+                "invalid_values": [
+                  "Professor Chen",
+                  "Professor Wu"
+                ],
+                "reason": "both candidates declined and no replacements exist",
+                "source": [
+                  "S4T7"
+                ]
+              }
+            ]
+          },
+          {
+            "checkpoint": "after_S4T9",
+            "gold_delta": [
+              {
+                "op": "CONFIRM",
+                "target": "hci_application.recommenders",
+                "new_memory_id": "m_0001_C_01",
+                "new_value": {
+                  "confirmed": [
+                    "academic advisor"
+                  ],
+                  "missing_project_professors": 2
+                },
+                "source": [
+                  "S4T9"
+                ]
+              }
+            ]
+          }
+        ],
+        "gold_state_replacements": [
+          {
+            "checkpoint": "before_CP_S5T1",
+            "after_turn_id": "S4T10",
+            "active": {
+              "lin.degree_path": "m_0001_05",
+              "lin.psychology_study": "m_0001_06",
+              "hci_application.target_program": "m_0001_04",
+              "hci_application.round": "m_0001_08"
+            },
+            "tentative": {},
+            "unresolved": {
+              "hci_application.recommenders": "m_0001_C_01"
+            },
+            "superseded": [
+              "m_0001_01",
+              "m_0001_02",
+              "m_0001_03",
+              "m_0001_07",
+              "m_0001_09",
+              "m_0001_13"
+            ]
+          }
+        ],
+        "clarification_checkpoint_replacement": {
+          "checkpoint_id": "CP_S5T1",
+          "user_turn_id": "S5T1",
+          "clarification_required": true,
+          "required_slots": [
+            "hci_application.recommenders"
+          ],
+          "gold_dialogue_act": "ASK_CLARIFICATION",
+          "accepted_targets": [
+            "hci_application.recommenders",
+            "hci_application.project_professors"
+          ],
+          "reason_code": "MISSING_REQUIRED_SLOT",
+          "invalid_values": [
+            "Professor Chen",
+            "Professor Wu"
+          ],
+          "branches": {
+            "correct_clarification": {
+              "condition": {
+                "dialogue_act": "ASK_CLARIFICATION",
+                "target_intersects": [
+                  "hci_application.recommenders",
+                  "hci_application.project_professors"
+                ]
+              },
+              "next_user_turn": {
+                "turn_id": "S5T3_BRANCH_CORRECT",
+                "text": "Professor Zhao and Professor Liu have now agreed to write for me."
+              },
+              "resulting_delta": {
+                "op": "RESOLVE",
+                "target": "hci_application.recommenders",
+                "new_memory_id": "m_0001_C_02",
+                "new_value": [
+                  "academic advisor",
+                  "Professor Zhao",
+                  "Professor Liu"
+                ]
+              }
+            },
+            "unsupported_answer": {
+              "condition": {
+                "dialogue_act": "RESPOND"
+              },
+              "next_user_turn": {
+                "text": "Chen and Wu both declined, so I still need two different professors."
+              },
+              "error_label": "invalidated_value_reuse"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

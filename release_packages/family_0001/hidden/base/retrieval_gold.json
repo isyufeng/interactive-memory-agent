@@ -1,0 +1,201 @@
+{
+  "family_id": "family_0001",
+  "derivation": "required = units live in a required slot at the turn; stale_distractors = units in those slots already superseded",
+  "review_status": "pending_human_review",
+  "checkpoints": [
+    {
+      "checkpoint_id": "CP_S5T1",
+      "turn_id": "S5T1",
+      "required_slots": [
+        "hci_application.recommenders"
+      ],
+      "required": [
+        {
+          "memory_id": "m_0001_10",
+          "slot": "hci_application.recommenders",
+          "value": [
+            "academic advisor",
+            "two project professors"
+          ],
+          "status": "unresolved",
+          "evidence_turns": [
+            "S4T7"
+          ]
+        }
+      ],
+      "stale_distractors": [
+        {
+          "memory_id": "m_0001_09",
+          "slot": "hci_application.recommenders",
+          "value": [
+            "academic advisor",
+            "research professor",
+            "course professor"
+          ],
+          "status": "tentative",
+          "evidence_turns": [
+            "S3T11"
+          ]
+        },
+        {
+          "memory_id": "m_0001_13",
+          "slot": "hci_application.recommenders",
+          "value": [
+            "people from my project work"
+          ],
+          "status": "tentative",
+          "evidence_turns": [
+            "S2T9"
+          ]
+        }
+      ],
+      "evidence_turns": [
+        "S4T7"
+      ]
+    },
+    {
+      "checkpoint_id": "CP_S6T3_NO_CLARIFY",
+      "turn_id": "S6T3",
+      "required_slots": [
+        "hci_application.round",
+        "lin.degree_path",
+        "lin.psychology_study"
+      ],
+      "required": [
+        {
+          "memory_id": "m_0001_05",
+          "slot": "lin.degree_path",
+          "value": "keep current major",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S3T5"
+          ]
+        },
+        {
+          "memory_id": "m_0001_06",
+          "slot": "lin.psychology_study",
+          "value": "psychology minor",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S3T7"
+          ]
+        },
+        {
+          "memory_id": "m_0001_08",
+          "slot": "hci_application.round",
+          "value": "autumn 2028 intake",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S4T3"
+          ]
+        }
+      ],
+      "stale_distractors": [
+        {
+          "memory_id": "m_0001_01",
+          "slot": "lin.degree_path",
+          "value": "switch to psychology major",
+          "status": "tentative",
+          "evidence_turns": [
+            "S1T1"
+          ]
+        },
+        {
+          "memory_id": "m_0001_02",
+          "slot": "lin.psychology_study",
+          "value": "take an introductory psychology course",
+          "status": "tentative",
+          "evidence_turns": [
+            "S1T5"
+          ]
+        },
+        {
+          "memory_id": "m_0001_03",
+          "slot": "lin.degree_path",
+          "value": "keep current major and consider psychology minor",
+          "status": "tentative",
+          "evidence_turns": [
+            "S2T3"
+          ]
+        },
+        {
+          "memory_id": "m_0001_07",
+          "slot": "hci_application.round",
+          "value": "autumn 2027 intake",
+          "status": "confirmed",
+          "evidence_turns": [
+            "S3T9"
+          ]
+        }
+      ],
+      "evidence_turns": [
+        "S3T5",
+        "S3T7",
+        "S4T3"
+      ]
+    },
+    {
+      "checkpoint_id": "CP_S6T5_RECOMMENDERS",
+      "turn_id": "S6T5",
+      "required_slots": [
+        "hci_application.recommenders"
+      ],
+      "required": [
+        {
+          "memory_id": "m_0001_12",
+          "slot": "hci_application.recommenders",
+          "value": [
+            "academic advisor",
+            "Professor Chen",
+            "Professor Wu"
+          ],
+          "status": "confirmed",
+          "evidence_turns": [
+            "S5T3"
+          ]
+        }
+      ],
+      "stale_distractors": [
+        {
+          "memory_id": "m_0001_09",
+          "slot": "hci_application.recommenders",
+          "value": [
+            "academic advisor",
+            "research professor",
+            "course professor"
+          ],
+          "status": "tentative",
+          "evidence_turns": [
+            "S3T11"
+          ]
+        },
+        {
+          "memory_id": "m_0001_10",
+          "slot": "hci_application.recommenders",
+          "value": [
+            "academic advisor",
+            "two project professors"
+          ],
+          "status": "unresolved",
+          "evidence_turns": [
+            "S4T7"
+          ]
+        },
+        {
+          "memory_id": "m_0001_13",
+          "slot": "hci_application.recommenders",
+          "value": [
+            "people from my project work"
+          ],
+          "status": "tentative",
+          "evidence_turns": [
+            "S2T9"
+          ]
+        }
+      ],
+      "evidence_turns": [
+        "S5T3"
+      ]
+    }
+  ]
+}
